@@ -1,0 +1,433 @@
+{
+  "embeddings": {
+    "category": {
+      "name": "category_embedding",
+      "num_embeddings": 11,
+      "embedding_dim": 16,
+      "dropout": 0.1,
+      "description": "Category-level embeddings (motor, pump, fan, etc.)"
+    },
+    "machine": {
+      "name": "machine_embedding",
+      "num_embeddings": 21,
+      "embedding_dim": 64,
+      "dropout": 0.1,
+      "description": "Machine-specific embeddings with hierarchical constraint"
+    },
+    "failure": {
+      "name": "failure_embedding",
+      "num_embeddings": 14,
+      "embedding_dim": 32,
+      "dropout": 0.1,
+      "description": "Failure mode embeddings with severity scaling"
+    }
+  },
+  "conditioning": {
+    "noise_dim": 128,
+    "category_dim": 16,
+    "machine_dim": 64,
+    "failure_dim": 32,
+    "context_dim": 10,
+    "profile_dim": 20,
+    "total_input_dim": 270
+  },
+  "context_features": [
+    "load_percent",
+    "ambient_temperature",
+    "humidity",
+    "machine_age_years",
+    "time_since_startup_hours",
+    "time_since_maintenance_days",
+    "operating_hours_total",
+    "ambient_pressure",
+    "coolant_flow_rate",
+    "duty_cycle_percent"
+  ],
+  "profile_features": [
+    "vibration_rms_baseline",
+    "vibration_x_baseline",
+    "vibration_y_baseline",
+    "vibration_z_baseline",
+    "temperature_bearing_de_baseline",
+    "temperature_bearing_nde_baseline",
+    "temperature_winding_baseline",
+    "temperature_casing_baseline",
+    "current_baseline",
+    "voltage_baseline",
+    "power_baseline",
+    "speed_rpm_baseline",
+    "acoustic_level_baseline",
+    "oil_temp_baseline",
+    "oil_pressure_baseline",
+    "flow_rate_baseline",
+    "discharge_pressure_baseline",
+    "suction_pressure_baseline",
+    "efficiency_baseline",
+    "power_factor_baseline"
+  ],
+  "generator": {
+    "name": "HC-GAN Generator",
+    "layers": [
+      {
+        "name": "input_fc",
+        "input_dim": 270,
+        "output_dim": 512,
+        "activation": "leaky_relu",
+        "normalization": "batch_norm",
+        "dropout": 0.2,
+        "use_residual": false,
+        "use_attention": false
+      },
+      {
+        "name": "category_res_block_1",
+        "input_dim": 512,
+        "output_dim": 512,
+        "activation": "leaky_relu",
+        "normalization": "conditional_batch_norm",
+        "dropout": 0.2,
+        "use_residual": true,
+        "use_attention": true
+      },
+      {
+        "name": "machine_res_block_1",
+        "input_dim": 512,
+        "output_dim": 512,
+        "activation": "leaky_relu",
+        "normalization": "conditional_batch_norm",
+        "dropout": 0.2,
+        "use_residual": true,
+        "use_attention": true
+      },
+      {
+        "name": "machine_res_block_2",
+        "input_dim": 512,
+        "output_dim": 256,
+        "activation": "leaky_relu",
+        "normalization": "conditional_batch_norm",
+        "dropout": 0.2,
+        "use_residual": true,
+        "use_attention": true
+      },
+      {
+        "name": "failure_res_block_1",
+        "input_dim": 256,
+        "output_dim": 256,
+        "activation": "leaky_relu",
+        "normalization": "conditional_batch_norm",
+        "dropout": 0.1,
+        "use_residual": true,
+        "use_attention": true
+      },
+      {
+        "name": "context_res_block_1",
+        "input_dim": 256,
+        "output_dim": 256,
+        "activation": "leaky_relu",
+        "normalization": "conditional_batch_norm",
+        "dropout": 0.1,
+        "use_residual": true,
+        "use_attention": true
+      },
+      {
+        "name": "attention_pool",
+        "input_dim": 256,
+        "output_dim": 128,
+        "activation": "leaky_relu",
+        "normalization": "batch_norm",
+        "dropout": 0.0,
+        "use_residual": false,
+        "use_attention": true
+      },
+      {
+        "name": "output_fc",
+        "input_dim": 128,
+        "output_dim": 57,
+        "activation": "mixed",
+        "normalization": "none",
+        "dropout": 0.0,
+        "use_residual": false,
+        "use_attention": false
+      }
+    ]
+  },
+  "discriminator": {
+    "name": "HC-GAN Discriminator",
+    "layers": [
+      {
+        "name": "input_fc",
+        "input_dim": 199,
+        "output_dim": 256,
+        "activation": "leaky_relu",
+        "normalization": "spectral",
+        "dropout": 0.3,
+        "use_residual": false,
+        "use_attention": false
+      },
+      {
+        "name": "res_block_1",
+        "input_dim": 256,
+        "output_dim": 256,
+        "activation": "leaky_relu",
+        "normalization": "spectral",
+        "dropout": 0.3,
+        "use_residual": true,
+        "use_attention": false
+      },
+      {
+        "name": "res_block_2",
+        "input_dim": 256,
+        "output_dim": 512,
+        "activation": "leaky_relu",
+        "normalization": "spectral",
+        "dropout": 0.3,
+        "use_residual": true,
+        "use_attention": false
+      },
+      {
+        "name": "res_block_3",
+        "input_dim": 512,
+        "output_dim": 512,
+        "activation": "leaky_relu",
+        "normalization": "spectral",
+        "dropout": 0.2,
+        "use_residual": true,
+        "use_attention": false
+      },
+      {
+        "name": "feature_fc",
+        "input_dim": 512,
+        "output_dim": 512,
+        "activation": "leaky_relu",
+        "normalization": "spectral",
+        "dropout": 0.0,
+        "use_residual": false,
+        "use_attention": false
+      }
+    ],
+    "heads": {
+      "adversarial": {
+        "name": "adversarial_head",
+        "input_dim": 512,
+        "output_dim": 1,
+        "activation": "none",
+        "normalization": "none",
+        "dropout": 0.0,
+        "use_residual": false,
+        "use_attention": false
+      },
+      "category_classifier": {
+        "name": "category_head",
+        "input_dim": 512,
+        "output_dim": 11,
+        "activation": "none",
+        "normalization": "none",
+        "dropout": 0.0,
+        "use_residual": false,
+        "use_attention": false
+      },
+      "machine_classifier": {
+        "name": "machine_head",
+        "input_dim": 512,
+        "output_dim": 21,
+        "activation": "none",
+        "normalization": "none",
+        "dropout": 0.0,
+        "use_residual": false,
+        "use_attention": false
+      },
+      "failure_classifier": {
+        "name": "failure_head",
+        "input_dim": 512,
+        "output_dim": 14,
+        "activation": "none",
+        "normalization": "none",
+        "dropout": 0.0,
+        "use_residual": false,
+        "use_attention": false
+      }
+    }
+  },
+  "losses": {
+    "adversarial": {
+      "type": "wasserstein",
+      "gradient_penalty_lambda": 10.0,
+      "description": "Wasserstein loss with gradient penalty"
+    },
+    "auxiliary_category": {
+      "type": "cross_entropy",
+      "weight": 1.0,
+      "description": "Category classification loss"
+    },
+    "auxiliary_machine": {
+      "type": "cross_entropy",
+      "weight": 1.0,
+      "description": "Machine classification loss"
+    },
+    "auxiliary_failure": {
+      "type": "cross_entropy",
+      "weight": 1.0,
+      "description": "Failure mode classification loss"
+    },
+    "profile_consistency": {
+      "type": "mse",
+      "weight": 5.0,
+      "description": "Profile baseline consistency loss"
+    },
+    "physical_constraints": {
+      "type": "custom",
+      "weight": 2.0,
+      "components": [
+        "temperature_consistency",
+        "vibration_physics",
+        "power_balance",
+        "bearing_frequency"
+      ],
+      "description": "Physics-based constraint losses"
+    }
+  },
+  "training": {
+    "optimizer": "adam",
+    "learning_rate_g": 0.0001,
+    "learning_rate_d": 0.0001,
+    "beta1": 0.5,
+    "beta2": 0.999,
+    "batch_size": 256,
+    "n_critic": 5,
+    "gradient_clip": 1.0,
+    "max_epochs": 500,
+    "progressive_stages": [
+      {
+        "name": "category_learning",
+        "epochs": [
+          1,
+          50
+        ],
+        "focus": "category embeddings",
+        "loss_weights": {
+          "adversarial": 1.0,
+          "auxiliary_category": 5.0,
+          "auxiliary_machine": 0.1,
+          "auxiliary_failure": 0.1,
+          "profile_consistency": 1.0,
+          "physical_constraints": 0.5
+        }
+      },
+      {
+        "name": "machine_learning",
+        "epochs": [
+          51,
+          150
+        ],
+        "focus": "machine embeddings and baselines",
+        "loss_weights": {
+          "adversarial": 1.0,
+          "auxiliary_category": 2.0,
+          "auxiliary_machine": 5.0,
+          "auxiliary_failure": 0.5,
+          "profile_consistency": 5.0,
+          "physical_constraints": 1.0
+        }
+      },
+      {
+        "name": "fault_learning",
+        "epochs": [
+          151,
+          300
+        ],
+        "focus": "failure mode conditioning",
+        "loss_weights": {
+          "adversarial": 1.0,
+          "auxiliary_category": 1.0,
+          "auxiliary_machine": 2.0,
+          "auxiliary_failure": 5.0,
+          "profile_consistency": 3.0,
+          "physical_constraints": 2.0
+        }
+      },
+      {
+        "name": "full_refinement",
+        "epochs": [
+          301,
+          500
+        ],
+        "focus": "balanced training and fine-tuning",
+        "loss_weights": {
+          "adversarial": 1.0,
+          "auxiliary_category": 1.0,
+          "auxiliary_machine": 1.0,
+          "auxiliary_failure": 1.0,
+          "profile_consistency": 5.0,
+          "physical_constraints": 2.0
+        }
+      }
+    ]
+  },
+  "output_features": {
+    "sensors": [
+      "vibration_rms",
+      "vibration_peak",
+      "vibration_crest_factor",
+      "vibration_x",
+      "vibration_y",
+      "vibration_z",
+      "vibration_fft_bpfo",
+      "vibration_fft_bpfi",
+      "vibration_fft_bsf",
+      "vibration_fft_ftf",
+      "temperature_bearing_de",
+      "temperature_bearing_nde",
+      "temperature_winding",
+      "temperature_casing",
+      "temperature_ambient",
+      "temperature_oil",
+      "temperature_inlet",
+      "temperature_outlet",
+      "current_phase_a",
+      "current_phase_b",
+      "current_phase_c",
+      "voltage_phase_a",
+      "voltage_phase_b",
+      "voltage_phase_c",
+      "active_power",
+      "reactive_power",
+      "power_factor",
+      "speed_rpm",
+      "torque",
+      "load_percent",
+      "acoustic_level",
+      "acoustic_fft_peak_freq",
+      "acoustic_rms",
+      "oil_pressure",
+      "discharge_pressure",
+      "suction_pressure",
+      "flow_rate",
+      "coolant_flow",
+      "air_flow",
+      "efficiency",
+      "slip",
+      "cos_phi",
+      "thd",
+      "magnetic_flux",
+      "stator_current_signature",
+      "oil_quality_index",
+      "oil_particle_count"
+    ],
+    "contextual": [
+      "failure_mode",
+      "failure_severity",
+      "load_condition",
+      "ambient_temperature",
+      "humidity",
+      "machine_age_years",
+      "operating_hours",
+      "maintenance_days_since",
+      "time_since_startup",
+      "duty_cycle"
+    ]
+  },
+  "model_size": {
+    "generator_params": 974953,
+    "discriminator_params": 797999,
+    "total_params": 1772952
+  }
+}

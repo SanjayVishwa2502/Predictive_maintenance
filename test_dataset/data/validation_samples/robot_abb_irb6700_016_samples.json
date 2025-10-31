@@ -1,0 +1,1002 @@
+[
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6625.580320205145
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5509.265378035281
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5939.105154288365
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6473.901370590935
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8973.49967262479
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5110.498561666745
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8932.269421458288
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9658.343688117744
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8779.120366935715
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7476.996489044187
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7136.0974813784715
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9290.918901504316
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7231.929193271743
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9491.204999874615
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8082.7514404912345
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7948.823751093069
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7774.7369079718555
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7665.558806993807
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9737.806602312692
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9870.120826569055
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5874.175603237224
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7196.806627427573
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7625.971225331919
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9145.11018773459
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5996.695964258473
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6463.714450364318
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6873.005774180099
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7944.024399122233
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6022.805422600016
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7311.451813265792
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7905.957690068541
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5739.941894527765
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5627.703393113161
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8874.990241125304
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8827.613214201372
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6126.960662708636
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6261.491718840591
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6837.253955187148
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6063.6366269338005
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9499.250819424626
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7162.710933262216
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9165.673632512884
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6338.805826116053
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5818.983836197497
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6907.727372754447
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6026.046085595125
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7308.936963011116
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7601.838126626384
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9094.856151129934
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7796.977789150411
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5155.811750935351
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7829.640446579847
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7688.203153645027
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9227.291006030353
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9862.435518902126
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8221.720101687068
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5640.693788849188
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9581.123178698283
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6113.193230514147
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7994.1676710269385
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9913.374490209917
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9363.758040720659
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6626.842013379197
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5169.249208076952
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5316.009899138855
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6031.960203887075
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8620.981280506809
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5089.182733699985
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8283.359504503855
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6903.085541322605
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 65.72233619933905,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 88.3769735178683
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 81.55561105173169,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 272.99295816151505
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 72.15563299003398,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 382.3977698566695
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 77.89076889019181,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 428.59814594842277
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 89.04643883508439,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 118.44125006599594
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 80.51294984480752,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 199.0699658357127
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 88.78600379499775,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 289.44014454772235
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 89.51145757385486,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 36.20019504093149
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 68.66891899396826,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 462.0048797546376
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 67.03614241159607,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 118.06247337462878
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 63.490586471553854,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 159.57800320719875
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 80.13883953531898,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 267.13633590264203
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 89.62406812351563,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 81.03512660078071
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 79.64355094281558,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 463.3665593601842
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 81.89640028490969,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 376.1163974675961
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 86.38178008328079,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 327.1733443081775
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 62.9787317366759,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 251.98290755253893
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 73.78121162813164,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 455.62540525892257
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 69.47735290438824,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 90.64651277422571
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 82.28424057346224,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 6,
+    "rul_hours": 196.48039929763786
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 69.6442724120915,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 5,
+    "rul_hours": 435.4509693882356
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 77.39934016641186,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 80.44496476742691
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 78.09231119820565,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 74.90553551749863
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 71.5856403687108,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 5,
+    "rul_hours": 242.46011210521047
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 66.04994787651154,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 410.35934448732013
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 78.217121610109,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 429.8058919077262
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 64.64684178564407,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 7,
+    "rul_hours": 302.719772509051
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 82.20459094985694,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 354.33486197157106
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 70.47700294551058,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 9,
+    "rul_hours": 133.4190775017681
+  },
+  {
+    "machine_model": "robot_abb_irb6700_016",
+    "load_percent": 75.45930738044908,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 459.5498092115188
+  }
+]

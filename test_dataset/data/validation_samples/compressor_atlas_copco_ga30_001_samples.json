@@ -1,0 +1,1002 @@
+[
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5363658541739276,
+    "bearing_de_temp": 55.0,
+    "current_a": 43.648072808820494,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7147.139790697192
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 75,
+    "vibration_rms": 1.4251555060336407,
+    "bearing_de_temp": 55.0,
+    "current_a": 59.91958422700434,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9102.750752091979
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 75,
+    "vibration_rms": 1.817462666207686,
+    "bearing_de_temp": 55.0,
+    "current_a": 54.84310365524529,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9269.621914843206
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 75,
+    "vibration_rms": 1.6887449004396715,
+    "bearing_de_temp": 55.0,
+    "current_a": 60.05074640270867,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9741.461758951556
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 25,
+    "vibration_rms": 1.0927988130684592,
+    "bearing_de_temp": 55.0,
+    "current_a": 58.56967506185454,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6599.225650152559
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 75,
+    "vibration_rms": 1.6718119388408237,
+    "bearing_de_temp": 55.0,
+    "current_a": 55.944105138451995,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8748.49563127855
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 25,
+    "vibration_rms": 1.6803314816027484,
+    "bearing_de_temp": 55.0,
+    "current_a": 56.37400810228243,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7302.153268866903
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 75,
+    "vibration_rms": 1.457032864615648,
+    "bearing_de_temp": 55.0,
+    "current_a": 51.51697020724122,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6509.5064077844345
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 50,
+    "vibration_rms": 1.6589477256616676,
+    "bearing_de_temp": 55.0,
+    "current_a": 53.436987280978656,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6789.1819141119595
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 100,
+    "vibration_rms": 1.8405543738985353,
+    "bearing_de_temp": 55.0,
+    "current_a": 53.86566916677088,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7316.444896055768
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 50,
+    "vibration_rms": 1.1777203524695055,
+    "bearing_de_temp": 55.0,
+    "current_a": 42.58023818700339,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7087.409198330075
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 25,
+    "vibration_rms": 1.4795570421838393,
+    "bearing_de_temp": 55.0,
+    "current_a": 54.42673642019582,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5311.681144792076
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 75,
+    "vibration_rms": 1.515564530624132,
+    "bearing_de_temp": 55.0,
+    "current_a": 48.124153955694545,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6784.703342765624
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 50,
+    "vibration_rms": 1.567856639742047,
+    "bearing_de_temp": 55.0,
+    "current_a": 52.4152880836344,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5988.237376608351
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 25,
+    "vibration_rms": 1.6455290986995894,
+    "bearing_de_temp": 55.0,
+    "current_a": 42.36232070511645,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8222.858627216223
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 75,
+    "vibration_rms": 1.3905350776454755,
+    "bearing_de_temp": 55.0,
+    "current_a": 57.07484266925175,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7039.310491891794
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5969756955336032,
+    "bearing_de_temp": 55.0,
+    "current_a": 49.93217260175337,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6979.523392242983
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 50,
+    "vibration_rms": 1.3909535469974224,
+    "bearing_de_temp": 55.0,
+    "current_a": 50.244758201883656,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6004.6902575499
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5327023219514606,
+    "bearing_de_temp": 55.0,
+    "current_a": 54.543374875289196,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8445.510593412973
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 100,
+    "vibration_rms": 1.8611849594987464,
+    "bearing_de_temp": 55.0,
+    "current_a": 50.43973537363954,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9531.80616732909
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 50,
+    "vibration_rms": 1.1090797827186283,
+    "bearing_de_temp": 55.0,
+    "current_a": 59.5147200120828,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7500.744057743098
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 75,
+    "vibration_rms": 1.7500082626785989,
+    "bearing_de_temp": 55.0,
+    "current_a": 65.77533626781837,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9588.23787876267
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 100,
+    "vibration_rms": 1.6611180360045024,
+    "bearing_de_temp": 55.0,
+    "current_a": 56.81328499613831,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5954.3478028107875
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 100,
+    "vibration_rms": 1.284524398606526,
+    "bearing_de_temp": 55.0,
+    "current_a": 42.41868056239457,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5255.596186812743
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5853319169275832,
+    "bearing_de_temp": 55.0,
+    "current_a": 50.20506792357823,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9952.433650192605
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 25,
+    "vibration_rms": 0.9998388861230134,
+    "bearing_de_temp": 55.0,
+    "current_a": 49.6583598670973,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9362.574416346171
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5769683967182362,
+    "bearing_de_temp": 55.0,
+    "current_a": 56.62509473993782,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5436.5534860232165
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 50,
+    "vibration_rms": 1.716092478803845,
+    "bearing_de_temp": 55.0,
+    "current_a": 40.77983086259139,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8389.731274847081
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 25,
+    "vibration_rms": 1.6952665836991136,
+    "bearing_de_temp": 55.0,
+    "current_a": 41.14775090140196,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8237.492019015515
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 25,
+    "vibration_rms": 1.714143277307124,
+    "bearing_de_temp": 55.0,
+    "current_a": 35.276140559620956,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7353.25684752582
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 100,
+    "vibration_rms": 1.8042508111641662,
+    "bearing_de_temp": 55.0,
+    "current_a": 43.200022379702325,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5601.87428149308
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 75,
+    "vibration_rms": 1.4523724462037817,
+    "bearing_de_temp": 55.0,
+    "current_a": 52.771872352117384,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8905.429361396436
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 100,
+    "vibration_rms": 1.6606554275466612,
+    "bearing_de_temp": 55.0,
+    "current_a": 57.63864230573975,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6903.2019783059695
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 50,
+    "vibration_rms": 1.630326511841097,
+    "bearing_de_temp": 55.0,
+    "current_a": 43.69384654731333,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6945.732266300511
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 75,
+    "vibration_rms": 1.7800572350674084,
+    "bearing_de_temp": 55.0,
+    "current_a": 50.54789017252452,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9066.22517203372
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 25,
+    "vibration_rms": 1.235293203533939,
+    "bearing_de_temp": 55.0,
+    "current_a": 60.743247856981434,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5930.620089529764
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 100,
+    "vibration_rms": 1.2810296911267993,
+    "bearing_de_temp": 55.0,
+    "current_a": 57.942358250725015,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5538.901130234378
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 75,
+    "vibration_rms": 1.3723912291202596,
+    "bearing_de_temp": 55.0,
+    "current_a": 68.00470622712619,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8307.393764090677
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 50,
+    "vibration_rms": 1.4338190338154821,
+    "bearing_de_temp": 55.0,
+    "current_a": 44.66674485281406,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8872.532613302508
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5118573840638494,
+    "bearing_de_temp": 55.0,
+    "current_a": 66.74555515019264,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7357.508531267904
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 100,
+    "vibration_rms": 1.2399788728041146,
+    "bearing_de_temp": 55.0,
+    "current_a": 42.17541485032231,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8159.052078476657
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 100,
+    "vibration_rms": 1.4135743872630455,
+    "bearing_de_temp": 55.0,
+    "current_a": 38.604443776159854,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6998.093311693899
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 50,
+    "vibration_rms": 1.7195320697553167,
+    "bearing_de_temp": 55.0,
+    "current_a": 48.1387771497118,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8211.173158461117
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 100,
+    "vibration_rms": 1.1493706293770758,
+    "bearing_de_temp": 55.0,
+    "current_a": 52.683975300986646,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8280.283513946073
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5014541038015543,
+    "bearing_de_temp": 55.0,
+    "current_a": 51.942501671034485,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5043.279997439422
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 75,
+    "vibration_rms": 1.6493095833654974,
+    "bearing_de_temp": 55.0,
+    "current_a": 47.01214195465657,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8066.221707986399
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 25,
+    "vibration_rms": 1.6286874044957276,
+    "bearing_de_temp": 55.0,
+    "current_a": 48.14441485836861,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6543.623380261055
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5185119819424477,
+    "bearing_de_temp": 55.0,
+    "current_a": 49.66178565205371,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9013.467204866687
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 25,
+    "vibration_rms": 1.4679185480546735,
+    "bearing_de_temp": 55.0,
+    "current_a": 64.31934855087314,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9856.947809510726
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 50,
+    "vibration_rms": 1.3202706136996036,
+    "bearing_de_temp": 55.0,
+    "current_a": 65.37364195619152,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7552.3883110037405
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 100,
+    "vibration_rms": 1.3427444457382685,
+    "bearing_de_temp": 55.0,
+    "current_a": 52.14224814002318,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8307.631778165169
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 100,
+    "vibration_rms": 1.4750304513696282,
+    "bearing_de_temp": 55.0,
+    "current_a": 56.4525227003356,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8237.913373073712
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5925436159871713,
+    "bearing_de_temp": 55.0,
+    "current_a": 54.064550269699176,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6521.181424651826
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 25,
+    "vibration_rms": 1.8825839858314057,
+    "bearing_de_temp": 55.0,
+    "current_a": 52.62615055909262,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6616.231411049905
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 25,
+    "vibration_rms": 2.2231243752115715,
+    "bearing_de_temp": 55.0,
+    "current_a": 51.43352540636961,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8511.950060815885
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 25,
+    "vibration_rms": 1.9684758435649765,
+    "bearing_de_temp": 55.0,
+    "current_a": 67.1839512619915,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8592.797495179642
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 25,
+    "vibration_rms": 1.653164218296371,
+    "bearing_de_temp": 55.0,
+    "current_a": 61.9645110979701,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9783.475963743133
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 50,
+    "vibration_rms": 1.1847959053544728,
+    "bearing_de_temp": 55.0,
+    "current_a": 46.205978118824795,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5714.846659874962
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 25,
+    "vibration_rms": 1.7132396023934142,
+    "bearing_de_temp": 55.0,
+    "current_a": 48.50454613886026,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9201.84888039052
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5595518933185444,
+    "bearing_de_temp": 55.0,
+    "current_a": 63.451059481678044,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7416.371278336371
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 50,
+    "vibration_rms": 1.784968230183663,
+    "bearing_de_temp": 55.0,
+    "current_a": 48.49518290417041,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8538.147222615502
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 50,
+    "vibration_rms": 1.2958353536004092,
+    "bearing_de_temp": 55.0,
+    "current_a": 57.37460434996734,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5762.07877333063
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 25,
+    "vibration_rms": 1.2443173133524936,
+    "bearing_de_temp": 55.0,
+    "current_a": 54.500544130445796,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8651.24590111405
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 25,
+    "vibration_rms": 1.4183724996014042,
+    "bearing_de_temp": 55.0,
+    "current_a": 46.029024380779404,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8259.425220058183
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 50,
+    "vibration_rms": 1.4534075512825437,
+    "bearing_de_temp": 55.0,
+    "current_a": 73.45142419710575,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8158.48306830865
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 25,
+    "vibration_rms": 1.2540536194232204,
+    "bearing_de_temp": 55.0,
+    "current_a": 47.907097063306765,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9953.045993882008
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 50,
+    "vibration_rms": 1.927038350294217,
+    "bearing_de_temp": 55.0,
+    "current_a": 64.0361711519627,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5934.873546965064
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 100,
+    "vibration_rms": 1.8131329174361699,
+    "bearing_de_temp": 55.0,
+    "current_a": 68.54154182730386,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6014.861381905591
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 25,
+    "vibration_rms": 1.4917850773781904,
+    "bearing_de_temp": 55.0,
+    "current_a": 53.916705876349695,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7614.913787920037
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 25,
+    "vibration_rms": 1.0694958470074876,
+    "bearing_de_temp": 55.0,
+    "current_a": 59.02855484999727,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8496.047676478187
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 84.27635192494577,
+    "vibration_rms": 1.6073509175548684,
+    "bearing_de_temp": 55.0,
+    "current_a": 50.82331253970129,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 6,
+    "rul_hours": 196.43386495743746
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 66.32194657388159,
+    "vibration_rms": 1.6234527131334997,
+    "bearing_de_temp": 55.0,
+    "current_a": 62.55246806269992,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 9,
+    "rul_hours": 443.87393391398604
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 72.09907497470782,
+    "vibration_rms": 1.4060695080571481,
+    "bearing_de_temp": 55.0,
+    "current_a": 68.28390040856107,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 8,
+    "rul_hours": 369.74311810568526
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 82.18413954285407,
+    "vibration_rms": 1.5170501612183216,
+    "bearing_de_temp": 55.0,
+    "current_a": 42.025216287651745,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 42.042730105987424
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 66.38654188958887,
+    "vibration_rms": 1.5712609941324698,
+    "bearing_de_temp": 55.0,
+    "current_a": 61.37541134700371,
+    "failure_mode": "unbalance",
+    "failure_severity": 8,
+    "rul_hours": 118.8175225841297
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 81.67349119229735,
+    "vibration_rms": 1.518125246687579,
+    "bearing_de_temp": 55.0,
+    "current_a": 54.36261571968372,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 460.51402961176467
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 63.259531043841285,
+    "vibration_rms": 1.6733591392212404,
+    "bearing_de_temp": 55.0,
+    "current_a": 57.40640222251885,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 234.69564528647953
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 61.41220327686927,
+    "vibration_rms": 1.554084210758703,
+    "bearing_de_temp": 55.0,
+    "current_a": 47.3031367647567,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 136.16073824537648
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 81.29936562087913,
+    "vibration_rms": 1.2583524562751842,
+    "bearing_de_temp": 55.0,
+    "current_a": 56.77877419732032,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 6,
+    "rul_hours": 193.69692870948236
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 83.00339314326067,
+    "vibration_rms": 1.2944079833793225,
+    "bearing_de_temp": 55.0,
+    "current_a": 59.49262813559051,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 7,
+    "rul_hours": 474.47571943484365
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 77.29332763181829,
+    "vibration_rms": 1.79665015867876,
+    "bearing_de_temp": 55.0,
+    "current_a": 51.44203795071673,
+    "failure_mode": "unbalance",
+    "failure_severity": 5,
+    "rul_hours": 168.23919521497317
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 82.33237156113009,
+    "vibration_rms": 1.887133619243979,
+    "bearing_de_temp": 55.0,
+    "current_a": 48.740767328654194,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 409.0343799980236
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 87.14067692289764,
+    "vibration_rms": 1.3367580346914276,
+    "bearing_de_temp": 55.0,
+    "current_a": 42.528794185366756,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 5,
+    "rul_hours": 349.51613440318414
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 78.15582015252733,
+    "vibration_rms": 1.3171233705443948,
+    "bearing_de_temp": 55.0,
+    "current_a": 47.78422085049214,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 9,
+    "rul_hours": 36.29769803739333
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 71.08627575207073,
+    "vibration_rms": 1.5305039977430421,
+    "bearing_de_temp": 55.0,
+    "current_a": 65.43726803234202,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 99.95877016061459
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 81.05492173010958,
+    "vibration_rms": 1.3961005246856573,
+    "bearing_de_temp": 55.0,
+    "current_a": 46.44781734139784,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 408.7969220059318
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 77.02660908633992,
+    "vibration_rms": 1.6195433455750037,
+    "bearing_de_temp": 55.0,
+    "current_a": 58.68050003289125,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 188.2605635683621
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 82.75428624312579,
+    "vibration_rms": 1.220959516419446,
+    "bearing_de_temp": 55.0,
+    "current_a": 39.42679854313114,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 6,
+    "rul_hours": 101.45547630292124
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 63.862091170501216,
+    "vibration_rms": 1.4161788304589467,
+    "bearing_de_temp": 55.0,
+    "current_a": 40.017754090685756,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 6,
+    "rul_hours": 154.5351637570039
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 89.2893054458254,
+    "vibration_rms": 1.5133273689748261,
+    "bearing_de_temp": 55.0,
+    "current_a": 44.365818699221684,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 235.6432942776926
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 62.6413386063281,
+    "vibration_rms": 1.2551891355847566,
+    "bearing_de_temp": 55.0,
+    "current_a": 53.94144429932731,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 10.23209688984818
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 88.85752498942642,
+    "vibration_rms": 1.984865910014723,
+    "bearing_de_temp": 55.0,
+    "current_a": 55.52363692979461,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 414.9270973265217
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 65.8627803164662,
+    "vibration_rms": 1.6883733001286712,
+    "bearing_de_temp": 55.0,
+    "current_a": 62.95414816597436,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 9,
+    "rul_hours": 58.007804749545095
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 66.68188651636054,
+    "vibration_rms": 1.285422665401939,
+    "bearing_de_temp": 55.0,
+    "current_a": 47.310070066796875,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 9,
+    "rul_hours": 311.44113552231073
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 88.71261914479997,
+    "vibration_rms": 1.5710034974865712,
+    "bearing_de_temp": 55.0,
+    "current_a": 51.305014084892534,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 5,
+    "rul_hours": 462.0350651397965
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 66.80303974138576,
+    "vibration_rms": 2.117456782625017,
+    "bearing_de_temp": 55.0,
+    "current_a": 52.70014641366556,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 390.57817792478795
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 83.03622549440372,
+    "vibration_rms": 1.1404489602811068,
+    "bearing_de_temp": 55.0,
+    "current_a": 58.79274860158381,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 258.8760437981425
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 79.48183402021485,
+    "vibration_rms": 1.4807058398087232,
+    "bearing_de_temp": 55.0,
+    "current_a": 59.525103276603005,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 382.48114401605125
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 68.03141803939502,
+    "vibration_rms": 1.8775612934194528,
+    "bearing_de_temp": 55.0,
+    "current_a": 77.69948549424547,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 437.70863734229334
+  },
+  {
+    "machine_model": "compressor_atlas_copco_ga30_001",
+    "load_percent": 67.44355779294442,
+    "vibration_rms": 1.2169540498468816,
+    "bearing_de_temp": 55.0,
+    "current_a": 51.079556353450016,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 9,
+    "rul_hours": 70.25365328975124
+  }
+]

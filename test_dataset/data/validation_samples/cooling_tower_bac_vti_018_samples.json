@@ -1,0 +1,1002 @@
+[
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5084.285985522339
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8147.8091396005275
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5530.576218206696
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6700.988302984018
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5979.11979598212
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8363.313886303104
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8312.002267504187
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9810.580285869566
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6023.962131934575
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5873.959378053552
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7546.903295792794
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9538.63435035577
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6423.1755515252335
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8837.461212450344
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7625.378483398108
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7702.54562251728
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5336.911157660734
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6655.227332693312
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7730.056362982163
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7808.614195884946
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9215.984315202455
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5476.519443183564
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9686.503463199737
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9293.51635118945
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6955.715921986591
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9863.40028059272
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5556.40968157582
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5988.5892201048555
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5088.748437438543
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8670.028660058975
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5277.2967338298595
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8291.386982177615
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9368.985441689401
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5185.271183834624
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5240.323256296108
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6456.548965368975
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8932.721169065773
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9158.526632920522
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8810.35448306108
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8132.162636794794
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9874.836088125052
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7130.114745876424
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9272.521399990126
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7323.41824853015
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7465.830002575805
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7940.788494191411
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9582.649162090613
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9054.428380455303
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9336.551099984183
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8607.18125493414
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5486.932325718691
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7274.216106445138
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6570.661724211372
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8346.619150988061
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5189.953046947962
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9080.096933274312
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6883.546984704797
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8808.334578836639
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7389.088263157713
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7080.898473399629
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8708.06652596892
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5671.712459794261
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6817.444480298323
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7794.676105015304
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7588.401647849567
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6728.057431200477
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5856.190021397443
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5722.863321848672
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7598.694759866927
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5839.715699053791
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 80.00382773704067,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 245.70171194559327
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 76.7414200559452,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 8,
+    "rul_hours": 51.3144928704258
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 70.27453126967984,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 8,
+    "rul_hours": 241.63404461034662
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 82.4117602876832,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 184.88692645475467
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 89.50049950528802,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 8,
+    "rul_hours": 208.01398019991407
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 88.94942101380795,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 18.03229427048938
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 76.94788516868812,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 95.882913583807
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 66.14371511167549,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 7,
+    "rul_hours": 60.51993732295459
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 78.13711804283898,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 167.3379932274023
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 76.18136869349968,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 8,
+    "rul_hours": 463.7760156036319
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 73.98243835623141,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 5,
+    "rul_hours": 387.7058624545006
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 62.15137513460647,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 9,
+    "rul_hours": 276.15754564509155
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 87.00606268638825,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 294.886881319851
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 86.68591838521778,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 129.76623249989476
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 60.53781048746437,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 404.7606596851864
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 81.9549088981628,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 438.6155093762012
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 72.20372268668935,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 19.899724955712227
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 86.48349760004518,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 283.1434492077137
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 72.90321648988629,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 239.88501063368406
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 73.81091934042121,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 349.17226549913426
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 75.15025971447733,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 393.0445158855822
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 60.47321139423366,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 8,
+    "rul_hours": 103.42736953290492
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 69.12790714464319,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 179.94141959640476
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 62.9124763155307,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 458.1236367651636
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 64.47424261164473,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 61.71949870641906
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 71.03853632285298,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 37.99546927070895
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 83.86032746247152,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 8,
+    "rul_hours": 245.43500168650576
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 85.77032669879114,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 151.03157004097585
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 61.5109957600646,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 5,
+    "rul_hours": 37.03708462741149
+  },
+  {
+    "machine_model": "cooling_tower_bac_vti_018",
+    "load_percent": 79.38165429283558,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 133.00850577224412
+  }
+]

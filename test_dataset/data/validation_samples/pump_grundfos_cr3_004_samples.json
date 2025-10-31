@@ -1,0 +1,1002 @@
+[
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9984.254457395265
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5990.56072455697
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8610.544976260177
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9933.272459667685
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7997.2214290863385
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7649.574270390769
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8730.603008858843
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5670.133856245123
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7997.143572416613
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5919.663591091265
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5742.2747560696125
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6082.199877893124
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5596.917752189576
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8886.964120849632
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5353.84109672417
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7124.763267981094
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7933.2263617113895
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8085.421980493051
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5315.681857233935
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9221.117696216552
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8254.108367814311
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6430.604956134442
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5291.187991464001
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5932.019882951996
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7365.79244612565
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8268.031821354303
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7968.124086812476
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5616.651814612061
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8125.051936071615
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9764.847612924095
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6204.402354589127
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7195.448804532184
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7365.83996638607
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6878.583506573723
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7371.06497128604
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7975.560811441384
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6288.179421478886
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8104.22012055014
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9911.252576549003
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9717.420111818785
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5618.014467933667
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6737.569028389691
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5164.847665289788
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7716.377105720468
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9333.695226984968
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9987.70987670319
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5743.976242522978
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8049.665141726153
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7580.711283187553
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9246.13064693009
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9603.69059975197
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6610.267648647098
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9467.515339356154
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9117.51610269091
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7773.734703524891
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5841.169863592075
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8441.475440746886
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7734.303158909272
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7401.007936642833
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9123.217549630397
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7004.711465445645
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7098.566206099913
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7887.995419835479
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7257.212930669214
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7923.580518120161
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9351.496095291448
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6423.6516929837135
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9694.867991154582
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7002.107096555466
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6172.824573764293
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 74.47456678199664,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 207.34057549993622
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 67.683370582659,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 372.8980465962525
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 67.51622991653433,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 9,
+    "rul_hours": 295.0584984557333
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 65.78544726669602,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 289.1106779775593
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 81.44716386572145,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 409.3798283640315
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 71.94914057072207,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 30.093931640493526
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 78.8856370327922,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 8,
+    "rul_hours": 464.50280981685404
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 75.42170414114591,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 159.28596157604576
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 81.95328782887277,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 217.09203857156947
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 81.90049080796379,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 417.3730323881199
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 88.52069056445903,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 7,
+    "rul_hours": 41.11034235624649
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 63.07221025414875,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 6,
+    "rul_hours": 336.7821160011606
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 61.98903086826096,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 22.37624257575231
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 62.168042774995776,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 8,
+    "rul_hours": 348.2891318228918
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 78.78484315884693,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 5,
+    "rul_hours": 404.7096254013277
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 77.78059321264276,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 71.82246998131802
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 65.43504365275581,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 6,
+    "rul_hours": 39.606540929576056
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 75.35166636591907,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 8,
+    "rul_hours": 143.63742033175564
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 63.478919303089846,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 7,
+    "rul_hours": 93.91611526920643
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 71.60319295500238,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 370.98141100167174
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 77.53231015718804,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 5,
+    "rul_hours": 109.93651721069291
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 76.52605003694383,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 6,
+    "rul_hours": 457.4700508918186
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 89.35618823520812,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 364.2973729498584
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 60.84922700633459,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 9,
+    "rul_hours": 204.91027370055832
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 73.17958777156161,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 408.0630358442818
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 71.93578498434117,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 405.4107022790135
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 80.6980386741081,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 28.526840126419206
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 74.6922652511163,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 79.4998363874769
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 66.09009650428496,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 6,
+    "rul_hours": 80.08606314100842
+  },
+  {
+    "machine_model": "pump_grundfos_cr3_004",
+    "load_percent": 66.43258082539509,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 491.87400102439574
+  }
+]

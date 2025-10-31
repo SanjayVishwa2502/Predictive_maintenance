@@ -1,0 +1,1002 @@
+[
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 59.53186965818337,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7306.47055341136
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 57.751011719923056,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9999.747681644085
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 81.09001239266455,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6684.0410002278195
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 54.502785967193816,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8118.364030368457
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 65.8513595557708,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5545.010456614076
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 78.45946985698266,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7450.955716054314
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 74.80348433419061,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7852.744123002018
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 61.51826860654797,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5626.328988042784
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 46.48540589965053,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6708.886381423022
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 59.01604623151628,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9402.773407861841
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 58.69228309772839,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6190.54347522509
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 62.57932251369736,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7566.294431105739
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 69.71048699924113,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7312.258215557236
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 58.96202347922443,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5618.927308402133
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 40.59982624949568,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6222.887705767838
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 78.7665266844884,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9746.427487912486
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 67.50149170007516,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9338.180011973072
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 70.18312390806695,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7318.650117613028
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 80.14207760289906,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7265.671054267261
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 45.1827581662966,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7044.604213143843
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 65.76340790198532,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6187.54881758615
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 63.749062075842744,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7078.410322136969
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 59.577120371744016,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9605.0868334355
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 51.81798695072995,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9911.40713995312
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 61.75597024562587,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7410.907144160106
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 58.518267277185124,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6291.797780463858
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 69.24349396551882,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9897.539106151471
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 61.715956128307084,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9071.525419604872
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 58.46345233895094,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8348.523847140066
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 45.47458612969099,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8325.13768091732
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 56.81044552027121,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9210.614799020108
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 58.80358364149168,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8294.804770060144
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 74.49953433835431,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6223.759797504549
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 53.52023521758584,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6828.747714583468
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 72.39746035930958,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8284.134151750684
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 75.85333736224658,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8090.597757496658
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 74.68835096779833,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8698.71706993842
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 63.36672776558859,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9064.402612526945
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 51.407318013396846,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6374.701079083475
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 54.8204557191555,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9685.736486886877
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 70.18085437997793,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9789.129516351122
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 45.20986628686328,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8698.392738211192
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 54.93745426452335,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6698.509047783185
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 53.40011099871414,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5055.13472550693
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 49.01898040229453,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9707.182643006887
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 90.67655908438482,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5203.073651507121
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 73.11086560030571,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5420.241930008332
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 67.56719015967481,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6902.775677953829
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 48.636194898265856,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9567.00387346054
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 63.80770761407424,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8603.939192529555
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 77.4669966359197,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7382.02389679718
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 61.522363557472524,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8774.330656435091
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 59.626018459719475,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5078.546034516708
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 68.54902378594895,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6498.6363924847665
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 67.16576653301567,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6028.889421836544
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 68.22093793376155,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8896.09337967122
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 64.38909093981962,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9196.64123438514
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 58.374457689714376,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6766.371437029699
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 58.595759673032894,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9854.937870667793
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 59.66105239678992,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9771.700682707666
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 60.94207742300609,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8056.483202192962
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 66.5898973144755,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5790.046229667266
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 49.01009134705174,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5136.1074572740845
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 43.88484223849443,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7659.637024465519
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 52.713658759617616,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9187.949384683729
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 62.27953434893377,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9868.843229421163
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 43.671088583432585,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5817.2569776271785
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 64.61880332689672,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5742.091072745161
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 72.13596730264231,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8804.47903976982
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 59.561145807864634,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9924.042745091034
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 74.56429984100902,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 61.457287987262994,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 5,
+    "rul_hours": 265.52460200100563
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 87.35545514997668,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 66.18558023618984,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 369.27451183176504
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 62.852339260723426,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 63.888327620975865,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 6,
+    "rul_hours": 457.72115071953505
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 77.07578820633105,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 68.79803568690453,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 6,
+    "rul_hours": 84.12152411688972
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 79.94943836689158,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 61.71957521063343,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 5,
+    "rul_hours": 185.24937812403678
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 60.50821213230653,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 49.74813416861632,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 5,
+    "rul_hours": 417.04700956395715
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 65.46672729868499,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 65.99982871740337,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 468.30178878590664
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 67.56310435392534,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 57.25417837912138,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 396.2672720457605
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 64.27399197029379,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 64.17609481310768,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 148.70373151988238
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 61.82595810800929,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 56.47728617491434,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 328.89467499707933
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 88.8524421892289,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 83.74234099081531,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 59.96909150461742
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 66.18639304775554,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 62.03594750203558,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 220.4537567575337
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 64.75578981457106,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 50.34153715947385,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 40.85793104874723
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 75.75831453399537,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 56.91984329680396,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 9,
+    "rul_hours": 75.44323320698649
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 68.99979051396352,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 66.91474528772632,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 8,
+    "rul_hours": 303.0214112454898
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 83.4701233369936,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 44.579288579058264,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 36.09819885093051
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 62.96672850648702,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 59.35917437831786,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 326.9335391935292
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 61.56047077230601,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 69.81079017859211,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 308.0272973858498
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 62.18675345845503,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 76.69132836572275,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 248.7770766758344
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 64.31981968324715,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 43.633230727824156,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 314.567301242809
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 70.58840493163497,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 63.80611947899112,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 210.24627614537036
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 79.14839381747076,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 62.128792448197274,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 5,
+    "rul_hours": 476.4517684726088
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 68.88891187267775,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 56.825850624022436,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 407.24391366194857
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 81.9644131887539,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 54.2656078344789,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 164.68317850051335
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 64.24816853744365,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 66.12858247566433,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 410.86706470855245
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 83.81863570985038,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 67.65027301581388,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 6,
+    "rul_hours": 39.97563629994716
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 84.26490481893418,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 68.41930174957284,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 8,
+    "rul_hours": 262.8609842207735
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 62.26966289045255,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 70.37638689558405,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 427.55241081714667
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 63.43218132934271,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 62.013373088483526,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 443.12487865473116
+  },
+  {
+    "machine_model": "motor_abb_m3bp_002",
+    "load_percent": 61.987147381828755,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 62.431211924751594,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 201.4631252736663
+  }
+]

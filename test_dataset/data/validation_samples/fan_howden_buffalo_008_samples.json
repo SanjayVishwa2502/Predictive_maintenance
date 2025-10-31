@@ -1,0 +1,1002 @@
+[
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7516.065214301103
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7809.793724205956
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8133.765143973156
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8356.222440531592
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9717.425182384693
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6505.638365868921
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7365.490894850529
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9427.727322949679
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8410.615784364336
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8428.129102245475
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8703.70551439996
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5919.512884145094
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7589.2461304033095
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6423.124396606718
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7613.2633075249905
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7066.628829872458
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6875.367892964955
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9998.677778331192
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6020.476622942304
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8501.980477469653
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7258.485057903883
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9329.911753789062
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5181.901652895376
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7712.080867041761
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9847.635886123891
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9368.643854966267
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8997.307375457156
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7600.325488102435
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5242.47101407346
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8716.208486052437
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7356.036052148955
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6815.635429541913
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5257.080637820913
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7734.902544604969
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6362.014097259229
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8588.554313434235
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5225.12658148587
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7688.384777191051
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5701.270409073114
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6812.346155683243
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5982.8826866884765
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9472.701967715453
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8588.614043169211
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5531.708815701746
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5443.93945059502
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5902.426958452256
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9986.898335455837
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6824.977494817802
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9634.785901529334
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5751.6832366406525
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7952.878969310394
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7747.4104426134145
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9256.519390157559
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8777.76084286695
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6894.404819556626
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5226.563287449055
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6960.639916222954
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8835.02514084925
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6581.4599418375155
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9242.852264715542
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5584.161390726266
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9824.629140509058
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7237.667078946379
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5410.420191762822
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8651.449588422962
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6832.8532837089215
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6580.56959697138
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8601.081134387397
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7252.31285420574
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5415.610939646141
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 80.93193240771075,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 334.8871166325517
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 80.42515908972808,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 289.87800831299455
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 74.92122074366412,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 8,
+    "rul_hours": 401.07315879837176
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 60.209986054242485,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 41.47691996708235
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 79.7696687256302,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 122.70793919831205
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 61.46446510211383,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 340.59159724618377
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 68.95749512770463,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 48.03216538746866
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 74.56927455108826,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 476.4944463945193
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 63.469914587444116,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 20.671965687594906
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 71.7253197585959,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 120.1245588062192
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 82.13381665511105,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 7,
+    "rul_hours": 130.48457994133275
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 89.21110003336028,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 190.51609972390256
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 68.3478954196965,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 391.8556022180007
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 65.19180098189402,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 8,
+    "rul_hours": 307.558423130266
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 84.71841983181059,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 131.74230980749337
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 81.48741955802488,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 44.01248884485053
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 84.35818965603131,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 315.92974038717165
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 67.71245365945445,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 6,
+    "rul_hours": 495.4115674059977
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 83.67041490497303,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 345.6990503850667
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 77.60332312281847,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 447.5446569611303
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 73.03337047993243,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 163.91347614453207
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 81.5445990387573,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 9,
+    "rul_hours": 267.5633390689277
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 63.40086214988045,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 8,
+    "rul_hours": 44.47165680472835
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 72.42044832396316,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 6,
+    "rul_hours": 177.17158556748794
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 74.14609313280688,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 206.33927610551075
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 84.12287125939861,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 8,
+    "rul_hours": 343.9933859052548
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 65.38372216349839,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 90.59663872351955
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 89.14927355528673,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 7,
+    "rul_hours": 259.56711856292554
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 69.29812343062092,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 481.53781334649267
+  },
+  {
+    "machine_model": "fan_howden_buffalo_008",
+    "load_percent": 66.37376716905686,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 15.736828277540624
+  }
+]

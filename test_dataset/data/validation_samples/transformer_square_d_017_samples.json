@@ -1,0 +1,1002 @@
+[
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9079.286551505842
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7469.232607147635
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8958.150823628243
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5776.66394889265
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5494.180958803933
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5154.771711577698
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8237.050537723711
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6626.7852749245485
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6445.928319128936
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9305.318263639758
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5364.644763645941
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9958.295716166796
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9196.537618012893
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5478.738388826168
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8326.18105437396
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5688.146220492908
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6285.640577138188
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5852.602532741768
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7190.433202998524
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6687.008618435673
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9652.325134173383
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8289.387289187658
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9382.49710758307
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6425.567667532331
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7414.404757065733
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6385.702359916919
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9552.547616530042
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6785.369948577966
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9223.638959730586
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6513.299235661887
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9580.987600408818
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6586.5734211969275
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6936.409348018769
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8755.097846915225
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6126.25248129203
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6648.965368649127
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5318.798196944507
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8470.09142970557
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8255.176799833043
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7832.425394766562
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5008.683529810134
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8344.734136993427
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8205.751776998237
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7675.6198128140095
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6317.464590858156
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9434.511864325288
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6052.030360106062
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5462.361223616529
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5306.129741270734
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5111.530334761094
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5028.022499226623
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7473.102434242029
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9941.98574990129
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9669.819293840832
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9430.266571725708
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9801.955024947332
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8252.038652948633
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8194.00268809716
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5358.018572413138
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8627.939530080503
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5957.568137612794
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7788.168552190318
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9751.399533940219
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7951.192313218254
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6427.85396266753
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8503.25825683778
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5437.072208812493
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5155.003331565221
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9287.821331075555
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7905.060083798615
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 64.1646731104628,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 90.03054138417174
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 82.37928930164239,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 96.18791270375488
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 86.90572902634709,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 7,
+    "rul_hours": 380.56415108292964
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 65.21640679627652,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 264.30565332239325
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 67.31955422817512,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 277.651639191186
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 60.10999642661394,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 219.03097775029036
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 71.15999127379092,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 350.82589567075524
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 62.04135990871932,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 9,
+    "rul_hours": 336.33846547002065
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 75.49856879650449,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 8,
+    "rul_hours": 49.70855158257986
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 62.053540097558866,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 5,
+    "rul_hours": 151.33807598439486
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 80.09659893810635,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 161.49337335616968
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 67.69061674519385,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 7,
+    "rul_hours": 72.75519208344649
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 71.74267465145928,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 110.79120668312888
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 81.78571223590913,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 228.00369448553764
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 85.17996561945131,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 5,
+    "rul_hours": 213.46707263556388
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 63.65182003788717,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 111.65956693633916
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 81.75026316990872,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 57.61507719989
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 83.0058772395779,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 6,
+    "rul_hours": 327.7915643832903
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 74.66872490145626,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 9,
+    "rul_hours": 238.87146156154827
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 77.14374540066972,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 277.19891643827447
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 87.303775700969,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 298.2942703760848
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 74.83837451644916,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 60.58758439969563
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 85.87041942990788,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 78.48011986938563
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 61.5188097491189,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 106.31465153924863
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 63.767351879284384,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 7,
+    "rul_hours": 230.55177395329153
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 76.86719929314522,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 55.89061257727258
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 61.433848574452995,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 152.3331348402669
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 66.2587837543644,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 9,
+    "rul_hours": 421.16853105453663
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 70.65538270886668,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 8,
+    "rul_hours": 467.6237991771182
+  },
+  {
+    "machine_model": "transformer_square_d_017",
+    "load_percent": 89.1110057238078,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 7,
+    "rul_hours": 99.06299543198888
+  }
+]

@@ -1,0 +1,20 @@
+Chosen synthetic data approach for Rotating Machinery (regeneration run)
+
+Recommendation: Use a Tabular GAN (CTGAN) with conditional generation on failure mode labels.
+
+Why CTGAN?
+- Sensor outputs for PdM are largely numeric tabular features (FFT amplitudes, RMS, temps, currents). CTGAN is designed for tabular data and handles mixed-type distributions well.
+- CTGAN supports conditional sampling (generate samples for specific failure modes or normal operation), which we need to produce labeled examples across many fault classes.
+- It scales to large sample counts (50k+) and integrates with the SDV ecosystem for validation tools.
+
+Alternative / Notes:
+- If you later need realistic time-series sequences instead of single-snapshot feature vectors, consider TimeGAN or a sequence-aware GAN.
+- For primarily continuous numeric features with few categories, TVAE is also viable and sometimes more stable; CTGAN is preferred when categorical fields are present or complex multimodal distributions exist.
+
+Next steps (automated):
+1. Implement a data generation script using CTGAN (conditional on `failure_mode`).
+2. Use the `config/data_schema.py` field definitions to synthesize base distributions and then train CTGAN.
+3. Generate 50,000+ synthetic samples with a configurable normal:failure ratio (default 70:30).
+4. Add statistical validation (KS-tests, feature correlations) and a small visual report.
+
+I'll proceed to implement the CTGAN generator next (create script, requirements, and a small runner). If you'd like a different ratio or want sequence generation instead, tell me now; otherwise I'll use 70% normal / 30% faults split by default.

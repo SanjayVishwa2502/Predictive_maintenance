@@ -1,0 +1,228 @@
+{
+  "machine_id": "MOTOR_SIEMENS_1LA7_001",
+  "category": "motor",
+  "manufacturer": "Siemens",
+  "model": "1LA7 113-4AA60",
+  "serial_number_pattern": "1LA7-XXXX-YYYY",
+  
+  "specifications": {
+    "power_rating_kw": 5.5,
+    "power_rating_hp": 7.5,
+    "rated_speed_rpm": 1500,
+    "voltage_rating": 400,
+    "rated_current_amps": 11.6,
+    "frequency_hz": 50,
+    "poles": 4,
+    "efficiency_class": "IE3",
+    "frame_size": "IEC 132M",
+    "weight_kg": 95,
+    "mounting": "Foot-mounted (B3)",
+    "insulation_class": "F",
+    "protection_class": "IP55",
+    
+    "bearing_drive_end": {
+      "type": "6208-2Z",
+      "manufacturer": "SKF",
+      "balls": 8,
+      "pitch_diameter_mm": 54,
+      "ball_diameter_mm": 8,
+      "contact_angle_deg": 0
+    },
+    
+    "bearing_non_drive_end": {
+      "type": "6207-2Z",
+      "manufacturer": "SKF",
+      "balls": 8,
+      "pitch_diameter_mm": 47,
+      "ball_diameter_mm": 7,
+      "contact_angle_deg": 0
+    },
+    
+    "lubrication": {
+      "type": "Grease",
+      "grade": "NLGI 2",
+      "relubrication_interval_hours": 2000
+    }
+  },
+  
+  "baseline_normal_operation": {
+    "operating_conditions": {
+      "ambient_temp_min": 20,
+      "ambient_temp_max": 40,
+      "humidity_max_pct": 95,
+      "altitude_max_m": 1000
+    },
+    
+    "vibration": {
+      "rms_velocity_mm_s": {"min": 0.7, "typical": 1.2, "max": 1.8},
+      "peak_velocity_mm_s": {"min": 2.5, "typical": 4.5, "max": 7.0},
+      "crest_factor": {"min": 2.5, "typical": 3.2, "max": 4.0},
+      "kurtosis": {"min": 2.5, "typical": 3.0, "max": 3.5},
+      "iso_10816_zone": "A",
+      "comments": "Measurements at bearing housing, horizontal direction"
+    },
+    
+    "temperature": {
+      "bearing_de_temp_c": {"min": 45, "typical": 55, "max": 65, "alarm": 80, "trip": 90},
+      "bearing_nde_temp_c": {"min": 40, "typical": 50, "max": 60, "alarm": 75, "trip": 85},
+      "winding_temp_c": {"min": 60, "typical": 72, "max": 85, "alarm": 100, "trip": 120},
+      "frame_temp_c": {"min": 40, "typical": 50, "max": 65},
+      "thermal_time_constant_min": 45,
+      "comments": "Class F insulation, max winding temp 155°C per design"
+    },
+    
+    "acoustic": {
+      "sound_pressure_level_db": {"min": 62, "typical": 68, "max": 74},
+      "measurement_distance_m": 1,
+      "comments": "Per ISO 1680 standard"
+    },
+    
+    "electrical": {
+      "no_load_current_amps": 4.2,
+      "full_load_current_amps": 11.6,
+      "starting_current_multiplier": 6.5,
+      "power_factor_100pct": 0.86,
+      "power_factor_75pct": 0.84,
+      "power_factor_50pct": 0.78,
+      "power_factor_25pct": 0.62,
+      "efficiency_100pct": 0.895,
+      "efficiency_75pct": 0.905,
+      "efficiency_50pct": 0.892,
+      "efficiency_25pct": 0.835,
+      "phase_imbalance_max_pct": 1.0,
+      "thd_max_pct": 5.0
+    },
+    
+    "load_profiles": {
+      "25_pct_load": {
+        "current_amps": 3.5,
+        "vibration_rms_mm_s": 0.9,
+        "bearing_de_temp_c": 48,
+        "power_factor": 0.62
+      },
+      "50_pct_load": {
+        "current_amps": 6.2,
+        "vibration_rms_mm_s": 1.1,
+        "bearing_de_temp_c": 52,
+        "power_factor": 0.78
+      },
+      "75_pct_load": {
+        "current_amps": 9.1,
+        "vibration_rms_mm_s": 1.3,
+        "bearing_de_temp_c": 58,
+        "power_factor": 0.84
+      },
+      "100_pct_load": {
+        "current_amps": 11.6,
+        "vibration_rms_mm_s": 1.6,
+        "bearing_de_temp_c": 63,
+        "power_factor": 0.86
+      }
+    }
+  },
+  
+  "fault_signatures": {
+    "bearing_outer_race_defect": {
+      "description": "Defect on outer race of bearing",
+      "bpfo_frequency_multiplier": 3.572,
+      "vibration_rms_increase_factor": {"early": 2.0, "moderate": 3.5, "severe": 6.0},
+      "crest_factor_increase": {"early": 5.0, "moderate": 7.0, "severe": 10.0},
+      "kurtosis_increase": {"early": 5.0, "moderate": 8.0, "severe": 12.0},
+      "temp_increase_deg_c": {"early": 10, "moderate": 20, "severe": 35},
+      "acoustic_increase_db": {"early": 5, "moderate": 10, "severe": 18},
+      "typical_progression_hours": 240,
+      "detection_method": "Envelope analysis, high-frequency acceleration",
+      "severity_levels": {
+        "early": "Detectable by vibration analysis, no temperature change",
+        "moderate": "Audible noise, elevated temperature, visible in FFT",
+        "severe": "Loud grinding, very hot bearing, imminent failure"
+      }
+    },
+    
+    "bearing_inner_race_defect": {
+      "description": "Defect on inner race of bearing",
+      "bpfi_frequency_multiplier": 4.428,
+      "vibration_rms_increase_factor": {"early": 2.2, "moderate": 4.0, "severe": 7.0},
+      "crest_factor_increase": {"early": 5.5, "moderate": 8.0, "severe": 12.0},
+      "temp_increase_deg_c": {"early": 15, "moderate": 25, "severe": 45},
+      "typical_progression_hours": 180,
+      "comments": "More severe than outer race due to load zone"
+    },
+    
+    "unbalance": {
+      "description": "Mass imbalance on rotor",
+      "dominant_frequency": "1X RPM",
+      "vibration_rms_increase_factor": {"light": 2.0, "moderate": 3.5, "severe": 6.0},
+      "radial_vibration_dominant": true,
+      "axial_vibration_ratio": 0.3,
+      "temp_increase_minimal": true,
+      "bearing_temp_increase_deg_c": {"light": 2, "moderate": 5, "severe": 10},
+      "causes": ["Material buildup", "Erosion", "Missing balance weight", "Thermal distortion"],
+      "balancing_standard": "ISO 1940/1"
+    },
+    
+    "misalignment": {
+      "description": "Shaft misalignment (angular or parallel)",
+      "dominant_frequencies": ["1X RPM", "2X RPM", "3X RPM"],
+      "2x_rpm_dominant": true,
+      "vibration_increase_axial": "High",
+      "temp_increase_deg_c": {"light": 8, "moderate": 15, "severe": 25},
+      "types": {
+        "parallel": "High 2X radial, moderate axial",
+        "angular": "High 2X and 3X, very high axial"
+      }
+    },
+    
+    "mechanical_looseness": {
+      "description": "Loose mounting bolts, bearings, or structural",
+      "harmonics_present": "Multiple (1X, 2X, 3X, 4X...)",
+      "2x_rpm_very_high": true,
+      "non_integer_harmonics": true,
+      "directional_variation": "High",
+      "temp_increase_minimal": true
+    },
+    
+    "broken_rotor_bar": {
+      "description": "Broken or cracked rotor bar (squirrel cage motors)",
+      "sidebands_around_line_frequency": true,
+      "sideband_spacing_hz": "2 * slip * line_frequency",
+      "current_signature_primary": true,
+      "vibration_increase_moderate": true,
+      "torque_pulsation": true,
+      "temp_increase_deg_c": {"early": 5, "moderate": 12, "severe": 20},
+      "detection_method": "Motor current signature analysis (MCSA)"
+    }
+  },
+  
+  "maintenance_schedule": {
+    "visual_inspection_hours": 500,
+    "vibration_monitoring_hours": 1000,
+    "thermography_hours": 2000,
+    "bearing_relubrication_hours": 2000,
+    "bearing_replacement_hours": 20000,
+    "winding_insulation_test_years": 3,
+    "overhaul_hours": 40000
+  },
+  
+  "data_sources": [
+    {
+      "type": "Manufacturer datasheet",
+      "source": "Siemens Industry Catalog",
+      "url": "https://mall.industry.siemens.com/mall/en/catalog/products/10028160",
+      "date_accessed": "2025-10-29"
+    },
+    {
+      "type": "Bearing specifications",
+      "source": "SKF Bearing Catalog",
+      "url": "https://www.skf.com/group/products/rolling-bearings/ball-bearings/deep-groove-ball-bearings",
+      "date_accessed": "2025-10-29"
+    },
+    {
+      "type": "Vibration standards",
+      "source": "ISO 10816-1:1995 (now ISO 20816-1:2016)",
+      "details": "Mechanical vibration - Evaluation of machine vibration by measurements on non-rotating parts"
+    }
+  ],
+  
+  "notes": "This is a template profile. Fill in actual specifications from manufacturer documentation for each specific machine model."
+}

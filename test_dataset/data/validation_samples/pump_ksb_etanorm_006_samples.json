@@ -1,0 +1,1002 @@
+[
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 66.136493453141,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7041.784804108469
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.52568147288223,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5198.406331570505
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 56.482298462338875,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5922.3134804450465
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 71.35885866109291,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9783.74055805232
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 57.073068607860385,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7902.176155967753
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 60.48753610898151,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9678.384265869057
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 62.33482103791699,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7104.770912293525
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 50.64926048264341,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6778.684199005965
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 68.69462334948734,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8477.911767025953
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 73.37792248165175,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6318.151728712091
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 60.91067891603936,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5453.470417847822
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 46.16732474724478,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7408.146790370873
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 59.08185591563648,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6661.742348681681
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 68.20876067461039,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7610.8776736340715
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 61.48096297786548,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8020.2254704874595
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 62.07721620774421,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6498.257187864652
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 70.16236647029675,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8445.380495746012
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 68.01451190475484,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9895.555079378772
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 59.72689503838647,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5481.440034104022
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 73.4552081666672,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8587.131607248613
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 64.6526095660986,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7751.7682853167
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 57.09195396762863,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5091.717234131402
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 76.40529036197492,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7138.459663894577
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 69.51153036860619,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9945.165056430982
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 67.01495852297867,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8660.77928341956
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 69.33044308846978,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5698.782044384308
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 64.38639308594662,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5226.793266954738
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 79.3689294422683,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8258.798349883096
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 67.32170705561605,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8318.673081740773
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 61.3649312683466,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8020.484298017429
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 59.008051800895686,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9773.364392345322
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 70.35488473188579,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7078.513546179236
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 54.697076162668026,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8796.573565542089
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.44480192783637,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7540.820241803534
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 65.45200165106942,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6890.641449311381
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 59.02331035199431,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5679.180333183234
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 61.421304682458555,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7441.918498657851
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 74.17191367446358,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6983.505559905615
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 57.49002541400337,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5655.065464024537
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 79.47412608670341,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6229.04527992319
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 65.72572866750595,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7895.0557411303025
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 64.413828592883,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5909.377961864688
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 70.18451900925595,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9840.0727969519
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 60.827068326358074,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6067.073181098811
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 83.40148251496511,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7277.893067601772
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 79.71096255532169,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6003.970515731765
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 57.371256195905005,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8947.885447069752
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 59.64962106988302,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7328.333523410651
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 47.260612004675814,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8275.030650219354
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 72.73598810235696,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7445.75075035518
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 68.86296021371739,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7467.761787852851
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 64.05857157442676,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7049.594791147676
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 67.25896077717907,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7891.713723558041
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 81.27527852341579,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8200.05769291587
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 56.39846970557875,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7621.325701784113
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 69.23846266349327,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6935.481438664664
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 80.19069072391154,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6016.668826150453
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 73.4453318676336,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8212.550213682369
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 76.7163599663546,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7550.009471931482
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 62.45194349408325,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7128.049763253481
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 81.06851105783636,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8724.902716646007
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 56.64522144087365,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8997.997835544007
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 66.87539288737487,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5175.205885040169
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 80.98263060286618,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5953.492882207483
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 62.40381614346337,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8461.860390856167
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 54.71652289715205,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7504.923153183359
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.57301410492373,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9429.065711659448
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 64.85655334458582,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8412.39857511797
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 87.16369293765865,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9663.619997386279
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 60.705577721018685,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5930.062400288627
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 86.73710365477473,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 73.60567396408864,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 9,
+    "rul_hours": 271.3674784405618
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 78.84307326471043,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 60.1007169573461,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 66.99064393675708
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 83.2590905752943,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 67.74817637226549,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 286.8155225893164
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 79.47368067888073,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 57.31346825696844,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 310.20193009577054
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 75.11261384231696,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 68.13590215315392,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 6,
+    "rul_hours": 189.98311952587142
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 70.9645053709926,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 50.98132777164056,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 9,
+    "rul_hours": 37.12850564400493
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 83.3890479922463,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 49.43641825071329,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 5,
+    "rul_hours": 271.437280286883
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 81.80887170198876,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 80.76663311996754,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 7,
+    "rul_hours": 291.77487551646044
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 78.06229191381837,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 76.43051810752752,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 147.14158494866115
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 72.95255025245189,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 73.7530517657836,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 6,
+    "rul_hours": 246.31262024312036
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 85.65082713423354,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 48.999673928564874,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 37.60068270111844
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 88.43437106712616,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 80.88271223476187,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 274.13932798872474
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 80.02743760009909,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 53.69181237406001,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 57.29410398871992
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 67.56632678861038,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 64.72762234832965,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 178.79172798734356
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 69.61803182116967,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 66.79741486382478,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 223.42118678617877
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 72.29911099966823,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 59.6768803289644,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 183.67237578854034
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 65.00885385343948,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 58.23749773225544,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 8,
+    "rul_hours": 244.25133816228023
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 80.9381858205046,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 70.05073644511977,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 110.82594482539584
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 80.39474475335373,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 43.716327970141904,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 5,
+    "rul_hours": 344.5156877773204
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 87.09275793244016,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 75.51640499510916,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 188.54806085752307
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 71.6742551678196,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 68.68500020678398,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 7,
+    "rul_hours": 161.32626851866362
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 87.7359003469808,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 80.22989272177836,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 111.22893852730762
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 72.32029570018605,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 68.04920484584846,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 7,
+    "rul_hours": 163.23373298054327
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 75.31274440899669,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 73.80260035350473,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 8,
+    "rul_hours": 102.02169128766221
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 67.79379171198964,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 76.61513716811848,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 8,
+    "rul_hours": 376.7011188270257
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 86.72853094806574,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 62.13874285385083,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 175.80886303300528
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 67.13281814594417,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 42.00448817779632,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 63.585644404844004
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 67.57312644157705,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 64.13037930211472,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 6,
+    "rul_hours": 19.455363985241306
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 89.94194577974285,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 50.010235398498494,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 22.913337535616485
+  },
+  {
+    "machine_model": "pump_ksb_etanorm_006",
+    "load_percent": 88.59760286118907,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 63.75093798408299,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 8,
+    "rul_hours": 218.72274361500695
+  }
+]

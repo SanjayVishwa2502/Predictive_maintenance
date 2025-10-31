@@ -1,0 +1,1002 @@
+[
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 57.34710842166918,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5298.856335225293
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 39.78429280125869,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5950.282301723375
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 59.42911707793728,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6724.119759333497
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 51.431370462815906,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5600.221843306639
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 61.12925731056749,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8854.144914474065
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 60.08486301578712,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6058.807217431621
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 62.46564536598019,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9750.727727615576
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 58.84514536943832,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5856.283834509218
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 35.83623153013781,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8780.070483584315
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 69.39614683900194,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8972.311822542153
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 46.48481842615389,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8054.126826017935
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 83.49046246950884,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5773.183788986398
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 41.65324786461079,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7828.680231436656
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 66.97752962602037,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6792.013402700936
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 54.12981070165939,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5045.056185885408
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 57.25611541763256,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7559.209055956857
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 51.21076410773685,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6010.910845696571
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 61.695495955119966,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7994.772677602381
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 60.559196521296485,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7554.612378359416
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 56.09986104872709,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6508.593005207411
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 67.2336023072596,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8246.135020249778
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 60.87138671740688,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7089.296096873615
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 58.79809916648753,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9823.700894929623
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 68.33976717477319,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8713.730891455256
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.28965593099798,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6742.1345137923545
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 64.92311167679914,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7319.449490989509
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 62.68676118840871,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6940.317131236693
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 50.02850584799309,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9076.595923113104
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 64.8165684210268,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9435.501727108418
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 57.09587886321373,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7087.817779804713
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 57.56421672015466,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5587.599491331979
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 58.81129129574665,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6680.608788939583
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 59.32946307271161,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7985.15857902017
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 56.113493381276896,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7804.266981601395
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 63.89064064587507,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9618.118788863248
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.06029544535277,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7273.838924106994
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 48.4936057323595,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5142.83279783727
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 54.12785185802719,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8086.272570780287
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 66.13153289945505,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7225.417767409777
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 59.39763365754555,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7646.724479644208
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 60.02502725256677,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8768.635398986044
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 53.115009574331864,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5099.256891088126
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 64.80082841704241,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6759.989360571758
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 48.86388830551265,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7114.320718804957
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 51.99238474541072,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9292.231485820379
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.909369325892925,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7086.160802582699
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 61.59033607240613,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5466.073825489095
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 58.904342318720886,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5432.687969109527
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 63.374564782296325,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9732.221183036683
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 57.41085621747837,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7263.2082982703405
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 56.89809315060928,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7803.394534470926
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 50.21278876497352,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6411.268655623063
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 52.24195029383609,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9568.84624077627
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 51.40432603204282,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5495.953175641021
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 54.955504908620554,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6182.359619348816
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.781934938978054,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5700.20336880118
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 47.43211242347179,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9875.028181116602
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 53.29020261754411,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5805.284192485503
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 63.4105790547512,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6910.771561402159
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 66.56102834550765,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8742.537025616093
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 65.2683191201011,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7754.974536706017
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 61.3060338842133,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9079.002411897804
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 64.26866645366296,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6997.527190603907
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 53.1764495127171,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6153.366521385974
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 51.70561193944421,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7985.182422899621
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 42.263585484968814,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8141.266405261527
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 62.20030566943275,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5714.465017118977
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 72.45838219388912,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6580.6046308827335
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 47.60048721775068,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5039.6110981397105
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 57.132166774353514,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6651.679645048811
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 82.65672652601305,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 58.95290283770153,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 243.1528051764243
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 60.39311988620304,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 49.127660885564744,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 225.91659961434567
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 83.75997032733977,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 64.36897172091294,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 404.5227854953129
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 89.47601193719002,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 53.009722291722355,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 8,
+    "rul_hours": 307.4248431828276
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 79.48798741385822,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 44.35094135060625,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 5,
+    "rul_hours": 351.2299263786809
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 62.216399604826066,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 57.03033548605143,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 493.8649560074437
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 68.4800579880643,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 42.529975793705745,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 33.62419618794802
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 82.04559137859775,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 62.72998694492453,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 403.27064267373663
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 87.91380957265626,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 65.6614159257156,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 8,
+    "rul_hours": 322.8199847931148
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 83.08622912411315,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 66.64857858248646,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 5,
+    "rul_hours": 92.49719721661629
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 64.15262624876806,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 72.50458817692686,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 230.8019724705202
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 79.23144671493836,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 54.81537796215262,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 393.1270273473054
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 78.4831804181116,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 50.293610850701725,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 48.23447894178267
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 61.11262066388902,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 59.78223630519232,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 5,
+    "rul_hours": 431.79428475165656
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 73.6959844162895,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 45.84456193956106,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 14.563539858933439
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 63.72456316125299,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 52.145358026581555,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 300.6711958737394
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 82.33175576266825,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 64.74455826596281,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 487.5722211685764
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 80.81369522501366,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 65.67109421338822,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 322.3620560314965
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 70.19441255884115,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.621394419375854,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 7,
+    "rul_hours": 417.70849123679517
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 84.75121615472878,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 36.39357244570909,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 5,
+    "rul_hours": 236.46322136380186
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 64.45384263084004,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 57.683101204919474,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 9,
+    "rul_hours": 387.4688934865308
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 60.445823047423175,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 57.07286252440869,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 322.76340885815745
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 76.30860777256808,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 30.971549085551732,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 6,
+    "rul_hours": 491.50595493116435
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 77.54293004634421,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 44.30608579910857,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 9,
+    "rul_hours": 436.10727960022626
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 74.53798290205543,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 40.47383952823852,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 5,
+    "rul_hours": 116.9915383966751
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 61.222487050203114,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 69.00199718665898,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 377.155351609025
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 62.57511676501835,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 47.79214255410863,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 398.0223275418147
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 80.70946497510307,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 68.19623519620382,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 7,
+    "rul_hours": 26.90981508018966
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 68.87373554957935,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 45.655964231182715,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 181.10206172152647
+  },
+  {
+    "machine_model": "pump_flowserve_ansi_005",
+    "load_percent": 75.55280788590093,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 41.752688887283725,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 6,
+    "rul_hours": 116.87962641956203
+  }
+]

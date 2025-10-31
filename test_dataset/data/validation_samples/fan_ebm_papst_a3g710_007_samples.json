@@ -1,0 +1,1002 @@
+[
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8822.093161351706
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9432.876120204688
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8018.266434737955
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7307.157044654643
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9172.296988226166
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5083.4230299717
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9730.063082594772
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5617.055704577127
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7552.982433887986
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8973.00831104654
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7440.440456476046
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5497.089668087346
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7350.953711443075
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6484.0026041713345
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5619.233704426066
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5712.924280570226
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9008.388079501527
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5500.871931817647
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9340.51300739429
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5927.5221638942685
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8148.423384759486
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8376.068582745376
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8624.756555539152
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5057.06776353001
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5139.268825328273
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9546.105451895888
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9477.37654885457
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5593.645317080373
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6898.574911517973
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5588.249267847522
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7461.925593500006
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5119.1124127644425
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6477.459906147557
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7351.764659026345
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5055.7719146757345
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5134.973124110578
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8005.75228477778
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5781.533291699176
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6961.9953120313985
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6997.881307065722
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9025.456235117434
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6361.844614756919
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5411.150146615481
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6616.188204819415
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9258.248191233655
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5479.898970942925
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9022.43956053346
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6173.265886623547
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9948.120461071128
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7102.57025217501
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5284.091655638496
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6214.927161819574
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8431.608511591245
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5820.754024008753
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5923.6312995333865
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8140.467189684042
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5619.680942369676
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8380.066439949196
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8145.451673983868
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7502.007731146405
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8278.528484661067
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9207.733372161376
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5126.070451875288
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5416.049273245427
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8034.2465524146955
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5642.979209140489
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5519.765935638827
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7688.91748025914
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6926.188867008332
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5260.627023878759
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75.74751340271476,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 5,
+    "rul_hours": 95.55371587882323
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 83.25273399431094,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 7,
+    "rul_hours": 78.12618633839558
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 62.466232153446356,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 449.9767221050923
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75.53333589968022,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 116.14340506915484
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 73.12402748001777,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 176.44527285288092
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 79.17520567538634,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 388.3581146030931
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 89.87689422442355,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 271.3304994936212
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 74.84581910785485,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 425.8743326235099
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 89.13068148749275,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 384.37351865419566
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75.60614815510148,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 484.70127394955637
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 65.22620369687405,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 9,
+    "rul_hours": 149.5514215913677
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 89.32751134046765,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 451.6007905870811
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75.35332967490211,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 8,
+    "rul_hours": 281.7799654618166
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 62.58289686969402,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 5,
+    "rul_hours": 493.4254189712835
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 80.56514312229386,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 309.64782453336034
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 75.11181343129743,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 5,
+    "rul_hours": 485.5682928256391
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 77.98986775563428,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 396.1256090188743
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 64.0519251787178,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 7,
+    "rul_hours": 87.0421986266442
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 68.65216668563147,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 314.3746143239446
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 89.19161667755222,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 209.2823637884062
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 60.964429367188416,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 8,
+    "rul_hours": 384.97627817508413
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 63.73179127092013,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 7,
+    "rul_hours": 135.08670370949847
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 71.33520711492453,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 450.96807069796546
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 87.95905984078004,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 479.17914930213465
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 71.18976752737457,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 208.93714946912567
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 60.72006339354417,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 5,
+    "rul_hours": 449.8024583698992
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 65.18209047913456,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 6,
+    "rul_hours": 58.8789063101078
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 60.64545504639582,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 163.70797663404738
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 74.22525646572413,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 74.51650390436176
+  },
+  {
+    "machine_model": "fan_ebm_papst_a3g710_007",
+    "load_percent": 62.785340779277476,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 248.01093787829058
+  }
+]

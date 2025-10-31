@@ -1,0 +1,1002 @@
+[
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5111.320948875072
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7810.76545228336
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6036.883284567515
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8006.794305171759
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7219.871697240105
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9164.43427339529
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7065.1761086913375
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9489.616705664204
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6957.4600674987005
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9101.702495662386
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8932.075840313064
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7999.567239472197
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6118.683079744439
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9361.458978739349
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6991.555034640791
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8230.74287991896
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8489.318127153132
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5374.882239574738
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7528.943808707775
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6212.41203580115
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8580.521614022335
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5289.026136685545
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9364.155669548418
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9557.56319121972
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8649.976281665135
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6817.962147720631
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5132.30860135332
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5617.175820377014
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5453.043295257136
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6107.762232936823
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6852.533872972683
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7398.505600084717
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5623.089200153108
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9760.155876849742
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6494.891498184246
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7905.85610729227
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9135.736981967906
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8515.676540184782
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9583.074015914757
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7884.703884002007
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8026.507631124305
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9750.205291826107
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9610.490669964103
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5818.0606165461795
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5468.864990070675
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9730.198427189342
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5773.619667520537
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8892.63292635409
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9666.266453784838
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5641.319241340134
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5327.985229460824
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9810.097901646513
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7402.051881892947
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7841.579704610531
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6796.020042593001
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9015.556785024175
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8293.401441821123
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7820.153295986349
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6819.037449129622
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6135.278129928033
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6375.398051187904
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8233.028216038976
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6760.102362678566
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9175.103033965792
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5490.431773511339
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9122.865250780853
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7515.916640863015
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7321.243426178173
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7424.2205871391925
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9552.613836173598
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 62.58847681047962,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 297.11044559541176
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 64.08499647442639,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 7,
+    "rul_hours": 344.49859581163287
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 89.02895876979036,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 325.216512494999
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 89.85615855452428,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 8,
+    "rul_hours": 109.66637357707471
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 66.43644723115483,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 51.96505049648508
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 66.48473325802985,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 8,
+    "rul_hours": 445.331776349862
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 75.18586989147464,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 9,
+    "rul_hours": 45.53491458169338
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 78.50949949297653,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 216.56765677733495
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 82.13106461737465,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 422.1968844638929
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 72.66425828480504,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 8,
+    "rul_hours": 95.1240178471365
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 84.20238566557673,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 221.77574931746702
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 63.487259319691226,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 6,
+    "rul_hours": 427.5178558657558
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 84.24182556934512,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 196.69845662718913
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 60.748623044167644,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 194.58539676298844
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 85.04631605110009,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 403.424648097498
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 82.90319298388474,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 6,
+    "rul_hours": 166.48740045095946
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 88.28492037761299,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 486.20130755560865
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 87.97319798997086,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 404.8851573665809
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 66.0254608586949,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 9,
+    "rul_hours": 336.08590624193346
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 88.22818594319317,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 8,
+    "rul_hours": 178.04260995756573
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 76.07314073629858,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 8,
+    "rul_hours": 39.183753636182004
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 88.73110317034408,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 17.483719897735917
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 86.28676270063981,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 454.80592784430286
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 79.43311265807185,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 291.2584661322367
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 60.602026217756844,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 155.7730016614126
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 69.57854888673866,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 125.4792382804874
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 73.85299679250717,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 7,
+    "rul_hours": 416.7790331435353
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 71.05795078787054,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 9,
+    "rul_hours": 170.679705504716
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 65.56329433815417,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 337.38432885265064
+  },
+  {
+    "machine_model": "conveyor_dorner_2200_013",
+    "load_percent": 88.47244403182904,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 245.51623780572967
+  }
+]

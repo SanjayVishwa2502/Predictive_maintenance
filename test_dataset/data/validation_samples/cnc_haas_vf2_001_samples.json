@@ -1,0 +1,1002 @@
+[
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5992.367795275725
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7463.058662796117
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6050.842712278812
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8857.163118657827
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6186.161647169938
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6354.002976008604
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6374.111987593538
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7498.543621438194
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7560.663110733696
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6078.034656348353
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8405.927421951907
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5342.850601854921
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9510.303919195274
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9421.515283914645
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8766.998585551039
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9400.320705458422
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5963.862376450695
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9551.292289792102
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6251.430508670566
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9152.873965069164
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9043.088947424123
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8017.5013887334135
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9654.239992322093
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5077.172516116571
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9211.446827410704
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6707.238512600688
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9216.301503632054
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5338.84993233238
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5824.883092299734
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9672.871310990558
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9285.211917758526
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6099.966474310638
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6630.780505036653
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8674.202052294055
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8896.507349721955
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5372.544883891509
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7620.287498331054
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9759.84472881938
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6871.885192382478
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7022.789134333521
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5989.493415867302
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6403.703050416103
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6992.986831838718
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6725.308001383686
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7302.3229593583255
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5363.857544972846
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5261.205101018038
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7473.884886197945
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7816.52614885874
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8377.698131651452
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5758.931310501115
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8659.443233947019
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6899.609160248768
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6161.811285397323
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5759.937351526385
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8282.004038516425
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5835.834008587534
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8759.549394220667
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9559.710034044263
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8986.959252299155
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8569.139806640826
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6392.126405460592
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7612.940908313596
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5043.036432629777
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9970.126767350317
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6669.5104564944895
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9795.823954242333
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8547.806333582426
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5594.088016298076
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9675.641786336182
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 74.05580591516338,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 87.31448367679629
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 84.26767278182523,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 342.55439324281446
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 73.4282079963158,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 12.654366775168532
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 89.08513031741626,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 7,
+    "rul_hours": 304.05856763828984
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 65.00108007426579,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 119.95642102998987
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 66.85062444160165,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 9,
+    "rul_hours": 242.45329196166102
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 70.21524180927011,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 474.7028306035909
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 66.05143748737216,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 216.89851297375563
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 68.33938920012989,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 153.34768994089694
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 62.98025408940145,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 463.8856957952299
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 85.75807238271392,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 8,
+    "rul_hours": 224.56938058281966
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 89.26157389270487,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 8,
+    "rul_hours": 286.8523896755182
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 74.4485569156432,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 7,
+    "rul_hours": 85.26973255264905
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 70.57467822564811,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 8,
+    "rul_hours": 498.7274640864036
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 85.9451257253608,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 5,
+    "rul_hours": 130.43914605670818
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 77.27483328010806,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 7,
+    "rul_hours": 201.73177041039455
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 66.9936950697917,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 499.9608603397906
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 74.54372968913083,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 261.6156783823498
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 76.53554905040028,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 101.78295881472545
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 87.70108163878974,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 191.49825547731155
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 88.6633099225229,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 142.05812600377146
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 81.63268036042437,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 54.90461971697108
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 81.11158377795017,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 6,
+    "rul_hours": 211.14761788595075
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 60.39798714996415,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 86.8700480571915
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 67.99178915879298,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 6,
+    "rul_hours": 370.5552254618361
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 64.40846775683335,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 440.7827933217527
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 70.85023092051357,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 467.3208051328252
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 87.6054849005137,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 336.3977651652918
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 73.42514709829526,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 5,
+    "rul_hours": 118.10193467243886
+  },
+  {
+    "machine_model": "cnc_haas_vf2_001",
+    "load_percent": 67.23668836378913,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 324.7318056740021
+  }
+]

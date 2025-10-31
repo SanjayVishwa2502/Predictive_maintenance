@@ -1,0 +1,1002 @@
+[
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 53.45614035064341,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7292.2021263192655
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 72.11641419952973,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5270.02232104241
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 80.11699284959417,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8596.075126562948
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 62.578368101275224,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6950.223899632583
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 70.06678684982793,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6115.734608045771
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 68.60337514118997,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7785.308364611946
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 77.31595777415487,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5574.17234958166
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 90.2396371077192,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6706.124888867246
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 70.41024068200737,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8868.765604875078
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 70.81074462238608,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9779.564676867873
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 77.5903977239894,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9236.45547656689
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 83.94863866775867,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9515.007916358545
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 62.92936593386222,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8183.558579010084
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 60.63588737846098,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7691.800714088946
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 74.85599516215754,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7540.371825844359
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 57.00704453784246,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8006.40498431244
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 74.30209991005015,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7190.67520019463
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 64.6047061860897,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5756.577137748758
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 80.48261872658996,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8842.676844930209
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 64.4215041811793,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8342.409053994728
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 81.98033921417104,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8707.688508195048
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 72.96786938547267,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9164.148984017713
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 65.33402334617558,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6517.550427260905
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 77.74794469965231,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9710.428018771501
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 74.37776328865226,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8741.97147559669
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 72.01748731909373,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8225.003988678833
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 81.93415771007771,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7346.076672820891
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 62.5175642581215,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7174.113783978566
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.11237637826777,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9798.152561467137
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 70.17179662629685,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6464.01163631159
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 90.81547658938469,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8417.151809765786
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 75.57570514530849,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5813.157931263998
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 80.28839477681643,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5535.036740407013
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 63.702667029159166,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5677.892609557012
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 74.68648885058242,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8281.52386586056
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 70.58630738214458,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8383.75745300891
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 78.29245602801427,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5222.390446444849
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 75.44582625408822,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5663.946312869206
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 75.05641256469166,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5654.223399144511
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 80.88522145585466,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6914.142447150487
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 70.94433987705027,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7022.862974915359
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 67.30204905339185,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8032.9857025717165
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 63.34716558102451,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9055.185052722014
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 75.59629425169447,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8982.79591777061
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 79.67542043094747,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6007.1971056634775
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 73.34175598667593,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7623.710417814083
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 82.38868282650695,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9691.744318442023
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 63.73172812713341,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7742.012473233635
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 54.54931515965681,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5950.589577099747
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 64.1606277807491,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7409.484982576609
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 43.131750847368195,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9139.951088663785
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 68.80314747441501,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5934.328021113945
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 50.82640041969866,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6097.989907044191
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 62.60296579099275,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9163.800122443
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 57.0733552414554,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8633.657650653908
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 75.83891014041512,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7411.492441387863
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 83.0048926481017,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6321.75187786087
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 54.832862333369135,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5876.412352349812
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 87.52779614661016,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5027.081454108604
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 64.80850073136017,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9371.229978209976
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 72.2432941140907,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7860.099256280718
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 77.677014489702,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6353.382396986897
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 52.307469644692176,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5486.855758354281
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 82.38897428867568,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5873.357695441219
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 69.79439158281798,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7403.911543262805
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 41.00164631682867,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9857.767812762304
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 74.16845172918039,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7819.297773924196
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 65.46599020086734,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5261.315647067738
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 83.65678983614202,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9834.153344104237
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 76.27190705160021,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5943.237332189321
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 64.77004764420825,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 70.86929466828866,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 401.09152610082555
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 85.70527275012611,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 76.3442563065506,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 381.48917240442626
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 60.080993684075096,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 80.25287139092318,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 42.56651025485104
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 84.62066514172268,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 82.67336859644442,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 8,
+    "rul_hours": 44.33710128597754
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 81.28648389736844,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 77.23659553320275,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 318.7903889318769
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 69.63101643785677,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 84.63156200197946,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 229.6747721232482
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 61.16942581395605,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 78.05963992370016,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 132.1668522621234
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 72.74138589218316,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 79.99768171828258,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 323.1657171095449
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 84.02246016351086,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 86.73331412609109,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 31.61829361557616
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 71.22918857406508,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 86.46246725425587,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 143.9109044693656
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 70.28716732067784,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 80.6058189592843,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 8,
+    "rul_hours": 266.322305594591
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 86.65548534300228,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 71.49666487751041,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 478.19990512889524
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 60.96971192136992,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 83.6263210631656,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 8,
+    "rul_hours": 435.31046040260856
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 60.36940755396277,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 67.72138247765675,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 405.41836397937846
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 74.39285539620396,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 61.15781958067251,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 136.34427063465515
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 81.34894140405044,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 58.32275563482462,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 5,
+    "rul_hours": 155.68810140763105
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 70.56309821304879,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 71.21276596880273,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 459.17293580039785
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 76.93859375186508,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 61.08259296669932,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 204.60836119912034
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 86.05148929369912,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 88.22854179081902,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 7,
+    "rul_hours": 26.190373462887287
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 72.30424260873477,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 70.67789743139717,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 391.5873090827138
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 61.14145035077928,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 63.4263705415828,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 416.95887678806923
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 70.95502893926721,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 73.73228386765003,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 6,
+    "rul_hours": 340.3509745539666
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 67.23958963950116,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 54.06592611020673,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 39.513502359355186
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 66.83456424460988,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 88.15281657671986,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 458.8673423624939
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 89.1604595730208,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 83.78362106272394,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 9,
+    "rul_hours": 406.2601397716141
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 81.61861017963051,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 63.57054849382946,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 499.54764727917524
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 64.12026909381542,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 74.5130896356621,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 150.07370332831633
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 86.2371808975824,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 72.31852807596759,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 205.38421349270862
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 65.56364578644822,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 68.29091545480247,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 9,
+    "rul_hours": 353.7813590600063
+  },
+  {
+    "machine_model": "motor_weg_w22_003",
+    "load_percent": 71.1063495812017,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 77.11062785808906,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 407.697482666398
+  }
+]

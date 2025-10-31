@@ -1,0 +1,175 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    HC-GAN PROJECT - PHASE 3.5 CHEAT SHEET                   ║
+║                         For Friend's Laptop Setup                             ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+┌─ QUICK SETUP (5 MIN) ──────────────────────────────────────────────────────┐
+│                                                                              │
+│ 1. CREATE ENVIRONMENT:                                                       │
+│    python -m venv .venv                                                      │
+│    .venv\Scripts\activate        # Windows                                   │
+│    source .venv/bin/activate     # Linux/Mac                                 │
+│                                                                              │
+│ 2. INSTALL PYTORCH + CUDA:                                                   │
+│    pip install torch torchvision torchaudio --index-url \                   │
+│        https://download.pytorch.org/whl/cu118                                │
+│                                                                              │
+│ 3. INSTALL DEPENDENCIES:                                                     │
+│    pip install -r requirements.txt                                           │
+│                                                                              │
+│ 4. VERIFY GPU:                                                               │
+│    python -c "import torch; print(torch.cuda.get_device_name(0))"           │
+│                                                                              │
+│ 5. TEST MODELS:                                                              │
+│    python models/hcgan_manager.py                                            │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌─ WHAT'S DONE ✅ ───────────────────────────────────────────────────────────┐
+│                                                                              │
+│ ✅ 21 Machine Profiles       ✅ Generator (7.83M params)                    │
+│ ✅ 2,100 Validation Samples  ✅ Discriminator (1.53M params)                │
+│ ✅ Complete Architecture     ✅ All Embeddings & Conditioning               │
+│ ✅ Checkpoint: hcgan_init.pth (35.86 MB)                                    │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌─ WHAT TO BUILD (PHASE 3.5) ────────────────────────────────────────────────┐
+│                                                                              │
+│ 1. models/losses.py           → All loss functions                          │
+│ 2. training/trainer.py        → Training loop + checkpoints                 │
+│ 3. training/progressive.py    → 4-stage progressive training                │
+│ 4. training/callbacks.py      → Logging, monitoring                         │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌─ OPENING PROMPT FOR COPILOT ───────────────────────────────────────────────┐
+│                                                                              │
+│ Copy-paste this to GitHub Copilot on friend's laptop:                       │
+│                                                                              │
+│ """                                                                          │
+│ Hi! Continuing HC-GAN predictive maintenance project.                       │
+│                                                                              │
+│ STATUS: Phase 3.4 COMPLETE ✅                                                │
+│ - Generator: 7.83M params (tested ✅)                                        │
+│ - Discriminator: 1.53M params (tested ✅)                                    │
+│ - Checkpoint: hcgan_init.pth ready                                           │
+│                                                                              │
+│ NEXT: Phase 3.5 - Loss Functions & Training Loop                            │
+│                                                                              │
+│ NEED TO IMPLEMENT:                                                           │
+│ 1. models/losses.py:                                                         │
+│    - Wasserstein loss + gradient penalty                                     │
+│    - Auxiliary losses (category, machine, failure)                           │
+│    - Profile consistency loss                                                │
+│    - Physical constraint losses                                              │
+│                                                                              │
+│ 2. training/trainer.py:                                                      │
+│    - Progressive 4-stage training (500 epochs)                               │
+│    - Checkpoint every 10 epochs (auto-save/resume)                           │
+│    - n_critic=5, batch_size=256                                              │
+│                                                                              │
+│ 3. Training stages:                                                          │
+│    - Stage 1 (1-50): Category learning                                       │
+│    - Stage 2 (51-150): Machine-specific                                      │
+│    - Stage 3 (151-300): Fault conditioning                                   │
+│    - Stage 4 (301-500): Full refinement                                      │
+│                                                                              │
+│ GPU: Available on this system                                                │
+│                                                                              │
+│ Let's start Phase 3.5! Create models/losses.py first.                       │
+│ """                                                                          │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌─ KEY NUMBERS ──────────────────────────────────────────────────────────────┐
+│                                                                              │
+│ Machines: 21              Features: 57          Batch Size: 256             │
+│ Categories: 11            Epochs: 500           n_critic: 5                 │
+│ Failure Modes: 14         Checkpoints: Every 10 epochs                      │
+│                                                                              │
+│ Generator: 7,828,788 params     Discriminator: 1,525,546 params            │
+│ Total System: 9,354,334 params (35.68 MB)                                   │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌─ TRAINING TIMELINE (RTX 4060/4070) ────────────────────────────────────────┐
+│                                                                              │
+│ Stage 1:  50 epochs ≈  2 hours    │  Can run in chunks of 10 epochs        │
+│ Stage 2: 100 epochs ≈  4 hours    │  Auto-checkpoint every 10              │
+│ Stage 3: 150 epochs ≈  6 hours    │  Stop/resume anytime                   │
+│ Stage 4: 200 epochs ≈  8 hours    │  No training loss!                     │
+│ ─────────────────────────────────────────────────────────────────────────   │
+│ Total:   500 epochs ≈ 20 hours    │  Can do overnight                      │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌─ FILE STRUCTURE ───────────────────────────────────────────────────────────┐
+│                                                                              │
+│ test_dataset/                                                                │
+│ ├── models/                    ← HC-GAN models (all ready!)                │
+│ │   ├── generator.py                                                        │
+│ │   ├── discriminator.py                                                    │
+│ │   ├── embeddings.py                                                       │
+│ │   └── hcgan_manager.py                                                    │
+│ ├── machine_profiles/          ← 21 machines                                │
+│ ├── validation_samples/        ← 2,100 samples                              │
+│ ├── hcgan_init.pth            ← Checkpoint (35.86 MB) ⭐                    │
+│ ├── requirements.txt           ← Dependencies list                          │
+│ ├── TRANSFER_GUIDE.md         ← Full setup guide                           │
+│ ├── QUICK_START_PHASE_3.5.md  ← Quick reference                            │
+│ ├── PROJECT_STATE.md          ← Complete project state                     │
+│ └── md_files/                  ← All documentation                          │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌─ VERIFICATION TESTS ───────────────────────────────────────────────────────┐
+│                                                                              │
+│ Run these before Phase 3.5:                                                 │
+│                                                                              │
+│ ✓ python models/generator.py       → Should pass all tests                 │
+│ ✓ python models/discriminator.py   → Should pass all tests                 │
+│ ✓ python models/hcgan_manager.py   → Should pass all tests                 │
+│                                                                              │
+│ All should show: "✅ ALL TESTS PASSED!"                                     │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌─ TROUBLESHOOTING ──────────────────────────────────────────────────────────┐
+│                                                                              │
+│ GPU not detected?                                                            │
+│   → Check: nvidia-smi                                                        │
+│   → Reinstall PyTorch with CUDA                                              │
+│                                                                              │
+│ Import errors?                                                               │
+│   → Activate venv: .venv\Scripts\activate                                   │
+│   → Reinstall: pip install -r requirements.txt                              │
+│                                                                              │
+│ Tests fail?                                                                  │
+│   → Check Python version: python --version (need 3.8+)                      │
+│   → Share error with Copilot                                                 │
+│                                                                              │
+│ Can't find files?                                                            │
+│   → Check location: pwd or cd                                                │
+│   → Verify test_dataset/ folder transferred completely                      │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌─ IMPORTANT REMINDERS ──────────────────────────────────────────────────────┐
+│                                                                              │
+│ ✅ Transfer ENTIRE test_dataset/ folder (don't pick files)                 │
+│ ✅ Keep same folder structure                                               │
+│ ✅ Verify GPU before starting                                               │
+│ ✅ Run all tests before Phase 3.5                                           │
+│ ✅ Checkpoints save automatically every 10 epochs                           │
+│ ✅ Can stop/resume training anytime                                         │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                  🚀 READY FOR PHASE 3.5 TRAINING! 🚀                        ║
+║                                                                              ║
+║  Full guides: TRANSFER_GUIDE.md, QUICK_START_PHASE_3.5.md                  ║
+║  Project state: PROJECT_STATE.md                                            ║
+║  All context preserved in md_files/ documentation                           ║
+╚══════════════════════════════════════════════════════════════════════════════╝

@@ -1,0 +1,1002 @@
+[
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5085.6587964296505
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9275.281484665433
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5195.7280087100335
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5227.309839649827
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8766.717923458316
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8652.991915840377
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7549.739630662212
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7177.642995157428
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5632.667999565698
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8620.826968413552
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7262.460401799546
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6807.93826369097
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9831.587190593415
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9963.38763643962
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6307.878459803951
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6188.852434569493
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5270.112777085512
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5304.472837862396
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6252.134658654299
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9096.345913691544
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9033.186648870409
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7744.160128204818
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6795.072239438048
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5217.543098913733
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5268.3368989584515
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7837.054751273194
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5462.975125685093
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9635.240836708774
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9547.804811517328
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6475.800422970864
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9465.921281941977
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9083.925894106906
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6325.01950837628
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7600.468029355926
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5531.322525017854
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7191.2114022744445
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6983.563664867532
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6507.683511696813
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7969.691872716501
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8531.111752645746
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9092.703072409277
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7162.229857810049
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8973.335636841806
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8583.48308827294
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9895.294677711337
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9459.410434488582
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6901.741922994308
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9785.580110414456
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8668.816506949177
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9533.463609084145
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5743.627014365312
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5701.134545759102
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8750.74256800737
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5823.059071019419
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9435.082168236953
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6278.322957412
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8669.131046471704
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8792.923744714855
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8503.21469405018
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7076.407535314396
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7876.446819676408
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6904.730745114404
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7059.0721170586385
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5891.737819333362
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7084.169363355926
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9118.187608360267
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7373.78740310605
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7132.8163478443585
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8010.323966806107
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7501.757761186145
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 63.14518736919979,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 449.4839805212985
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 87.73243980550544,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 30.84988629117312
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 73.15105662837846,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 90.84119624314935
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 89.5942032807229,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 8,
+    "rul_hours": 498.6885748358477
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 84.08129892901945,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 31.764332219698083
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 76.40673951160673,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 280.4324378000985
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 64.82084243134953,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 9,
+    "rul_hours": 149.17446560637487
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 78.5005374688455,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 328.98983370582084
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 68.36810168756705,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 32.175117467591434
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 84.78831829247237,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 182.39852732061672
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 67.04860375401192,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 7,
+    "rul_hours": 168.925811402401
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 70.22289849151292,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 250.22993033248562
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 81.69152643750739,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 7,
+    "rul_hours": 379.98380559449276
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 83.50040199213441,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 9,
+    "rul_hours": 483.92964470685575
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 89.56324201158824,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 82.00847007893188
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 66.19394499872766,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 234.06603510978724
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 74.21492863861238,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 494.5188153964395
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 66.55703067720255,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 8,
+    "rul_hours": 257.28446625356713
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 68.82273780000901,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 6,
+    "rul_hours": 455.1317577011299
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 82.97437796624322,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 364.0164178772188
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 79.81571836657875,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 9,
+    "rul_hours": 492.90399332026703
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 83.00577377255915,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 9,
+    "rul_hours": 438.1956467352933
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 86.33594104726804,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 427.44637932933256
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 83.53011448252438,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 9,
+    "rul_hours": 105.92480595232595
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 66.14406212673353,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 37.38712042881171
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 75.6315423567894,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 184.06740227476047
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 64.7211380231901,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 206.54112082441387
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 73.00941571133899,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 5,
+    "rul_hours": 102.39410412325336
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 60.705266516391944,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 373.0366185093229
+  },
+  {
+    "machine_model": "robot_fanuc_m20ia_015",
+    "load_percent": 85.91085474430326,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 7,
+    "rul_hours": 481.21878147051905
+  }
+]

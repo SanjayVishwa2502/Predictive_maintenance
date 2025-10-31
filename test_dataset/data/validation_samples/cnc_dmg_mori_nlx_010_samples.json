@@ -1,0 +1,1002 @@
+[
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5500.986850291045
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5143.763978346315
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5092.76464825661
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8519.52660856695
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7313.698703479668
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9733.611744512362
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9289.80124945473
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6013.310716537218
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7878.322509154423
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9325.413569559974
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5510.8262421454165
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9689.753343740722
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6772.923183778362
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6522.1297548526945
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5389.721115177816
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5719.295607565078
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8206.09050527023
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8216.512596402768
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9743.18296606117
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9206.105020922154
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7241.669630040611
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7536.902592873801
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7631.489297643856
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6977.588886315007
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7455.823059413746
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8622.784945462496
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7991.06926841078
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5375.485507321032
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8428.548816100621
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9746.203359305327
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9932.483223620366
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6423.905842202212
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8118.932668081929
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8229.086834273616
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6364.284469419874
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7721.629477151173
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7469.513494025554
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5689.849091475673
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8039.791241771033
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9490.683257587774
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6610.929343210505
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5465.775184459031
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6487.087937398937
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6685.711494672029
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9193.038241984897
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5604.340635285533
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8352.068143203884
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9879.097647642819
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8517.99535999049
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6956.280774464095
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7471.613044430207
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7608.715905607865
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7685.326769689151
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7972.342277961262
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9536.340565110582
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9765.258276842926
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6959.073806459259
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9837.190022343999
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9733.185756872928
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9072.230988445972
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6945.623051710564
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9728.030068164193
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7310.95654077471
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5825.490679665463
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6088.474417119631
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7368.782080202325
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8371.536720598073
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7345.633217138096
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8916.851444424377
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6673.160570945378
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 66.90952430398424,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 414.0768517970189
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 75.62178069973139,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 7,
+    "rul_hours": 354.29480862121886
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 60.966711073494324,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 103.68367228639694
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 78.02344260138902,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 200.4279734502772
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 76.8569417272391,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 6,
+    "rul_hours": 355.65737444363805
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 72.83968950184422,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 109.76268188094272
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 72.68177587489673,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 413.8586948150996
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 85.87885098599088,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 460.204395531648
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 77.62003145534318,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 451.4842190257625
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 65.14545600530718,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 301.2708614830328
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 62.83389370054714,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 476.8526024326352
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 68.67509611037136,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 256.3483370078582
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 87.99805262734864,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 8,
+    "rul_hours": 225.14199863229632
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 71.41465654056714,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 17.884271154911048
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 63.08011647573395,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 441.55866703666004
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 66.8323396851895,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 6,
+    "rul_hours": 294.11045862539527
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 84.60592652476714,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 111.68712108819466
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 63.89804408156407,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 142.88716943739936
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 83.02880410673927,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 264.58261547341164
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 76.00421691715022,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 74.15010926364917
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 63.982157730398384,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 222.51133038966336
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 62.94168565363609,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 9,
+    "rul_hours": 25.84937989929992
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 67.6393491525845,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 6,
+    "rul_hours": 304.29878811304116
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 64.71490395884615,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 5,
+    "rul_hours": 155.8824809393928
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 64.21080786610051,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 5,
+    "rul_hours": 52.46723831166237
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 69.21091276617082,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 8,
+    "rul_hours": 42.43132922241705
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 67.64373333275296,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 28.791288356640223
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 84.82086388764404,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 190.83279367895003
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 67.11908829711928,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 360.2208644529368
+  },
+  {
+    "machine_model": "cnc_dmg_mori_nlx_010",
+    "load_percent": 79.52241300316692,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 5,
+    "rul_hours": 151.89342993358224
+  }
+]

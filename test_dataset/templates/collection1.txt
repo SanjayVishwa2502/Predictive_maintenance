@@ -1,0 +1,522 @@
+A Technical Survey and Framework for Constructing Industrial Machine Time-Series Datasets
+Part 1: A Survey of Public Datasets for Industrial Predictive Maintenance
+1.1 The Imperative for Data-Driven Predictive Maintenance (PdM)
+The modern industrial landscape is increasingly reliant on data-driven methodologies to optimize operations, enhance reliability, and reduce costs. Among these, predictive maintenance (PdM) has emerged as a critical discipline that shifts the paradigm from traditional maintenance strategies to proactive, intelligent interventions. Historically, maintenance has been conducted under two primary models: reactive maintenance, where equipment is repaired only after a failure has occurred, and preventive maintenance, where service is scheduled based on fixed time or usage intervals. While simple, reactive maintenance incurs significant costs from unexpected downtime, secondary damage, and potential safety hazards. Preventive maintenance mitigates some of these risks but often leads to over-maintenance, where components are replaced prematurely, or fails to prevent failures that occur outside the scheduled intervals.   
+
+Predictive maintenance offers a superior alternative by leveraging advanced technologies, including statistical models and machine learning, to analyze real-time sensor and historical operational data. By continuously monitoring measurable indicators of equipment health—such as temperature, vibration, pressure, and acoustic signals—PdM systems can identify subtle patterns that correlate with known failure modes and forecast when a specific component is likely to fail. This condition-based approach allows maintenance to be scheduled precisely when needed, minimizing downtime, optimizing the use of resources and spare parts, and extending the operational lifespan of critical, high-cost assets like industrial robots, turbines, and manufacturing machinery.   
+
+The successful implementation of PdM is fundamentally dependent on the availability of high-quality, relevant data. However, a significant bottleneck in both academic research and industrial application is the scarcity of publicly available datasets from real-world industrial machinery. Operational data is often considered a sensitive corporate asset, making it difficult to publish. Consequently, the research community relies heavily on a combination of anonymized real-world datasets and high-fidelity synthetic datasets to develop, test, and benchmark PdM algorithms. These public datasets serve as invaluable resources for advancing the field, enabling reproducible research and fostering innovation in areas such as anomaly detection, failure classification, and Remaining Useful Life (RUL) estimation.   
+
+1.2 A Taxonomy of Industrial Datasets
+Publicly available datasets for industrial applications can be systematically categorized along two primary axes: their source (real versus synthetic) and their scope (the level of the industrial system they represent). Understanding this taxonomy is essential for selecting an appropriate dataset that aligns with a specific research or development objective.
+
+1.2.1 Categorization by Data Source
+Real-World Data: These datasets are collected from sensors and logs of operational machinery in authentic industrial environments. Examples include data from Scania trucks or semiconductor manufacturing lines. Their primary advantage is their authenticity; they contain the genuine noise, imbalances, missing values, and complex interactions characteristic of real-world systems. While this realism is invaluable for developing robust and generalizable models, it also presents significant challenges. Real-world datasets are often heavily anonymized to protect proprietary information, which can obscure the physical meaning of features and limit the application of domain-specific knowledge. They frequently require extensive pre-processing, including imputation of missing data and techniques to handle severe class imbalance, before they can be used for modeling.   
+
+Synthetic and Simulated Data: These datasets are generated programmatically, either from high-fidelity physics-based simulations or from statistical models designed to mimic real-world processes. The NASA C-MAPSS dataset, generated from a thermodynamic model of a turbofan engine, is a prime example of the former. The AI4I 2020 Predictive Maintenance dataset, which uses statistical processes to model a milling machine, represents the latter. The key advantage of synthetic data is control. These datasets are typically clean, complete, and well-labeled. They often provide "ground truth" information, such as run-to-failure trajectories and precise Remaining Useful Life (RUL) values, which are extremely difficult or impossible to obtain in real-world settings. This makes them ideal for benchmarking algorithms and performing controlled experiments where the focus is on the performance of the model itself, rather than on the complexities of data cleaning. The choice between real and synthetic data is therefore a strategic one. For developing and validating a novel predictive algorithm, a clean, synthetic benchmark dataset is often superior. For developing a robust, end-to-end data processing and modeling pipeline intended for production, a messy, real-world dataset provides a more realistic challenge.   
+
+1.2.2 Categorization by Scope
+Component-Level: These datasets focus on the operational data of a single, specific component within a larger system. Examples include datasets for bearings or a particular anonymized engine part. They are useful for developing highly specialized models for predicting the failure of critical individual parts.   
+
+Machine-Level: Data in this category encompasses the sensor readings and operational parameters of an entire machine, such as a milling machine or a 3D printer. These datasets allow for the modeling of interactions between different components within a single piece of equipment.   
+
+Fleet-Level: This is the most relevant category for the present analysis. Fleet-level datasets contain time-series data collected from a large population of similar machines operating under various conditions, such as a fleet of aircraft engines or trucks. They are exceptionally valuable because they enable the development of generalized models that can learn population-level degradation patterns while accounting for unit-to-unit variability. This is the ideal scope for creating a dataset of 20 or more industrial machines.   
+
+Production-Line-Level: These datasets track individual products or parts as they move through a sequence of manufacturing stations. The data is associated with the part rather than the machine. Examples include the SECOM semiconductor dataset and the Bosch Production Line Performance dataset. They are primarily used for quality control, process optimization, and yield prediction.   
+
+1.3 Key Repositories and Curated Lists
+A few key online repositories serve as the primary distribution hubs for the machine learning community's most widely used industrial datasets. Navigating these resources is a foundational step in any data acquisition effort.
+
+UCI Machine Learning Repository: A long-standing and highly respected repository that hosts a wide variety of datasets, including several canonical industrial datasets such as the SECOM manufacturing dataset and the AI4I 2020 Predictive Maintenance dataset.   
+
+NASA Prognostics Center of Excellence (PCoE) Data Repository: This is a specialized repository focused on datasets for prognostics and health management (PHM). It is the official source for the highly influential Turbofan Engine Degradation Simulation (C-MAPSS) dataset, as well as datasets for batteries, bearings, and other aerospace components.   
+
+Kaggle: While primarily a platform for machine learning competitions, Kaggle also serves as a repository for a vast number of datasets, including many relevant to industrial applications. It hosts mirrored versions of popular academic datasets (e.g., C-MAPSS, AI4I 2020) and is the primary source for competition-specific datasets like the Bosch Production Line Performance data.   
+
+In addition to these primary repositories, curated lists aggregated by researchers provide a valuable starting point. The "awesome-industrial-datasets" collection on GitHub, for instance, offers a comprehensive, categorized table of datasets spanning numerous industrial domains, from manufacturing and energy to aerospace and oil and gas. Such resources provide a high-level map of the available data landscape.   
+
+The following table provides a comparative overview of the key datasets that will be analyzed in detail in this report, highlighting their core characteristics to facilitate an initial assessment.
+
+Dataset Name	Source Type	Scope	Number of Machines/Instances	Number of Features	Key Characteristics & Challenges
+NASA C-MAPSS	Simulated	Fleet	100 - 260 Engines	26 (3 settings, 21 sensors)	
+Clean, complete run-to-failure data; ideal for RUL prediction; increasing complexity across 4 sub-datasets.
+
+SCANIA Component X	Real	Fleet	>5,000 Trucks	107	
+Real-world time-series from a large fleet; features are anonymized histograms and counters; requires handling abstract data.
+
+SCANIA APS Failure	Real	Fleet	60,000 Training Examples	170	
+Real-world classification data; extreme class imbalance (59:1); pervasive missing values; anonymized features.
+
+SECOM Manufacturing	Real	Production Line	1,567 Wafers	590	
+High-dimensional process data; significant missing values and class imbalance; suitable for anomaly detection.
+
+Bosch Production Line	Real	Production Line	>1.1M Parts	>3,000	
+Massive, part-centric dataset with numeric, categorical, and date features; tracks parts through stations.
+
+AI4I 2020 PdM	Synthetic	Machine	10,000 Data Points	6 (Operational)	
+Clean, transparent data generation; explicitly defined failure modes; ideal for explainable AI (XAI) validation.[5, 16]
+
+  
+Part 2: In-Depth Analysis of Primary Fleet-Level Datasets
+This section provides a detailed technical examination of the three datasets that directly address the requirement for time-series data from a fleet of 20 or more machines. Each dataset is analyzed in terms of its architecture, structure, content, and the unique challenges and opportunities it presents.
+
+2.1 The NASA C-MAPSS Turbofan Engine Degradation Simulation Dataset: The Gold Standard Benchmark
+The NASA Commercial Modular Aero-Propulsion System Simulation (C-MAPSS) dataset is arguably the most influential and widely used public dataset in the field of prognostics and health management. Its popularity stems from its design as a high-fidelity, controlled environment for developing and benchmarking algorithms for Remaining Useful Life (RUL) prediction.   
+
+2.1.1 Architectural Overview
+The dataset was generated using C-MAPSS, a sophisticated physics-based dynamic model that simulates the behavior of a commercial turbofan engine. The core methodology is "run-to-failure," where each time series in the dataset represents the complete operational history of a single, unique engine. Each engine begins in a healthy state, characterized by some degree of initial wear and manufacturing variation, which is unknown to the user. Over the course of its operational life (measured in flight cycles), a fault develops and grows in magnitude until it leads to system failure. This structure provides a complete degradation trajectory for every engine in the training sets, which is the essential ground truth needed for supervised RUL modeling.   
+
+2.1.2 Data Structure and Content
+The data for each sub-dataset is provided in a simple, space-delimited text file format. Each row in the file corresponds to a single snapshot of data taken during one operational cycle, and each column represents a different variable. The 26 columns are structured as follows:   
+
+Column 1: Unit Number - An integer identifier for the specific engine (e.g., 1 to 100).
+
+Column 2: Time Cycle - An integer representing the current operational cycle number.
+
+Columns 3-5: Operational Settings 1, 2, and 3 - Three floating-point values that represent the operational conditions of the engine, which have a substantial effect on its performance and sensor readings. These settings allow the simulation to model different phases of a flight, such as takeoff, cruise, and landing.   
+
+Columns 6-26: Sensor Measurements 1-21 - Twenty-one floating-point values representing measurements from various sensors throughout the engine. The data is intentionally contaminated with sensor noise to better reflect real-world conditions.   
+
+While the raw data files do not provide explicit names for the sensor measurements, accompanying documentation and related research have established a standard mapping. The table below provides the physical meaning and units for these crucial parameters, transforming the anonymous data into an interpretable engineering problem. Understanding these variables is critical for effective feature engineering and model interpretation.
+
+Column	Symbol	Description	Units
+6	T2	Total temperature at fan inlet	°R
+7	T24	Total temperature at LPC outlet	°R
+8	T30	Total temperature at HPC outlet	°R
+9	T50	Total temperature at LPT outlet	°R
+10	P2	Pressure at fan inlet	psia
+11	P15	Total pressure in bypass-duct	psia
+12	P30	Total pressure at HPC outlet	psia
+13	Nf	Physical fan speed	rpm
+14	Nc	Physical core speed	rpm
+15	epr	Engine pressure ratio (P 
+50
+​
+ /P 
+2
+​
+ )	–
+16	Ps30	Static pressure at HPC outlet	psia
+17	phi	Ratio of fuel flow to Ps30	pps/psi
+18	NRf	Corrected fan speed	rpm
+19	NRc	Corrected core speed	rpm
+20	BPR	Bypass Ratio	–
+21	farB	Burner fuel-air ratio	–
+22	htBleed	Bleed Enthalpy	–
+23	Nf_dmd	Demanded fan speed	rpm
+24	PCNfR_dmd	Demanded corrected fan speed	rpm
+25	W31	HPT coolant bleed	lbm/s
+26	W32	LPT coolant bleed	lbm/s
+(Source: Derived from )
+
+  
+2.1.3 Sub-Dataset Comparison (FD001-FD004)
+A key feature of the C-MAPSS dataset is its division into four distinct sub-datasets, each designed to present a different level of complexity. This structure allows for a systematic evaluation of a model's capabilities, from handling a simple, single-fault scenario to managing complex, multi-fault scenarios under varying operational conditions. The table below summarizes the key differences.   
+
+Dataset ID	Training Engines	Test Engines	Operating Conditions	Fault Modes
+FD001	100	100	One (Sea Level)	One (HPC Degradation)
+FD002	260	259	Six	One (HPC Degradation)
+FD003	100	100	One (Sea Level)	Two (HPC & Fan Degradation)
+FD004	248	249	Six	Two (HPC & Fan Degradation)
+(Source: Compiled from [9, 26, 30, 32])
+
+This structured progression of difficulty is not merely an academic exercise; it is a powerful tool for testing a model's ability to generalize. A model trained on FD001 learns to associate sensor trends with a single failure mode under constant operating conditions. When this model is evaluated on FD002, its performance will likely degrade significantly if it has not learned to disentangle the underlying degradation signal from the variations caused by the six different operating conditions. The sensor readings in FD002 are modulated by both the fault progression and the external conditions, creating a more complex, confounded signal. Similarly, a model trained only on the High-Pressure Compressor (HPC) degradation signatures of FD001 will be unprepared to recognize the distinct sensor patterns produced by Fan degradation when presented with data from FD003. Therefore, the C-MAPSS dataset is best viewed as an integrated testbed for generalization. A robust PdM model should demonstrate strong performance not just on one sub-dataset, but across the increasing levels of complexity, proving its ability to adapt to changing conditions and novel fault types—a critical requirement for real-world deployment.
+
+2.1.4 Data Accessibility and Format
+The dataset is freely available for download from the NASA PCoE repository and its mirrors. It is distributed as a single zip archive containing the text files for the four training and test sets, along with a file of true RUL values for the test sets. This accessibility and simple format have contributed significantly to its widespread adoption.   
+
+2.2 The SCANIA Component X Dataset: A High-Fidelity, Real-World Challenge
+Shifting from the controlled world of simulation to the complexities of operational reality, the SCANIA Component X dataset offers a rare glimpse into the performance of a large, active fleet of industrial machines. Released by the Swedish commercial vehicle manufacturer SCANIA, this dataset is designed to be a benchmark for predictive maintenance on authentic, messy, and anonymized industrial data.   
+
+2.2.1 Data Provenance and Context
+The data was collected from a fleet of over 5,000 SCANIA trucks during their everyday usage. It focuses exclusively on a single, anonymized engine component, referred to only as "Component X". The explicit goal of releasing this dataset was to provide the research community with a challenging, real-world time-series problem that reflects the practical constraints of industrial data science, such as data confidentiality and pre-processing.   
+
+2.2.2 Composition and Structure
+The dataset is uniquely structured, comprising three distinct but interconnected sources of information for each vehicle :   
+
+Operational Data (train_operational_readouts.csv): This is the core time-series component. It contains multivariate operational data collected from onboard sensors. However, instead of raw sensor values, the features have been pre-processed into numerical counters and histograms, which represent trends and distributions of the underlying measurements over time.   
+
+Time-to-Event Data (train_tte.csv): This file provides the failure labels for the training set, making it suitable for survival analysis (time-to-event modeling) and RUL prediction.
+
+Specifications Data (train_specifications.csv): This file contains static, non-time-series information about each truck, such as its model, engine type, and other specifications. This allows for the inclusion of vehicle-specific covariates in a predictive model.
+
+2.2.3 Feature Engineering and Anonymization
+A defining characteristic of the Component X dataset is its comprehensive anonymization, undertaken to protect SCANIA's proprietary information. All feature names in the operational and specifications files have been removed and replaced with generic identifiers. Furthermore, timestamps are not absolute but are reported as relative time steps, and vehicle IDs have been anonymized. This anonymization presents a profound challenge. In typical PdM applications, domain knowledge is paramount; an engineer uses their understanding of the physical system to select relevant sensors and interpret their readings. For example, a specific vibration signature combined with a temperature rise might indicate bearing fatigue. With the Component X dataset, this type of domain-specific feature engineering is impossible. The features are abstract numerical entities. A model might learn that a change in "histogram_feature_42" is highly predictive of failure, but it cannot provide a physical explanation for why.   
+
+This deliberate design choice forces a confrontation with the "interpretability vs. authenticity" trade-off. The dataset offers unparalleled real-world authenticity but at the cost of model explainability. It represents a scenario, common in industry, where data is abundant but its semantic meaning is restricted. Consequently, models built on this dataset must rely purely on learning complex statistical correlations from high-dimensional, abstract data. This makes the dataset an excellent testbed for powerful but often opaque algorithms like deep neural networks, but it is poorly suited for developing simple, interpretable models where the reasoning behind a prediction is a primary requirement.
+
+2.2.4 Failure Labels and Temporal Information
+The labeling schema is designed for both classification and regression tasks. In the validation set, for instance, the labels are not simply binary but are categorized into five classes that correspond to specific time windows preceding a failure. Class 4 represents a readout taken within 6 time steps of failure, while class 0 represents a readout taken more than 48 time steps before failure. This granular labeling allows for the development of models that can predict not just if a failure will occur, but when, providing a more actionable warning to maintenance teams.   
+
+2.3 The APS Failure at Scania Trucks Dataset: A Case Study in Data Imperfection
+The APS Failure at Scania Trucks dataset provides another real-world view into a commercial vehicle fleet, but it presents a different set of challenges centered on data quality and problem formulation. It is an invaluable case study for developing robust data pre-processing pipelines capable of handling the imperfections common to industrial data.   
+
+2.3.1 Problem Context
+The dataset was collected from a fleet of heavy Scania trucks and focuses on the Air Pressure System (APS), which is critical for functions like braking and gear changes. The objective is a binary classification task: to determine if a reported truck failure is caused by a specific component within the APS (the positive class) or by a component unrelated to the APS (the negative class). The business goal is to minimize a total cost function that penalizes both false positives (unnecessary checks, cost of 10) and, more heavily, false negatives (missing a true APS failure, cost of 500).   
+
+2.3.2 Data Characteristics
+This dataset is defined by three major challenges that any analysis must confront:
+
+Extreme Class Imbalance: The training set of 60,000 examples is severely imbalanced, containing 59,000 instances of the negative class and only 1,000 instances of the positive class. This 59:1 ratio renders standard classification metrics like accuracy meaningless. A naive model that always predicts the negative class would achieve 98.3% accuracy while being completely useless for the business problem. Addressing this imbalance through techniques like biased sampling (e.g., SMOTE) or cost-sensitive learning is a mandatory first step.   
+
+Pervasive Missing Values: The data is characterized by a large number of missing values, denoted by "na". Analysis reveals that many of the 170 features have missing data, with some features missing over 70% or even 80% of their values. This necessitates a carefully considered strategy for either removing features with low information content or imputing the missing values using methods like mean, median, or more sophisticated techniques.   
+
+Anonymized and Binned Features: Similar to the Component X dataset, the feature names are anonymized for proprietary reasons. Furthermore, many of the features are not continuous numerical values but are presented as histograms, where the data represents counts within pre-defined bins.   
+
+While the dataset is presented as a collection of static snapshots for a classification problem, it is possible to re-frame it in the context of a time-series problem. The data originates from trucks in "everyday usage," implying a dynamic, temporal process leading up to each failure event. Each row of 170 features is a snapshot of sensor readings at a point in time. It is plausible that the full dataset held by Scania contains multiple such snapshots for each truck, forming a time series. For the public release, only a single snapshot per failure may have been provided. This presents an advanced challenge: one could use the statistical properties of the features in the positive class to simulate or generate synthetic degradation paths that terminate at the observed failure snapshots. This approach would transform the dataset from a simple (though messy) classification problem into a more complex and dynamic time-series generation and analysis task, aligning it more closely with the user's original query. This perspective treats the dataset not just as a flawed resource to be cleaned, but as a foundation for a more sophisticated modeling exercise that tests a deeper understanding of the underlying data generation process.   
+
+Part 3: Examination of Specialized and Production-Line Datasets
+While the previous section focused on datasets from fleets of discrete machines, this section examines two highly influential datasets from the manufacturing domain. These datasets, SECOM and Bosch, are structured around the production process or the individual part rather than a fleet of machines. They offer unique perspectives on industrial data and are exceptionally well-suited for specific tasks like process control, anomaly detection, and quality prediction.
+
+3.1 The SECOM Semiconductor Manufacturing Dataset: High-Dimensionality in Process Control
+The SECOM dataset, available from the UCI Machine Learning Repository, originates from a semiconductor manufacturing process. It is crucial to understand its structure: the 1,567 instances in the dataset do not represent 1,567 different machines. Instead, each instance represents a single production entity (a semiconductor wafer) that has passed through a complex, multi-stage manufacturing line. The 590 features associated with each wafer are sensor measurements and process parameters recorded at various points during its production journey. The goal is to use these features to predict the final pass/fail outcome of the in-house quality test.   
+
+3.1.1 Key Challenges
+The SECOM dataset is renowned for the data quality challenges it presents, making it an excellent benchmark for robust data pre-processing and modeling techniques:
+
+High Dimensionality: The dataset has 590 features for only 1,567 instances. This high feature-to-instance ratio, often called the "curse of dimensionality," increases the risk of model overfitting and makes feature selection a critical, non-trivial step in the analysis pipeline. Many features may be noisy, redundant, or have little to no predictive power.   
+
+Class Imbalance: The dataset is highly imbalanced. Of the 1,567 total instances, only 104 resulted in a failure (positive class), while 1,463 were successful (negative class). This corresponds to a ratio of approximately 14:1. As with the SCANIA APS dataset, this imbalance necessitates the use of appropriate evaluation metrics (e.g., AUC, F1-score) and modeling strategies (e.g., resampling, cost-sensitive learning).   
+
+Missing Data: A significant portion of the data is missing. Nearly 7% of the total data points are null, with some features having more than 50% of their records missing. This requires a robust data imputation strategy to handle the missing information without introducing significant bias.   
+
+3.1.2 Application in Process Anomaly Detection
+While the dataset is framed as a binary classification problem, its structure lends itself particularly well to a more nuanced application: process drift and anomaly detection. A failure in a complex manufacturing process like semiconductor fabrication is often not the result of a single sensor exceeding a threshold, but rather a subtle, collective "drift" of many process parameters away from their optimal state.   
+
+Each of the 1,567 instances has an associated timestamp, allowing the data to be ordered chronologically. By treating each 590-dimensional feature vector as a snapshot of the entire production line's health at a specific moment, one can model the process over time. This approach shifts the focus from "will this specific wafer fail?" to "is the manufacturing process currently operating within its normal, healthy distribution?" Unsupervised or semi-supervised anomaly detection algorithms can be trained on the high-dimensional distribution of the "pass" instances. These models can then detect when the process state begins to deviate into a region of the feature space that is statistically anomalous, potentially providing an early warning of conditions that are likely to lead to future product failures. This makes the SECOM dataset an excellent resource for developing and testing algorithms designed to monitor the health of an entire, complex industrial process.   
+
+3.2 The Bosch Production Line Performance Dataset: Tracking Part-Level Trajectories
+The Bosch Production Line Performance dataset, released for a Kaggle competition, is one of the largest and most complex public datasets in the manufacturing domain. Its structure is fundamentally different from the others analyzed; the basic unit of analysis is not a machine, but an individual part moving through the factory.   
+
+3.2.1 Part-Centric Data Structure
+The dataset tracks over 1.1 million unique parts, each identified by an Id, as they move through Bosch's production lines. The data is split into three files: numeric, categorical, and date features. The feature names themselves contain critical metadata, following a convention like L3_S36_F3939, which indicates a measurement for feature 3939 taken on production line 3 at station 36. This structure provides a detailed, granular record of each part's journey. The goal is to predict which parts will ultimately fail quality control, indicated by the Response variable being equal to 1. The dataset is characterized by its immense scale (thousands of features), high degree of sparsity (most parts do not pass through all stations), and a highly imbalanced ground truth.   
+
+3.2.2 The Temporal Dimension and Process Diagnostics
+The inclusion of a separate file with date features (train_date.csv) provides a timestamp for every measurement taken on every part. This allows for the reconstruction of a sparse, high-dimensional time series for each part's trajectory through the assembly lines. This temporal information unlocks a more powerful form of analysis that goes beyond simply predicting part failure.   
+
+Because each measurement is explicitly linked to a physical station on the production line, the data can be aggregated to diagnose the health of the process itself, not just the quality of the parts. By analyzing the failure rates of all parts that have passed through a specific station, it becomes possible to identify process bottlenecks or problematic manufacturing steps. For example, analysis might reveal that Station 29 and Station 32 are associated with a disproportionately high number of subsequent failures. Furthermore, the timestamps can be used to calculate features like the dwell time of a part at a particular station or the total time taken to traverse a specific path through the factory. These engineered features may be highly predictive of quality outcomes.   
+
+This shifts the analytical question from "Why did this part fail?" to a more actionable one for process engineers: "Which station or process step is most correlated with part failures?" The dataset thus enables the investigation of the causal relationship between the manufacturing process and product quality. It can be used to build models that not only flag potentially defective parts but also provide diagnostic insights to guide process improvements on the factory floor, representing a significantly higher level of business value.
+
+3.3 The AI4I 2020 Synthetic Predictive Maintenance Dataset: A Sandbox for Explainable AI
+The AI4I 2020 Predictive Maintenance dataset is a synthetic dataset created to address the scarcity of public, real-world PdM data. It is designed to model the operation of a milling machine, providing 10,000 data points, each with 14 features, including six key operational parameters and several failure labels.   
+
+3.3.1 Feature and Failure Mode Transparency
+The greatest strength of this dataset is the complete transparency of its data generation process. The six operational features are clearly defined: Air Temperature [K], Process Temperature [K], Rotational Speed [rpm], Torque [Nm], and Tool Wear [min]. More importantly, the dataset provides not just a single binary Machine failure label, but also five additional binary columns that specify the exact root cause of the failure:   
+
+Tool Wear Failure (TWF): Occurs when tool wear exceeds a certain threshold.
+
+Heat Dissipation Failure (HDF): Occurs when the temperature difference between air and process is too low and rotational speed is low.
+
+Power Failure (PWF): Occurs when the power (a product of torque and speed) is outside a specified range.
+
+Overstrain Failure (OSF): Occurs when the product of tool wear and torque exceeds a threshold that varies by product type.
+
+Random Failures (RNF): A small probability of failure independent of other parameters.
+
+The precise mathematical rules for triggering each of these failures are explicitly provided in the dataset's documentation.   
+
+3.3.2 A Ground Truth for Causal Discovery and Explainability (XAI)
+This explicit labeling of root causes makes the AI4I 2020 dataset an unparalleled resource for validating predictive models and, more importantly, for developing and testing methods in Explainable AI (XAI). In most real-world datasets, a failure is simply a label; the true root cause is often unknown or must be diagnosed by a human expert. Here, the ground truth for the cause of every failure is provided.
+
+This allows for a much more rigorous evaluation of a machine learning model. The objective is not just to test if a model can predict a failure, but to see if it can predict the correct type of failure. For example, can the model distinguish between a failure caused by tool wear and one caused by overstrain?
+
+Furthermore, it provides a perfect environment for validating XAI techniques. An XAI method might analyze a prediction and claim that it was driven primarily by high Torque and low Rotational Speed. With the AI4I dataset, this claim can be verified. If the ground truth label for that instance was indeed a Power Failure (PWF)—which is defined by the interaction of torque and speed—then the explanation is validated. If the true cause was a Tool Wear Failure (TWF), the explanation is shown to be spurious.
+
+Therefore, the primary value of the AI4I dataset is not in building a model to predict its failures (the rules are already known), but in using it as a "sandbox" to validate the methods used to predict and explain failures. It allows researchers to test whether their causal discovery algorithms can correctly reverse-engineer the known causal rules from the data. Before deploying a complex, black-box model trained on messy real-world data like the SCANIA datasets, one can first validate the model architecture and its accompanying explanation methods on the AI4I dataset, where the "correct" explanation is known with certainty.
+
+Part 4: Synthesis and A Framework for Dataset Construction
+This final section synthesizes the preceding analyses into a set of actionable recommendations and provides a practical framework for constructing a unified, analysis-ready dataset from the most suitable public sources. The objective is to translate the technical survey into a clear path forward for a practitioner seeking to develop and benchmark predictive maintenance models.
+
+4.1 Comparative Analysis of Fleet-Level Datasets
+The three primary fleet-level datasets—NASA C-MAPSS, SCANIA Component X, and SCANIA APS Failure—each offer a distinct profile of advantages and challenges. A direct comparison across several critical axes is essential for making an informed selection based on the specific goals of a project.
+
+Verifiability (Real vs. Simulated):
+
+NASA C-MAPSS: Simulated. Based on a high-fidelity physical model, providing realistic but ultimately synthetic data.   
+
+SCANIA Component X & APS Failure: Real. Collected from operational commercial trucks, offering maximum authenticity but with all the attendant complexities of real-world data.   
+
+Data Completeness (Missing Values):
+
+NASA C-MAPSS: Complete. The dataset contains no missing values, allowing immediate use for modeling.   
+
+SCANIA Component X: Mostly complete. Contains minimal missing values (less than one percent for each feature).   
+
+SCANIA APS Failure: Highly incomplete. Characterized by pervasive missing values, with many features missing over 70% of their data, making robust imputation a primary challenge.   
+
+Feature Interpretability:
+
+NASA C-MAPSS: High. All 21 sensors and 3 operational settings have clear, documented physical meanings and units, enabling domain-informed feature engineering.   
+
+SCANIA Component X & APS Failure: None. All features are anonymized for proprietary reasons, preventing the application of domain knowledge and forcing reliance on purely statistical modeling.   
+
+Labeling Quality:
+
+NASA C-MAPSS: Excellent. Provides complete run-to-failure trajectories, allowing for the precise calculation of Remaining Useful Life (RUL) for every cycle, which is the gold standard for prognostics.   
+
+SCANIA Component X: Very good. Provides time-to-event data and categorized time-to-failure labels, suitable for both survival analysis and multi-class classification.   
+
+SCANIA APS Failure: Basic. Provides a single binary label for a classification task, with no explicit temporal or RUL information.   
+
+Scale (Number of Machines):
+
+NASA C-MAPSS: 100 to 260 engines per sub-dataset, providing a substantial fleet size.   
+
+SCANIA Component X: Over 5,000 trucks, representing a very large industrial fleet.   
+
+SCANIA APS Failure: Data from 60,000 failure events, implying a very large underlying fleet.   
+
+Primary Challenge:
+
+NASA C-MAPSS: Modeling Complexity. The challenge lies in building a model that can accurately capture the complex, non-linear degradation patterns, especially across varying operational conditions and fault modes.
+
+SCANIA Component X: Interpretability. The challenge is to extract predictive signals from high-dimensional, abstract, and anonymized data without the aid of domain knowledge.
+
+SCANIA APS Failure: Data Cleaning. The primary hurdle is developing a robust pipeline to handle extreme class imbalance and pervasive missing values before any meaningful modeling can occur.
+
+4.2 Strategic Recommendations for Dataset Selection
+Based on the comparative analysis and the user's objective of creating a time-series dataset for at least 20 industrial machines, the following strategic recommendations are provided.
+
+4.2.1 Primary Recommendation: NASA C-MAPSS Dataset
+The NASA C-MAPSS dataset is unequivocally recommended as the ideal starting point for this project.
+
+Justification: It is the only dataset that perfectly aligns with all aspects of the user's query. It provides clean, complete, and well-documented time-series data for fleets of over 100 machines. The availability of precise run-to-failure trajectories and clearly defined sensor meanings makes it the perfect resource for developing and rigorously benchmarking RUL prediction models. Its status as the de facto academic benchmark ensures that any results obtained can be directly compared to a vast body of published literature, providing a crucial reference point for model performance. The structured complexity across its four sub-datasets offers a clear and logical path for progressively testing a model's robustness and generalization capabilities.   
+
+4.2.2 Secondary (Advanced) Recommendation: SCANIA Component X Dataset
+For a subsequent, more advanced project, the SCANIA Component X dataset is recommended as the next logical step.
+
+Justification: After developing and validating a modeling approach on the clean C-MAPSS data, the Component X dataset offers a realistic test of that model's ability to perform on real-world data. It maintains the fleet-level, time-series structure but introduces the significant challenge of anonymized features. This forces a transition from domain-informed modeling to purely data-driven feature engineering and pattern recognition, testing the algorithm's power to learn from abstract statistical relationships.   
+
+4.2.3 Tertiary (Specialized Task) Recommendation: SCANIA APS Failure Dataset
+The SCANIA APS Failure dataset is recommended only for users with a specific interest in tackling the data quality challenges that are prevalent in industrial settings.
+
+Justification: This dataset is less suitable for general-purpose time-series model development due to its static, cross-sectional format and severe data imperfections. However, it serves as an excellent case study and benchmark for developing and validating robust data pre-processing pipelines, specifically for handling extreme class imbalance and high percentages of missing values.   
+
+4.3 A Proposed Data Schema for a Unified Industrial Dataset
+To facilitate the practical work of creating a dataset, the following data schema is proposed. This schema is designed to be a clean, normalized, and analysis-ready format that can be populated directly from the recommended NASA C-MAPSS dataset. It provides a consistent structure for training and evaluating predictive models.
+
+Schema Definition:
+
+Column Name	Data Type	Description	Example (from C-MAPSS FD001)
+machine_id	Integer	Unique identifier for each machine/engine.	1
+time_cycle	Integer	The operational cycle number (time step).	1, 2, 3,... 192
+op_setting_1	Float	Value for operational setting 1.	-0.0007
+op_setting_2	Float	Value for operational setting 2.	-0.0004
+op_setting_3	Float	Value for operational setting 3.	100.0
+sensor_T2	Float	Measurement from sensor T2 (Total temp. at fan inlet).	518.67
+sensor_T24	Float	Measurement from sensor T24 (Total temp. at LPC outlet).	641.82
+...	...	...	...
+sensor_W32	Float	Measurement from sensor W32 (LPT coolant bleed).	38.85
+RUL	Integer	Remaining Useful Life (target variable).	191, 190, 189,... 0
+failure_label_30	Binary	1 if RUL <= 30, else 0 (classification target).	0, 0,... 1, 1
+Implementation Guidance:
+
+Parsing Raw Data: The raw train_FD001.txt file can be parsed using standard data analysis libraries. Since it is space-delimited, each line can be split into 26 distinct values.
+
+Populating the Schema: Assign the parsed values to the corresponding columns in the schema (machine_id from column 1, time_cycle from column 2, etc.). Use the sensor mapping from Table 2 in this report to create meaningful column names (e.g., sensor_T2 instead of sensor_1).
+
+Calculating Remaining Useful Life (RUL): The RUL column is the primary target variable and must be calculated for the training data. This is done on a per-machine basis.
+
+First, for each unique machine_id, find the maximum time_cycle value. This represents the cycle of failure for that machine.
+
+Then, for each row in the dataset, calculate the RUL as:
+
+RUL 
+current
+​
+ =max_cycle 
+machine_id
+​
+ −time_cycle 
+current
+​
+ 
+Creating Classification Labels: For classification tasks, binary or multi-class labels can be created from the RUL. For example, a common approach is to define a time window (e.g., 30 cycles) and create a label failure_label_30 which is 1 if the RUL is less than or equal to 30, and 0 otherwise. This transforms the regression problem into a binary classification problem of predicting imminent failure.
+
+By following this framework, a user can efficiently process the raw C-MAPSS data into a structured, well-labeled, and analysis-ready format that is ideal for developing a wide range of predictive maintenance solutions.
+
+
+neuralconcept.com
+Predictive Maintenance Machine Learning: A Practical Guide | Neural Concept
+Opens in a new window
+
+youtube.com
+Predictive Maintenance with MATLAB: A Data-Based Approach - YouTube
+Opens in a new window
+
+iguazio.com
+Best 10 Free Datasets for Manufacturing [UPDATED] - Iguazio
+Opens in a new window
+
+kaggle.com
+Machine Predictive Maintenance Classification - Kaggle
+Opens in a new window
+
+toolbox.google.com
+Action-Oriented: Optimize, Predict, Prevent: Unleashing the Power of Data - Dataset Search
+Opens in a new window
+
+arxiv.org
+[2401.15199] SCANIA Component X Dataset: A Real-World Multivariate Time Series Dataset for Predictive Maintenance - arXiv
+Opens in a new window
+
+archive-beta.ics.uci.edu
+AI4I 2020 Predictive Maintenance Dataset - UCI Machine Learning Repository
+Opens in a new window
+
+arxiv.org
+SCANIA Component X dataset: a real-world multivariate time series dataset for predictive maintenance - arXiv
+Opens in a new window
+
+kaggle.com
+NASA Turbofan Jet Engine Data Set - Kaggle
+Opens in a new window
+
+mdpi.com
+An Experimental Evaluation of Fault Diagnosis from Imbalanced and Incomplete Data for Smart Semiconductor Manufacturing - MDPI
+Opens in a new window
+
+kaggle.com
+Air pressure system failures in Scania trucks - Kaggle
+Opens in a new window
+
+medium.com
+APS Failure at Scania Trucks. Introduction | by mrunal sawant | The Startup | Medium
+Opens in a new window
+
+themoonlight.io
+[Literature Review] SCANIA Component X Dataset: A Real-World Multivariate Time Series Dataset for Predictive Maintenance - Moonlight | AI Colleague for Research Papers
+Opens in a new window
+
+towardsdatascience.com
+Predicting a Failure in Scania's Air Pressure System (APS) - Towards Data Science
+Opens in a new window
+
+takashi-matsushita.github.io
+Turbofan Engine Degradation Simulation Data Set - I | TM Web
+Opens in a new window
+
+archive.ics.uci.edu
+AI4I 2020 Predictive Maintenance Dataset - UCI Machine Learning Repository
+Opens in a new window
+
+elib.dlr.de
+A Review of Publicly Available Datasets from Manufacturing Systems - electronic library -
+Opens in a new window
+
+researchgate.net
+(PDF) SCANIA Component X dataset: a real-world multivariate time series dataset for predictive maintenance - ResearchGate
+Opens in a new window
+
+github.com
+jonathanwvd/awesome-industrial-datasets - GitHub
+Opens in a new window
+
+kaggle.com
+Predictive Maintenance Dataset (AI4I 2020) - Kaggle
+Opens in a new window
+
+kaggle.com
+Bosch Production Line Performance | Kaggle
+Opens in a new window
+
+archive.ics.uci.edu
+UCI Machine Learning Repository: Home
+Opens in a new window
+
+dataknobs.com
+Top Datasets for Predictive Maintenance Mastery
+Opens in a new window
+
+nasa.gov
+Prognostics Center of Excellence Data Set Repository - NASA
+Opens in a new window
+
+kaggle.com
+Time Series Datasets - Kaggle
+Opens in a new window
+
+data.nasa.gov
+CMAPSS Jet Engine Simulated Data - Dataset - NASA Open Data ...
+Opens in a new window
+
+rpubs.com
+Data Analysis in Semiconductor Manufacturing - RPubs
+Opens in a new window
+
+medium.com
+Bosch production line performance | by Debasish Pradhan - Medium
+Opens in a new window
+
+docs.lib.purdue.edu
+"Predictive Maintenance Analysis of Turbofan Engine Sensor Data" by Stanley A. Melkumian
+Opens in a new window
+
+github.com
+kpeters/exploring-nasas-turbofan-dataset - GitHub
+Opens in a new window
+
+github.com
+shining0611armor/Predicting-of-Turbofan-Engine-Degradation-Using-the-NASA-C-MAPSS-Dataset - GitHub
+Opens in a new window
+
+catalog.data.gov
+CMAPSS Jet Engine Simulated Data - Dataset - Catalog
+Opens in a new window
+
+arxiv.org
+SCANIA Component X Dataset: A Real-World Multivariate Time Series Dataset for Predictive Maintenance - arXiv
+Opens in a new window
+
+researchdata.se
+SCANIA Component X Dataset: A Real-World Multivariate Time Series Dataset for Predictive Maintenance - Researchdata.se
+Opens in a new window
+
+reddit.com
+[D] How to get started with Predictive Maintenance with Machine Learning - Reddit
+Opens in a new window
+
+medium.com
+APS Failure at Scania Trucks Data Set: Predicting if a Truck needs Servicing - Medium
+Opens in a new window
+
+github.com
+chaitra31595/Machine-Learning---APS-Failure-at-Scania-Trucks-Data-Set - GitHub
+Opens in a new window
+
+archive.ics.uci.edu
+SECOM - UCI Machine Learning Repository
+Opens in a new window
+
+github.com
+Meena-Mani/SECOM_class_imbalance: Approaches for the class imbalance problem (in semicondutor manufacturing process line data) - GitHub
+Opens in a new window
+
+pmc.ncbi.nlm.nih.gov
+Study on Data Preprocessing for Machine Learning Based on Semiconductor Manufacturing Processes - PMC - NIH
+Opens in a new window
+
+selina-project-uci-secom.streamlit.app
+UCI SECOM Dataset from Kaggle
+Opens in a new window
+
+github.com
+liamculligan/bosch-production-line-performance: Kaggle: Reduce manufacturing failures
+Opens in a new window
+
+github.com
+aakashveera/bosch-production-line-performance - GitHub
+Opens in a new window
+
+github.com
+jiaruxu233/Bosch-Production-Line-Performance - GitHub
+Opens in a new window
+
+pattersonconsultingtn.com
+Predictive Maintenance with Snowflake and Machine Learning - Part 2 of 6
+Opens in a new window
+
+kaggle.com
+Predictive Maintenance AI4I 2020 UCI - Kaggle
+Opens in a new window

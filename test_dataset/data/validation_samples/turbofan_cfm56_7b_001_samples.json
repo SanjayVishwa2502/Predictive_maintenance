@@ -1,0 +1,1002 @@
+[
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5403.786539784461
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6150.150533567945
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7835.732361588456
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6262.989715593461
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5921.046288089276
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8953.759397069687
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7530.378531091932
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9747.07547985087
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7564.875229223171
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5372.191262356244
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5055.571871603425
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8934.924510779138
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6946.309716265574
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8242.470628699026
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5653.176944007693
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5460.082959988916
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9208.09942934085
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5704.437535719977
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9418.240341426928
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6682.561216942234
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6861.376892576309
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8634.566090248081
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8254.084426713134
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7958.7949130462
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6027.976836223895
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7766.409248728512
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8411.207413040434
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7955.062911914298
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6591.144891812177
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9116.552460884192
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6441.719310172909
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8348.277935606133
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7877.656689352464
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9787.730805426603
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6420.865464462403
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6166.964637085849
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9131.551352474462
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8950.258837279058
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5607.119077520309
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8839.390073151626
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5860.09964416436
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9517.001449641688
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5756.65505303437
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6460.040779740164
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5765.812615711531
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9562.159687227344
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5649.961996812062
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5212.6117683898665
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5069.516714970811
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7037.0754928969045
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6280.99154287784
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8657.261895594993
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8331.92985393284
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9752.303248995766
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5056.9070796086435
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8650.351214333801
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5790.816382729834
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6247.217678137309
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5544.422246990838
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9281.081998217152
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7089.892557836109
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7103.931291128865
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7917.411181541473
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5365.067517509069
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9196.783315726992
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9950.790837586675
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9814.475385209818
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6400.172389498432
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7980.174633562441
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9219.226709026461
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 63.063277605134815,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 275.1883449896894
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 78.39591136461418,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 8,
+    "rul_hours": 440.57198630687697
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 73.07560812594826,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 207.08874126450385
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 69.94317740609763,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 438.1944862115287
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 81.95516007906149,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 44.979755173623765
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 63.29891919335115,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 490.8260430439636
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 64.51269704791359,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 7,
+    "rul_hours": 203.22338438748497
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 60.47176147308373,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 81.92861363937072
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 75.39089214621377,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 8,
+    "rul_hours": 242.3255993933912
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 78.89038014591159,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 9,
+    "rul_hours": 393.02845588807315
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 60.40178036743084,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 7,
+    "rul_hours": 354.8889624254182
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 86.44909584892602,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 315.47188753445204
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 66.38180119248668,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 489.3636261839285
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 72.66802586061551,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 14.17633405214316
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 71.18059216424376,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 98.3677720887318
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 76.12945039780215,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 5,
+    "rul_hours": 282.2481027593229
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 83.59815548488403,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 7,
+    "rul_hours": 102.69992312176414
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 70.56597758244122,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 351.3303427134154
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 60.09823367225721,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 79.88977916010462
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 61.24823668673909,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 121.3080942983807
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 60.602607175543035,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 433.09403049844053
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 76.67628457555242,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 325.5612531768878
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 78.84241429648763,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 377.8762679324681
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 69.34195901703032,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 61.56828374354684
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 72.05007150420177,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 8,
+    "rul_hours": 121.48607275081217
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 77.85493197393922,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 8,
+    "rul_hours": 293.9934930713233
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 60.60260143782959,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 8,
+    "rul_hours": 235.0512708752029
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 69.97199208699818,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 407.68680011787194
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 80.55853122361687,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 68.91945731214967
+  },
+  {
+    "machine_model": "turbofan_cfm56_7b_001",
+    "load_percent": 84.80473572072994,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 9,
+    "rul_hours": 10.292819026273323
+  }
+]

@@ -1,0 +1,317 @@
+{
+  "cnc_dmg_mori_nlx_010": {
+    "total_samples": 100,
+    "valid_samples": 0,
+    "warning_samples": 100,
+    "error_samples": 0,
+    "sensor_coverage": {},
+    "failure_mode_distribution": {
+      "normal": 70,
+      "lubrication_failure": 4,
+      "bearing_outer_race": 4,
+      "unbalance": 7,
+      "bearing_inner_race": 9,
+      "misalignment_parallel": 6
+    }
+  },
+  "cnc_haas_vf2_001": {
+    "total_samples": 100,
+    "valid_samples": 0,
+    "warning_samples": 100,
+    "error_samples": 0,
+    "sensor_coverage": {},
+    "failure_mode_distribution": {
+      "normal": 70,
+      "unbalance": 4,
+      "misalignment_parallel": 6,
+      "bearing_outer_race": 8,
+      "lubrication_failure": 7,
+      "bearing_inner_race": 5
+    }
+  },
+  "compressor_atlas_copco_ga30_001": {
+    "total_samples": 100,
+    "valid_samples": 0,
+    "warning_samples": 100,
+    "error_samples": 0,
+    "sensor_coverage": {},
+    "failure_mode_distribution": {
+      "normal": 70,
+      "bearing_inner_race": 5,
+      "bearing_outer_race": 7,
+      "unbalance": 7,
+      "misalignment_parallel": 4,
+      "lubrication_failure": 7
+    }
+  },
+  "compressor_ingersoll_rand_2545_009": {
+    "total_samples": 100,
+    "valid_samples": 0,
+    "warning_samples": 100,
+    "error_samples": 0,
+    "sensor_coverage": {},
+    "failure_mode_distribution": {
+      "normal": 70,
+      "misalignment_parallel": 6,
+      "lubrication_failure": 8,
+      "bearing_outer_race": 6,
+      "bearing_inner_race": 8,
+      "unbalance": 2
+    }
+  },
+  "conveyor_dorner_2200_013": {
+    "total_samples": 100,
+    "valid_samples": 0,
+    "warning_samples": 100,
+    "error_samples": 0,
+    "sensor_coverage": {},
+    "failure_mode_distribution": {
+      "normal": 70,
+      "misalignment_parallel": 5,
+      "unbalance": 7,
+      "lubrication_failure": 5,
+      "bearing_inner_race": 5,
+      "bearing_outer_race": 8
+    }
+  },
+  "conveyor_hytrol_e24ez_014": {
+    "total_samples": 100,
+    "valid_samples": 0,
+    "warning_samples": 100,
+    "error_samples": 0,
+    "sensor_coverage": {},
+    "failure_mode_distribution": {
+      "normal": 70,
+      "misalignment_parallel": 5,
+      "unbalance": 6,
+      "bearing_inner_race": 8,
+      "bearing_outer_race": 5,
+      "lubrication_failure": 6
+    }
+  },
+  "cooling_tower_bac_vti_018": {
+    "total_samples": 100,
+    "valid_samples": 0,
+    "warning_samples": 100,
+    "error_samples": 0,
+    "sensor_coverage": {},
+    "failure_mode_distribution": {
+      "normal": 70,
+      "bearing_outer_race": 2,
+      "unbalance": 6,
+      "misalignment_parallel": 6,
+      "lubrication_failure": 5,
+      "bearing_inner_race": 11
+    }
+  },
+  "fan_ebm_papst_a3g710_007": {
+    "total_samples": 100,
+    "valid_samples": 0,
+    "warning_samples": 100,
+    "error_samples": 0,
+    "sensor_coverage": {},
+    "failure_mode_distribution": {
+      "normal": 70,
+      "unbalance": 6,
+      "lubrication_failure": 5,
+      "misalignment_parallel": 4,
+      "bearing_inner_race": 8,
+      "bearing_outer_race": 7
+    }
+  },
+  "fan_howden_buffalo_008": {
+    "total_samples": 100,
+    "valid_samples": 0,
+    "warning_samples": 100,
+    "error_samples": 0,
+    "sensor_coverage": {},
+    "failure_mode_distribution": {
+      "normal": 70,
+      "misalignment_parallel": 8,
+      "lubrication_failure": 2,
+      "unbalance": 6,
+      "bearing_outer_race": 6,
+      "bearing_inner_race": 8
+    }
+  },
+  "hydraulic_beckwood_press_011": {
+    "total_samples": 100,
+    "valid_samples": 0,
+    "warning_samples": 100,
+    "error_samples": 0,
+    "sensor_coverage": {},
+    "failure_mode_distribution": {
+      "normal": 70,
+      "unbalance": 6,
+      "bearing_inner_race": 10,
+      "misalignment_parallel": 6,
+      "lubrication_failure": 5,
+      "bearing_outer_race": 3
+    }
+  },
+  "hydraulic_parker_hpu_012": {
+    "total_samples": 100,
+    "valid_samples": 0,
+    "warning_samples": 100,
+    "error_samples": 0,
+    "sensor_coverage": {},
+    "failure_mode_distribution": {
+      "normal": 70,
+      "unbalance": 4,
+      "bearing_inner_race": 9,
+      "bearing_outer_race": 6,
+      "lubrication_failure": 6,
+      "misalignment_parallel": 5
+    }
+  },
+  "motor_abb_m3bp_002": {
+    "total_samples": 100,
+    "valid_samples": 0,
+    "warning_samples": 100,
+    "error_samples": 0,
+    "sensor_coverage": {},
+    "failure_mode_distribution": {
+      "normal": 70,
+      "lubrication_failure": 4,
+      "bearing_inner_race": 7,
+      "misalignment_parallel": 9,
+      "unbalance": 5,
+      "bearing_outer_race": 5
+    }
+  },
+  "motor_siemens_1la7_001": {
+    "total_samples": 100,
+    "valid_samples": 0,
+    "warning_samples": 100,
+    "error_samples": 0,
+    "sensor_coverage": {},
+    "failure_mode_distribution": {
+      "normal": 70,
+      "bearing_outer_race": 7,
+      "lubrication_failure": 4,
+      "unbalance": 6,
+      "bearing_inner_race": 9,
+      "misalignment_parallel": 4
+    }
+  },
+  "motor_weg_w22_003": {
+    "total_samples": 100,
+    "valid_samples": 0,
+    "warning_samples": 100,
+    "error_samples": 0,
+    "sensor_coverage": {},
+    "failure_mode_distribution": {
+      "normal": 70,
+      "bearing_inner_race": 9,
+      "misalignment_parallel": 3,
+      "lubrication_failure": 6,
+      "bearing_outer_race": 8,
+      "unbalance": 4
+    }
+  },
+  "pump_flowserve_ansi_005": {
+    "total_samples": 100,
+    "valid_samples": 0,
+    "warning_samples": 100,
+    "error_samples": 0,
+    "sensor_coverage": {},
+    "failure_mode_distribution": {
+      "normal": 70,
+      "misalignment_parallel": 8,
+      "unbalance": 8,
+      "lubrication_failure": 6,
+      "bearing_inner_race": 3,
+      "bearing_outer_race": 5
+    }
+  },
+  "pump_grundfos_cr3_004": {
+    "total_samples": 100,
+    "valid_samples": 0,
+    "warning_samples": 100,
+    "error_samples": 0,
+    "sensor_coverage": {},
+    "failure_mode_distribution": {
+      "normal": 70,
+      "bearing_inner_race": 9,
+      "lubrication_failure": 6,
+      "unbalance": 6,
+      "misalignment_parallel": 8,
+      "bearing_outer_race": 1
+    }
+  },
+  "pump_ksb_etanorm_006": {
+    "total_samples": 100,
+    "valid_samples": 0,
+    "warning_samples": 100,
+    "error_samples": 0,
+    "sensor_coverage": {},
+    "failure_mode_distribution": {
+      "normal": 70,
+      "bearing_outer_race": 7,
+      "lubrication_failure": 6,
+      "bearing_inner_race": 7,
+      "unbalance": 7,
+      "misalignment_parallel": 3
+    }
+  },
+  "robot_abb_irb6700_016": {
+    "total_samples": 100,
+    "valid_samples": 0,
+    "warning_samples": 100,
+    "error_samples": 0,
+    "sensor_coverage": {},
+    "failure_mode_distribution": {
+      "normal": 70,
+      "bearing_outer_race": 8,
+      "unbalance": 2,
+      "bearing_inner_race": 9,
+      "misalignment_parallel": 5,
+      "lubrication_failure": 6
+    }
+  },
+  "robot_fanuc_m20ia_015": {
+    "total_samples": 100,
+    "valid_samples": 0,
+    "warning_samples": 100,
+    "error_samples": 0,
+    "sensor_coverage": {},
+    "failure_mode_distribution": {
+      "normal": 70,
+      "bearing_inner_race": 2,
+      "lubrication_failure": 11,
+      "bearing_outer_race": 7,
+      "misalignment_parallel": 5,
+      "unbalance": 5
+    }
+  },
+  "transformer_square_d_017": {
+    "total_samples": 100,
+    "valid_samples": 0,
+    "warning_samples": 100,
+    "error_samples": 0,
+    "sensor_coverage": {},
+    "failure_mode_distribution": {
+      "normal": 70,
+      "misalignment_parallel": 6,
+      "lubrication_failure": 7,
+      "unbalance": 5,
+      "bearing_outer_race": 9,
+      "bearing_inner_race": 3
+    }
+  },
+  "turbofan_cfm56_7b_001": {
+    "total_samples": 100,
+    "valid_samples": 0,
+    "warning_samples": 100,
+    "error_samples": 0,
+    "sensor_coverage": {},
+    "failure_mode_distribution": {
+      "normal": 70,
+      "bearing_outer_race": 5,
+      "misalignment_parallel": 9,
+      "unbalance": 10,
+      "bearing_inner_race": 4,
+      "lubrication_failure": 2
+    }
+  }
+}

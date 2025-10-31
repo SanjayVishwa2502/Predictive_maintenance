@@ -1,0 +1,132 @@
+{
+  "dataset": "AI4I 2020 Predictive Maintenance",
+  "total_samples": 10000,
+  "normal_samples": 9661,
+  "failure_samples": 339,
+  "baselines": {
+    "Air temperature [K]": {
+      "min": 295.3,
+      "max": 304.5,
+      "mean": 299.9739985508747,
+      "median": 300.0,
+      "std": 1.9907479694438195,
+      "q25": 298.3,
+      "q75": 301.5
+    },
+    "Process temperature [K]": {
+      "min": 305.7,
+      "max": 313.8,
+      "mean": 309.9955698167891,
+      "median": 310.0,
+      "std": 1.4868460647646984,
+      "q25": 308.8,
+      "q75": 311.1
+    },
+    "Rotational speed [rpm]": {
+      "min": 1168.0,
+      "max": 2695.0,
+      "mean": 1540.2600144912535,
+      "median": 1507.0,
+      "std": 167.39473403228345,
+      "q25": 1429.0,
+      "q75": 1615.0
+    },
+    "Torque [Nm]": {
+      "min": 12.6,
+      "max": 70.0,
+      "mean": 39.62965531518477,
+      "median": 39.9,
+      "std": 9.472080111077105,
+      "q25": 33.1,
+      "q75": 46.3
+    },
+    "Tool wear [min]": {
+      "min": 0.0,
+      "max": 246.0,
+      "mean": 106.69371700652107,
+      "median": 107.0,
+      "std": 62.94579046389409,
+      "q25": 52.0,
+      "q75": 160.0
+    },
+    "Product_Type": {
+      "L": 5765,
+      "M": 2914,
+      "H": 982
+    }
+  },
+  "failure_modes": {
+    "TWF": {
+      "description": "Tool Wear Failure",
+      "count": 46,
+      "trigger_rule": "tool_wear > 200 + random(0, 40) minutes",
+      "tool_wear_stats": {
+        "min": 198.0,
+        "max": 253.0,
+        "mean": 216.3695652173913,
+        "median": 214.5
+      }
+    },
+    "HDF": {
+      "description": "Heat Dissipation Failure",
+      "count": 115,
+      "trigger_rule": "temp_difference < 8.6K AND rotational_speed < 1380 rpm",
+      "temp_diff_stats": {
+        "min": 7.599999999999966,
+        "max": 8.599999999999966,
+        "mean": 8.227826086956522
+      },
+      "rpm_stats": {
+        "min": 1212.0,
+        "max": 1379.0,
+        "mean": 1337.2608695652175
+      }
+    },
+    "PWF": {
+      "description": "Power Failure",
+      "count": 95,
+      "trigger_rule": "power = torque \u00d7 rpm \u00d7 2\u03c0/60 NOT IN [3500, 9000] W",
+      "power_stats": {
+        "min": 1148.4406104462846,
+        "max": 10469.923004765633,
+        "mean": 7251.822098085416
+      },
+      "torque_stats": {
+        "min": 3.8,
+        "max": 76.6,
+        "mean": 48.51473684210526
+      },
+      "rpm_stats": {
+        "min": 1200.0,
+        "max": 2886.0,
+        "mean": 1763.9684210526316
+      }
+    },
+    "OSF": {
+      "description": "Overstrain Failure",
+      "count": 98,
+      "trigger_rule": "tool_wear \u00d7 torque > threshold (varies by product type)",
+      "strain_stats": {
+        "min": 11003.199999999999,
+        "max": 16497.0,
+        "mean": 12066.991836734696
+      },
+      "tool_wear_stats": {
+        "min": 172.0,
+        "max": 253.0,
+        "mean": 207.69387755102042
+      },
+      "torque_stats": {
+        "min": 46.3,
+        "max": 75.4,
+        "mean": 58.37040816326531
+      }
+    },
+    "RNF": {
+      "description": "Random Failures",
+      "count": 19,
+      "trigger_rule": "0.1% probability independent of conditions",
+      "rate": 0.0019
+    }
+  }
+}

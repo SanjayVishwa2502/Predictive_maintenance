@@ -1,0 +1,1002 @@
+[
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5023.186612044669
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6740.405328440616
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5099.420711498389
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7655.565829161077
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8397.814052634849
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7137.3012595787
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8695.165180335694
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9649.526883207946
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5822.187165623572
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8426.22125770456
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7318.281505399229
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6104.799817258289
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7818.364342763234
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6030.774893410074
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8659.69098736728
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6679.292819341507
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6003.802182334311
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9277.627009409134
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6741.395904705483
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7759.571238875447
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7679.552874594719
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9341.938426411476
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8527.535009177887
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9380.85192153393
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6204.979593655322
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7150.105946249028
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9852.833514371167
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8508.21645284193
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7776.219730468301
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6141.77330344011
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5936.924283482026
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9930.773826098633
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8532.358534387957
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7371.434267712863
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9765.912193309392
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5251.3179055817145
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6872.450577559045
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5270.831727550544
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8542.995911876973
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5387.7689510121345
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9100.733279376578
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5319.619772353209
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5161.265026440965
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5915.731198369471
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6655.244841446496
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6726.659902234743
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8116.12218154994
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5262.529923208229
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7223.363456787348
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6564.210908352441
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6695.803466646936
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5481.344751993
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8453.669975332286
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5901.137240853669
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5180.92714493184
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9300.535111040805
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6109.990452751497
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5141.252658810092
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7894.730351928163
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8152.199716002799
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6615.3696249197155
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6329.41117680347
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6105.656671684375
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5434.7962785845
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7294.239765991581
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5660.473298049158
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5269.931649128897
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7232.878259907812
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8233.820262126706
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8819.14785539551
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 86.84317257924755,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 8,
+    "rul_hours": 241.0018283560556
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 85.42608232706257,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 6,
+    "rul_hours": 397.9417985677164
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 84.46937375761689,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 8,
+    "rul_hours": 247.55777348483983
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 78.32429737034066,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 48.53592812274556
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 66.42685208362161,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 11.149895087725728
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 82.94384109960566,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 19.52080475102765
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 72.08374626244981,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 7,
+    "rul_hours": 179.78075734229927
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 78.537138484201,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 291.5588059997608
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 64.6157398554397,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 115.00374364469938
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 70.8114953475514,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 8,
+    "rul_hours": 96.49341925035459
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 70.12092871061347,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 290.5223763031838
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 77.67156508818994,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 8,
+    "rul_hours": 478.602170348895
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 71.15624082377063,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 9,
+    "rul_hours": 370.5614474734669
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 69.53073476873995,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 26.414376844372807
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 72.4277491905897,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 286.96202414045086
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 71.86337480985836,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 469.44006723594214
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 81.87798337522828,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 7,
+    "rul_hours": 195.29788851923828
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 70.22838788888811,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 70.3820979702209
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 74.44588524440854,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 379.92583075445157
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 87.43815088313637,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 6,
+    "rul_hours": 222.22241114040224
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 88.72218213040591,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 408.5746306307203
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 78.59317775185642,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 477.9677187757505
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 65.16604675252492,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 5,
+    "rul_hours": 191.24594544519263
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 62.49710988443493,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 494.9425858294617
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 70.5475097847486,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 65.87297599440062
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 60.79507361086139,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 7,
+    "rul_hours": 282.2727015677336
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 78.39819351697803,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 339.64567356319805
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 60.24518911617892,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 473.0229855815878
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 75.9720501157323,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 446.51498270232327
+  },
+  {
+    "machine_model": "hydraulic_beckwood_press_011",
+    "load_percent": 62.538725234782085,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 9,
+    "rul_hours": 437.91915944344026
+  }
+]

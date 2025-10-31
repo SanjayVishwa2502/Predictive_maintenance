@@ -1,0 +1,1002 @@
+[
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5158.77067883722
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8615.703875943613
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5694.117238030446
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5985.179969742621
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8728.734594788439
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7787.052008841143
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8421.868495115714
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9373.924072715698
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7680.02619055859
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7740.241276164168
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6801.241872244505
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8936.10844808525
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8765.632144738544
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6234.635723048915
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6266.464744851473
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8837.642470495084
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8980.649147598193
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6294.988669992168
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9435.745230924033
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6281.195074953809
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9485.96329066367
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6223.693109198306
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7055.931856729659
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7082.042817373367
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7158.221982227777
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5886.387678548035
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8114.394422375851
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8588.255437596188
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5448.204899539162
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9861.418306556412
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8459.233358735237
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5953.490041184961
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5648.001011498132
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9856.82288417712
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5741.441452209588
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6096.385371735085
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9657.708447343044
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8268.89672408247
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6576.764117352347
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5737.902972645885
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7998.634707415146
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7601.9170130117245
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6843.041317660534
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6595.487665387447
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8741.870478772043
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9472.394296911176
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6432.224043062594
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9269.403420956949
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7185.872452314423
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8728.89060739354
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7031.034371010446
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8721.909826070245
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5133.755168807857
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9733.213481590923
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5452.0839673459795
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5159.056825364495
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8469.466725272228
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7531.214738381093
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9626.738831439383
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6722.214484097024
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5476.472358590863
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6337.8424453478965
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7623.078196495644
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6015.786952044592
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5336.044857597366
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6948.350617582148
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9433.354142974742
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6145.322256804842
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9781.67630366224
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6419.7665302448095
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 72.37026328049225,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 6,
+    "rul_hours": 98.39874423979127
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 67.04766527387528,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 443.9328219518061
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 73.8940735175559,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 464.81646423562626
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 81.09376202700139,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 344.0151555975136
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 87.06916234769773,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 5,
+    "rul_hours": 373.5375840707926
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 76.72294616693827,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 55.932333977005975
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 60.30838202525816,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 264.6478458838679
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 69.01051453670375,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 479.9205491267073
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 82.00107861834502,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 183.01427796353306
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 74.66874488925566,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 9,
+    "rul_hours": 406.06471555848464
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 77.40374062176502,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 7,
+    "rul_hours": 195.4653157206314
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 81.19323919365155,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 346.63960095381196
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 63.46130104185181,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 375.45324327309675
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 67.68142619989493,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 5,
+    "rul_hours": 94.35391454702695
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 84.66912978286352,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 42.56078564503773
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 74.2801914836671,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 8,
+    "rul_hours": 429.9599516193368
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 74.32675256563402,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 8,
+    "rul_hours": 250.81752153602642
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 60.944385454652945,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 293.4700355959624
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 72.02176129701004,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 137.83091041691677
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 73.91696357880647,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 5,
+    "rul_hours": 263.1419992584805
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 81.21204032729234,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 6,
+    "rul_hours": 379.85571321218106
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 79.83807011621647,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 6,
+    "rul_hours": 175.335467810945
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 80.13177816667402,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 271.46465840148136
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 63.06934443086411,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 405.8939028461882
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 87.61081349347401,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 10.766616473905442
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 62.55685633688889,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 189.98787121212453
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 70.27760551750252,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 86.99795107002026
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 78.5014253618356,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 177.43163400050057
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 78.16711784752471,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 9,
+    "rul_hours": 411.0513905485785
+  },
+  {
+    "machine_model": "compressor_ingersoll_rand_2545_009",
+    "load_percent": 87.88935978379736,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 8,
+    "rul_hours": 135.9992527187753
+  }
+]

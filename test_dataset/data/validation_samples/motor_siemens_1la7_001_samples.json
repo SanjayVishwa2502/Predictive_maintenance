@@ -1,0 +1,1002 @@
+[
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 50,
+    "vibration_rms": 1.3181113598227472,
+    "bearing_de_temp": 79.43731080765973,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9077.819417409373
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 25,
+    "vibration_rms": 1.2308355829870654,
+    "bearing_de_temp": 48.858957696039006,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6284.103782207423
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 50,
+    "vibration_rms": 0.8237042686392074,
+    "bearing_de_temp": 58.43304348101516,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8604.68885888172
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 25,
+    "vibration_rms": 1.2163474991165086,
+    "bearing_de_temp": 59.89312420642182,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7696.181111000891
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 100,
+    "vibration_rms": 1.1182639537420673,
+    "bearing_de_temp": 39.95639912226868,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7894.468519559222
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 100,
+    "vibration_rms": 1.2428396136928417,
+    "bearing_de_temp": 54.38856171540428,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7829.923177435901
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 100,
+    "vibration_rms": 0.9850077889650113,
+    "bearing_de_temp": 50.83898830981569,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6824.591288383859
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 50,
+    "vibration_rms": 1.4585756346540537,
+    "bearing_de_temp": 63.54402198800661,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5860.914344668257
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 25,
+    "vibration_rms": 1.069865453507411,
+    "bearing_de_temp": 58.10638323840886,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5156.914328990843
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 25,
+    "vibration_rms": 0.8659397798430871,
+    "bearing_de_temp": 50.31690947146484,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5970.1113218553055
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 100,
+    "vibration_rms": 0.99951294747896,
+    "bearing_de_temp": 48.14665538233063,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6138.667234368805
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 100,
+    "vibration_rms": 1.0982420842074192,
+    "bearing_de_temp": 54.21175199660303,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8197.042959892839
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 100,
+    "vibration_rms": 1.0658824174622612,
+    "bearing_de_temp": 49.642870553867866,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5931.782768785187
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 25,
+    "vibration_rms": 1.0786077109744898,
+    "bearing_de_temp": 54.92647141404088,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6115.018907339398
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 75,
+    "vibration_rms": 1.3440880099624428,
+    "bearing_de_temp": 52.849733371628474,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7533.293980371858
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 75,
+    "vibration_rms": 1.1789502853946507,
+    "bearing_de_temp": 52.60032953063356,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5954.9138021476365
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 75,
+    "vibration_rms": 1.1917251316577882,
+    "bearing_de_temp": 46.36032961927733,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7571.645615642502
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 75,
+    "vibration_rms": 1.42788008872301,
+    "bearing_de_temp": 51.7933420534153,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6661.797226585151
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 50,
+    "vibration_rms": 1.447533652436905,
+    "bearing_de_temp": 32.66173883491337,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6354.566050386226
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 25,
+    "vibration_rms": 0.9837808899079523,
+    "bearing_de_temp": 64.49106345277262,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5794.6733192450065
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 25,
+    "vibration_rms": 1.3658451791651556,
+    "bearing_de_temp": 69.5308894228782,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5704.2522100322685
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 25,
+    "vibration_rms": 0.8411613631152512,
+    "bearing_de_temp": 46.12140303886241,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5928.359719405228
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 25,
+    "vibration_rms": 1.0994578837882936,
+    "bearing_de_temp": 56.63210510268833,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6474.047718362261
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 100,
+    "vibration_rms": 1.148058900595005,
+    "bearing_de_temp": 49.59195919425225,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7627.882938226179
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 50,
+    "vibration_rms": 1.3133914120813261,
+    "bearing_de_temp": 54.51289248882409,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5485.980603653772
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 75,
+    "vibration_rms": 1.2353334078017282,
+    "bearing_de_temp": 60.72835156641035,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8290.353840646723
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 100,
+    "vibration_rms": 1.2899329892729328,
+    "bearing_de_temp": 54.891199485919905,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5169.935892859427
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 50,
+    "vibration_rms": 1.0156560677170094,
+    "bearing_de_temp": 44.83272414509361,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8686.890630460937
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 50,
+    "vibration_rms": 1.2993681902395853,
+    "bearing_de_temp": 48.08851332778354,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9821.556541817721
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 100,
+    "vibration_rms": 1.057861264923413,
+    "bearing_de_temp": 51.1595088288516,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8433.946605211368
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 25,
+    "vibration_rms": 1.2886917771630786,
+    "bearing_de_temp": 48.26553586319531,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9920.788036921347
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 25,
+    "vibration_rms": 1.2138030165542386,
+    "bearing_de_temp": 63.34189791003912,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7485.780917693964
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 75,
+    "vibration_rms": 1.2852638357724953,
+    "bearing_de_temp": 49.41559156572151,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6064.7348252989495
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 25,
+    "vibration_rms": 1.002361909482549,
+    "bearing_de_temp": 49.36675350753787,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8157.248812928636
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 75,
+    "vibration_rms": 0.8861986085090016,
+    "bearing_de_temp": 57.856886838286876,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5612.50525274319
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 25,
+    "vibration_rms": 1.2057465861970882,
+    "bearing_de_temp": 74.63111373512734,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8662.03658248386
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 50,
+    "vibration_rms": 1.440857457270431,
+    "bearing_de_temp": 60.219142748785096,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7334.452930204847
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 50,
+    "vibration_rms": 1.3707897310151214,
+    "bearing_de_temp": 43.19186359038163,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7355.11543549946
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 75,
+    "vibration_rms": 1.1550483535106058,
+    "bearing_de_temp": 54.02541847169962,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8441.762122108239
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 100,
+    "vibration_rms": 1.1369494052668703,
+    "bearing_de_temp": 52.506137838472085,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9882.956887539644
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 50,
+    "vibration_rms": 1.2194138354693154,
+    "bearing_de_temp": 62.392287826828166,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5441.945807689937
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 75,
+    "vibration_rms": 0.723032509154901,
+    "bearing_de_temp": 52.16378301215524,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7148.038309375866
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 50,
+    "vibration_rms": 1.1673266387139594,
+    "bearing_de_temp": 54.848485184185606,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7874.509320041865
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 100,
+    "vibration_rms": 1.3944275877232306,
+    "bearing_de_temp": 61.26494345353634,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5630.041604263358
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 25,
+    "vibration_rms": 1.1303368687511948,
+    "bearing_de_temp": 70.04262885785397,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7450.162380775344
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 50,
+    "vibration_rms": 1.0475783689098803,
+    "bearing_de_temp": 45.66461610554026,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8717.112219524339
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 75,
+    "vibration_rms": 0.8902325891365575,
+    "bearing_de_temp": 48.37890421640205,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5795.736883453584
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 50,
+    "vibration_rms": 0.8717252010989262,
+    "bearing_de_temp": 46.04220965918229,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7466.410351975077
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 100,
+    "vibration_rms": 1.221963314273504,
+    "bearing_de_temp": 51.44502157027415,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5094.636435252561
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 50,
+    "vibration_rms": 0.9021621220132526,
+    "bearing_de_temp": 57.89300205395279,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7479.235901066397
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 75,
+    "vibration_rms": 1.162594347486944,
+    "bearing_de_temp": 44.43193112375281,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7082.841999065379
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 50,
+    "vibration_rms": 1.0214580263364645,
+    "bearing_de_temp": 57.73114740932658,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7664.242016778753
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 50,
+    "vibration_rms": 1.2201827387911033,
+    "bearing_de_temp": 56.781983080356014,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7301.798175330363
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 100,
+    "vibration_rms": 1.0761483375117538,
+    "bearing_de_temp": 64.79178108519264,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9619.647106425746
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 75,
+    "vibration_rms": 0.945589718577478,
+    "bearing_de_temp": 41.99370617810803,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9322.740313572493
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 100,
+    "vibration_rms": 1.325879971308555,
+    "bearing_de_temp": 61.97744481360935,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8270.127375030408
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 100,
+    "vibration_rms": 1.1626903452904358,
+    "bearing_de_temp": 55.093455078930695,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6848.264730849963
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 75,
+    "vibration_rms": 1.0583006378200228,
+    "bearing_de_temp": 44.86313471496595,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7798.336413087468
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 75,
+    "vibration_rms": 1.0886870657504755,
+    "bearing_de_temp": 54.291384808333454,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9676.239785330523
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 50,
+    "vibration_rms": 1.4680516461390307,
+    "bearing_de_temp": 55.496028169393306,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6993.943980256339
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 75,
+    "vibration_rms": 1.1871063020474402,
+    "bearing_de_temp": 59.47530717688724,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5016.708737083641
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 50,
+    "vibration_rms": 1.1376136766286646,
+    "bearing_de_temp": 48.51400767863537,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5313.509465977685
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 25,
+    "vibration_rms": 1.2479734351182212,
+    "bearing_de_temp": 54.54373507772182,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5619.59603414644
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 75,
+    "vibration_rms": 1.1473719668890177,
+    "bearing_de_temp": 59.333918922749234,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5149.3288504153215
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 100,
+    "vibration_rms": 1.2057109643724435,
+    "bearing_de_temp": 56.44168914644336,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7655.831083008588
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 100,
+    "vibration_rms": 1.3218091411290582,
+    "bearing_de_temp": 59.675231482350846,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6957.756740981635
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 25,
+    "vibration_rms": 1.0707427154460858,
+    "bearing_de_temp": 50.68387266043201,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7799.704262556121
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 50,
+    "vibration_rms": 1.2143144607048395,
+    "bearing_de_temp": 48.535600861421855,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6688.968746457955
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 75,
+    "vibration_rms": 1.1669145063098856,
+    "bearing_de_temp": 61.44324747529941,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7437.240939935944
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 100,
+    "vibration_rms": 1.2522088445394481,
+    "bearing_de_temp": 44.34890023867288,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9953.246560852844
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 80.32686853751409,
+    "vibration_rms": 1.1350303266842445,
+    "bearing_de_temp": 44.62457586791207,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 459.00146403868195
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 67.91583997056212,
+    "vibration_rms": 1.4454932749203566,
+    "bearing_de_temp": 58.65580145442824,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 149.55985405324287
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 72.03658236291295,
+    "vibration_rms": 1.133776946102377,
+    "bearing_de_temp": 50.56787870912477,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 8,
+    "rul_hours": 51.4904537815627
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 89.45753443147845,
+    "vibration_rms": 1.3520320640739523,
+    "bearing_de_temp": 70.03566628640957,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 342.80365793421754
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 81.9897125544797,
+    "vibration_rms": 1.1377947063049194,
+    "bearing_de_temp": 57.112125934002464,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 100.13689870846201
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 75.53497761565946,
+    "vibration_rms": 1.3988326152149606,
+    "bearing_de_temp": 64.66114911783205,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 114.29675311969059
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 70.34798272998246,
+    "vibration_rms": 1.493489138284057,
+    "bearing_de_temp": 52.560159211629916,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 36.71547737338486
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 62.32781850263344,
+    "vibration_rms": 1.2696581220133771,
+    "bearing_de_temp": 66.39418122521073,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 125.14776034692628
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 69.29721925712597,
+    "vibration_rms": 1.1272223178658742,
+    "bearing_de_temp": 68.17769659798662,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 450.1796667962921
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 61.22588110039461,
+    "vibration_rms": 1.2925283760533024,
+    "bearing_de_temp": 54.274574619236695,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 9,
+    "rul_hours": 316.53149389226627
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 60.07977135319839,
+    "vibration_rms": 1.353032427348994,
+    "bearing_de_temp": 63.16563632846596,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 5,
+    "rul_hours": 407.542878250492
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 86.72932143287417,
+    "vibration_rms": 1.4522687813166615,
+    "bearing_de_temp": 46.36059091162363,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 8,
+    "rul_hours": 449.65279121259357
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 81.78060716127739,
+    "vibration_rms": 1.0856498142785849,
+    "bearing_de_temp": 50.738399635180784,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 5,
+    "rul_hours": 459.72244431375333
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 73.30803820561519,
+    "vibration_rms": 0.9480466634314428,
+    "bearing_de_temp": 57.86739352814703,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 254.03439281149977
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 80.73309182107147,
+    "vibration_rms": 1.360408592659285,
+    "bearing_de_temp": 42.13322939962089,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 479.73217945091034
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 63.9635400546553,
+    "vibration_rms": 0.7738074002226768,
+    "bearing_de_temp": 42.33608101236839,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 360.6205401670749
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 88.28603969326099,
+    "vibration_rms": 0.849646983099128,
+    "bearing_de_temp": 61.95652514800835,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 288.34196276461495
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 79.29592389657567,
+    "vibration_rms": 1.325550675983099,
+    "bearing_de_temp": 47.507584060935535,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 7,
+    "rul_hours": 125.58748754938516
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 75.45274564744402,
+    "vibration_rms": 1.4615570118608412,
+    "bearing_de_temp": 56.025134865284755,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 418.8753343718845
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 67.59093328020543,
+    "vibration_rms": 1.1534078452190237,
+    "bearing_de_temp": 62.73294843370351,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 173.50199229064086
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 74.2257355874542,
+    "vibration_rms": 1.2647738503736843,
+    "bearing_de_temp": 41.07659322984908,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 9,
+    "rul_hours": 319.52930533804727
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 78.46353274266802,
+    "vibration_rms": 1.3379870468881716,
+    "bearing_de_temp": 52.90736913941269,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 478.39512579617923
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 88.36688425610873,
+    "vibration_rms": 1.2489607815033754,
+    "bearing_de_temp": 58.478285664790526,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 429.1394886417977
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 63.082639503736736,
+    "vibration_rms": 1.1762241142258343,
+    "bearing_de_temp": 63.1273410952152,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 54.47021256925865
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 75.10012672593322,
+    "vibration_rms": 1.254612227424863,
+    "bearing_de_temp": 39.92083570457447,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 144.13164862431447
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 86.58495990653384,
+    "vibration_rms": 1.473415272592264,
+    "bearing_de_temp": 78.65586603495396,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 9,
+    "rul_hours": 107.19263505722907
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 85.58845257218934,
+    "vibration_rms": 0.9903600403694243,
+    "bearing_de_temp": 72.58734893646047,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 412.8617984014112
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 78.23182636475855,
+    "vibration_rms": 1.2087892411960839,
+    "bearing_de_temp": 49.490537378113416,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 293.71849939767515
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 85.66903820019725,
+    "vibration_rms": 1.4680469715386244,
+    "bearing_de_temp": 38.15034838495404,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 251.86411245236707
+  },
+  {
+    "machine_model": "motor_siemens_1la7_001",
+    "load_percent": 83.79563946625328,
+    "vibration_rms": 1.13855800262452,
+    "bearing_de_temp": 71.12988026372614,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 144.47215761169744
+  }
+]

@@ -1,0 +1,1002 @@
+[
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6264.340946372429
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5696.5043783711335
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9663.117215508424
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6021.632314797288
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5532.500507024466
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9477.786276692626
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9733.727698380324
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8570.380841181013
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7790.62959995277
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7013.492918309811
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9414.800891650408
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9018.238901651224
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6897.812813513569
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7057.689822233525
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7487.332003060836
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9293.81599504494
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8714.562204560614
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5579.578443652419
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8405.506859764973
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9863.094083189491
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9831.177286559607
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7024.851067424891
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7487.969212761429
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6833.9945026396845
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6283.70073062573
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7436.671710600329
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6438.9035246529065
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9555.895415837094
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5947.391018566667
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5198.690328955542
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9105.893493508633
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6368.434640102565
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8273.210929217783
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6801.382909979262
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5658.808969677176
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7989.732331238778
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7896.590449626481
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8567.248174418424
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9980.366846637957
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6597.522518552327
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6280.428303153647
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7723.910221108384
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5667.846681371858
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9099.15164189447
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9374.823184826317
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8657.837544724189
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6272.324935941482
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6572.233792958865
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6469.698173335004
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7769.382948808156
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6659.451141262016
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9307.708659525773
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7090.545202874564
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8305.234834966825
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6935.09069911521
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8786.923791449606
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 50,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5870.025751118996
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 9441.410455913183
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8754.031717796526
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5611.807794794769
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6948.67187569515
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 25,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7199.298041599346
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7175.144132631591
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6889.649138257453
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 5319.343907102569
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7504.914208696093
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 7717.885220585647
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8276.904975454949
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 100,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 8427.072194726281
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 75,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "normal",
+    "failure_severity": 0,
+    "rul_hours": 6843.153653350701
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 79.87867415671163,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 5,
+    "rul_hours": 99.60014197863728
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 65.51323977444304,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 221.30814525177024
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 63.63379342763914,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 7,
+    "rul_hours": 461.9065043454224
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 84.65725160996573,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 8,
+    "rul_hours": 389.5027434186371
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 61.03989974313713,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 474.10337434340073
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 88.88628514278415,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 9,
+    "rul_hours": 83.12172464342149
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 61.88244498764584,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 5,
+    "rul_hours": 362.6202061076105
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 74.66428063673253,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 99.27199765379028
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 83.58832769217399,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 172.1252117732219
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 85.30982001310268,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 9,
+    "rul_hours": 437.94884558294297
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 67.7656136713047,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 275.2505685943331
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 87.66557829488323,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 439.828094626209
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 68.14179170907333,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "unbalance",
+    "failure_severity": 6,
+    "rul_hours": 181.42389439547372
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 73.84644334923742,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 151.20218880478
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 83.15890955373112,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 14.229182908242258
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 85.3618432930899,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 6,
+    "rul_hours": 15.529301255103633
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 63.18491503605418,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 6,
+    "rul_hours": 26.603165527203895
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 69.57575011869761,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 5,
+    "rul_hours": 372.14912198809907
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 62.43886151217227,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 184.59891127298278
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 84.79983820900992,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 443.6201766977098
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 67.20314380767157,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 222.27412724568734
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 60.49617263393723,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 5,
+    "rul_hours": 241.37436501914073
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 67.22576819574594,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 6,
+    "rul_hours": 300.7690826688111
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 72.24969687500953,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 8,
+    "rul_hours": 174.6911645358603
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 68.73681879748558,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 7,
+    "rul_hours": 75.09954780161613
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 81.95046756933239,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 8,
+    "rul_hours": 338.2454799449524
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 64.52813060342879,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_inner_race",
+    "failure_severity": 9,
+    "rul_hours": 189.36734666372593
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 81.57152557832606,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "misalignment_parallel",
+    "failure_severity": 8,
+    "rul_hours": 98.6596559462437
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 73.42424364112112,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "bearing_outer_race",
+    "failure_severity": 9,
+    "rul_hours": 183.78998184790925
+  },
+  {
+    "machine_model": "hydraulic_parker_hpu_012",
+    "load_percent": 65.33538443293597,
+    "vibration_rms": 1.5,
+    "bearing_de_temp": 55.0,
+    "current_a": 10.0,
+    "failure_mode": "lubrication_failure",
+    "failure_severity": 6,
+    "rul_hours": 132.09691763325299
+  }
+]
