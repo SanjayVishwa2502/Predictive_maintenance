@@ -265,9 +265,7 @@ feature_vec [512] → Multiple heads:
 - `models/discriminator.py` - Complete discriminator implementation
 - Discriminator unit tests
 
----
-
-## Phase 3.5: Loss Functions & Training
+-## Phase 3.5: Loss Functions & Training
 
 **Duration:** 1-2 sessions
 **Objective:** Implement sophisticated loss functions and stable training loop
