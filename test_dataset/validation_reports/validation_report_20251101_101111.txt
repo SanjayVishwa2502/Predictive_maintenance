@@ -1,0 +1,45 @@
+================================================================================
+HC-GAN SYNTHETIC DATASET VALIDATION REPORT
+================================================================================
+
+Generated: 2025-11-01 10:11:11
+
+================================================================================
+VALIDATION RESULTS
+================================================================================
+
+
+STATISTICAL_VALIDATION
+----------------------------------------
+  Total results: 21
+
+PROFILE_VALIDATION
+----------------------------------------
+  Total results: 21
+
+PHYSICS_VALIDATION
+----------------------------------------
+  total_violations: 0
+  violation_rate: 0.0
+
+CONDITIONING_VALIDATION
+----------------------------------------
+  num_categories: 20
+  num_machines: 21
+  num_failure_modes: 14
+
+DOWNSTREAM_VALIDATION
+----------------------------------------
+  baseline_accuracy: 0.7047
+
+================================================================================
+SUCCESS CRITERIA EVALUATION
+================================================================================
+
+✅ PASS if ALL criteria met:
+
+1. Physics constraints: 0.0% violation rate ✅ PASS (< 5%)
+2. Statistical validation: See detailed results above
+3. Profile consistency: See detailed results above
+4. Conditioning effectiveness: See detailed results above
+5. Downstream validation: See detailed results above

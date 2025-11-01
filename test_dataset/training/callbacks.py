@@ -290,38 +290,19 @@ class LossLogger(Callback):
         self._print_epoch_log(epoch, logs)
     
     def _print_batch_log(self, batch: int, logs: Dict):
-        """Print batch log to console"""
-        log_str = f"Batch {batch:5d} | "
-        log_str += " | ".join([f"{k}: {v:.4f}" for k, v in logs.items()])
-        print(log_str)
+        """Print batch log to console (compact version)"""
+        # Don't print batch logs - too verbose. Only log to file.
+        pass
     
     def _print_epoch_log(self, epoch: int, logs: Dict):
-        """Print epoch summary"""
-        print("\n" + "="*70)
-        print(f"📈 EPOCH {epoch} SUMMARY")
-        print("="*70)
+        """Print epoch summary (compact version)"""
+        # Extract key metrics only
+        d_loss = logs.get('D/loss_total', 0)
+        g_loss = logs.get('G/loss_total', 0)
+        g_recon = logs.get('G/loss_recon', 0)
         
-        # Group by category
-        d_logs = {k: v for k, v in logs.items() if k.startswith('D/')}
-        g_logs = {k: v for k, v in logs.items() if k.startswith('G/')}
-        other_logs = {k: v for k, v in logs.items() if not (k.startswith('D/') or k.startswith('G/'))}
-        
-        if d_logs:
-            print("Discriminator:")
-            for k, v in d_logs.items():
-                print(f"  {k}: {v:.4f}")
-        
-        if g_logs:
-            print("\nGenerator:")
-            for k, v in g_logs.items():
-                print(f"  {k}: {v:.4f}")
-        
-        if other_logs:
-            print("\nOther:")
-            for k, v in other_logs.items():
-                print(f"  {k}: {v:.4f}")
-        
-        print("="*70 + "\n")
+        # Print compact single line
+        print(f"Epoch {epoch:3d} | D: {d_loss:7.3f} | G: {g_loss:7.3f} | Recon: {g_recon:7.3f}")
     
     def on_train_end(self, trainer):
         """Save final logs"""

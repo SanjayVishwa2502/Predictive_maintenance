@@ -94,11 +94,6 @@ class HCGANTrainer:
         
         # Metrics tracking
         self.epoch_metrics = {}
-        
-        print(f"🚀 HC-GAN Trainer initialized on {device}")
-        print(f"   Generator params: {sum(p.numel() for p in generator.parameters()):,}")
-        print(f"   Discriminator params: {sum(p.numel() for p in discriminator.parameters()):,}")
-        print(f"   Curriculum learning: {'Enabled' if use_curriculum else 'Disabled'}")
     
     def train(self, num_epochs: int):
         """
@@ -107,16 +102,21 @@ class HCGANTrainer:
         Args:
             num_epochs: Number of epochs to train
         """
-        print(f"\n{'='*70}")
-        print(f"🎯 Starting HC-GAN Training for {num_epochs} epochs")
-        print(f"{'='*70}\n")
+        # Determine starting epoch (for resume support)
+        start_epoch = self.current_epoch + 1 if self.current_epoch > 0 else 1
         
-        # Trigger callbacks
-        for callback in self.callbacks:
-            callback.on_train_begin(self)
+        if start_epoch > 1:
+            print(f"\n🎯 Resuming training from epoch {start_epoch} to {num_epochs} (logs saved to logs/)\n")
+        else:
+            print(f"\n🎯 Training for {num_epochs} epochs (logs saved to logs/)\n")
+        
+        # Trigger callbacks (only on fresh start)
+        if start_epoch == 1:
+            for callback in self.callbacks:
+                callback.on_train_begin(self)
         
         try:
-            for epoch in range(1, num_epochs + 1):
+            for epoch in range(start_epoch, num_epochs + 1):
                 if self.stop_training:
                     print("\n⚠️  Training stopped early")
                     break
@@ -146,9 +146,7 @@ class HCGANTrainer:
             for callback in self.callbacks:
                 callback.on_train_end(self)
         
-        print(f"\n{'='*70}")
-        print("✅ Training Complete!")
-        print(f"{'='*70}\n")
+        print(f"\n✅ Training Complete! (Total epochs: {self.current_epoch})\n")
     
     def _update_curriculum(self, epoch: int):
         """Update curriculum for new epoch"""
@@ -487,10 +485,9 @@ class HCGANTrainer:
         self.discriminator.load_state_dict(checkpoint['discriminator_state_dict'])
         self.optimizer_g.load_state_dict(checkpoint['optimizer_g_state_dict'])
         self.optimizer_d.load_state_dict(checkpoint['optimizer_d_state_dict'])
-        self.current_epoch = checkpoint['epoch']
-        self.global_step = checkpoint['global_step']
+        self.current_epoch = checkpoint.get('epoch', 0)
+        self.global_step = checkpoint.get('global_step', 0)  # Handle missing field
         
-        print(f"📂 Checkpoint loaded: {filepath}")
         print(f"   Resuming from epoch {self.current_epoch}")
 
 

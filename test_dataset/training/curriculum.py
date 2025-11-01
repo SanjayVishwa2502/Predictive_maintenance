@@ -234,30 +234,8 @@ class CurriculumScheduler:
         return False
     
     def print_stage_info(self, stage: CurriculumStage):
-        """Print information about curriculum stage"""
-        print("\n" + "="*70)
-        print(f"📚 CURRICULUM STAGE {stage.stage_num}: {stage.name}")
-        print("="*70)
-        print(f"Description: {stage.description}")
-        print(f"Epochs: {stage.start_epoch} - {stage.end_epoch}")
-        print(f"\nLoss Weights:")
-        print(f"  λ_recon: {stage.lambda_recon:.2f}")
-        print(f"  λ_fm: {stage.lambda_fm:.2f}")
-        print(f"  λ_gp: {stage.lambda_gp:.2f}")
-        print(f"\nTraining Params:")
-        print(f"  D steps per G: {stage.d_steps_per_g}")
-        print(f"  LR_G: {stage.learning_rate_g:.6f}")
-        print(f"  LR_D: {stage.learning_rate_d:.6f}")
-        print(f"\nData Strategy:")
-        print(f"  Normal ratio: {stage.normal_ratio:.1%}")
-        print(f"  Max severity: {stage.max_severity:.1f}/10")
-        print(f"  All machines: {'Yes' if stage.use_all_machines else 'No'}")
-        print(f"\nConditioning:")
-        print(f"  Category: {'✓' if stage.enable_category else '✗'}")
-        print(f"  Machine: {'✓' if stage.enable_machine else '✗'}")
-        print(f"  Fault: {'✓' if stage.enable_fault else '✗'}")
-        print(f"  Context: {'✓' if stage.enable_context else '✗'}")
-        print("="*70 + "\n")
+        """Print information about curriculum stage (compact version)"""
+        print(f"\n📚 Stage {stage.stage_num}: {stage.name} (Epochs {stage.start_epoch}-{stage.end_epoch})")
 
 
 def test_curriculum():
