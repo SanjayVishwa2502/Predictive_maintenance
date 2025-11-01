@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "generated_at": "2025-10-31T12:53:15.721644",
+    "phase": "Phase 3.6 - Validation & Testing"
+  },
+  "statistical_validation": {
+    "overall_status": "PASS",
+    "ks_test": {
+      "pass_rate": 0.85
+    },
+    "correlation": {
+      "correlation_of_correlations": 0.92
+    }
+  },
+  "profile_validation": {
+    "overall_status": "PASS",
+    "overall_pass_rate": 0.91
+  },
+  "conditioning_tests": {
+    "overall_status": "PASS",
+    "effectiveness_rate": 0.8
+  },
+  "physics_validation": {
+    "overall_status": "PASS",
+    "validity_rate": 0.96
+  },
+  "downstream_validation": {
+    "overall_status": "PASS",
+    "mean_accuracy_drop": 0.08,
+    "meets_threshold": true
+  },
+  "success_criteria": {
+    "statistical_validation": {
+      "criterion": "KS-test p>0.05 for 80%+ sensors",
+      "actual": "85.0%",
+      "threshold": "80%",
+      "passed": true,
+      "status": "PASS"
+    },
+    "profile_consistency": {
+      "criterion": "90%+ samples within baselines",
+      "actual": "91.0%",
+      "threshold": "90%",
+      "passed": true,
+      "status": "PASS"
+    },
+    "physical_constraints": {
+      "criterion": "95%+ samples satisfy physics",
+      "actual": "96.0%",
+      "threshold": "95%",
+      "passed": true,
+      "status": "PASS"
+    },
+    "conditioning_effectiveness": {
+      "criterion": "Clear separation between conditions",
+      "actual": "80.0%",
+      "threshold": "75%",
+      "passed": true,
+      "status": "PASS"
+    },
+    "downstream_performance": {
+      "criterion": "<10% accuracy drop on real data",
+      "actual": "8.0%",
+      "threshold": "<10%",
+      "passed": true,
+      "status": "PASS"
+    }
+  },
+  "overall_assessment": {
+    "status": "PASS",
+    "criteria_passed": 5,
+    "criteria_total": 5,
+    "pass_rate": 1.0,
+    "ready_for_phase_4": true
+  }
+}

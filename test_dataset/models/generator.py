@@ -14,11 +14,11 @@ import torch.nn as nn
 import torch.nn.functional as F
 from typing import Dict, List, Optional, Tuple
 
-from embeddings import (
+from models.embeddings import (
     CategoryEmbedding, MachineEmbedding, FailureEmbedding,
     ContextEncoder, ProfileEncoder
 )
-from conditioning import (
+from models.conditioning import (
     ConditionalAttention, HierarchicalFusion, ConditionalBatchNorm
 )
 

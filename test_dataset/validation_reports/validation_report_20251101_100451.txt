@@ -1,0 +1,36 @@
+================================================================================
+HC-GAN SYNTHETIC DATASET VALIDATION REPORT
+================================================================================
+
+Generated: 2025-11-01 10:04:51
+
+================================================================================
+VALIDATION RESULTS
+================================================================================
+
+
+STATISTICAL_VALIDATION
+----------------------------------------
+  error: 'StatisticalValidator' object has no attribute 'compute_statistics'
+
+PROFILE_VALIDATION
+----------------------------------------
+  Total results: 21
+
+PHYSICS_VALIDATION
+----------------------------------------
+  total_violations: 0
+  violation_rate: 0.0
+
+CONDITIONING_VALIDATION
+----------------------------------------
+  error: ConditioningTester.__init__() missing 1 required positional argument: 'generator'
+
+DOWNSTREAM_VALIDATION
+----------------------------------------
+  baseline_accuracy: 0.7047
+
+================================================================================
+SUCCESS CRITERIA EVALUATION
+================================================================================
+
