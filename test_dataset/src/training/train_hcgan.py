@@ -246,12 +246,33 @@ def main():
         'profile_dir': str(project_root / 'data/real_machines/profiles'),
         'checkpoint_dir': str(project_root / 'checkpoints'),
         'log_dir': str(project_root / 'logs'),
-        'resume_from': str(project_root / 'checkpoints/checkpoint_epoch_110.pth')  # Resume from epoch 110
     }
     
     # Create directories
     Path(config['checkpoint_dir']).mkdir(exist_ok=True, parents=True)
     Path(config['log_dir']).mkdir(exist_ok=True, parents=True)
+    
+    # Auto-resume from latest checkpoint if it exists
+    checkpoint_dir = Path(config['checkpoint_dir'])
+    checkpoint_files = list(checkpoint_dir.glob('checkpoint_epoch_*.pth'))
+    
+    if checkpoint_files:
+        # Sort by epoch number (not alphabetically!)
+        def get_epoch_num(path):
+            try:
+                return int(path.stem.split('_')[-1])
+            except:
+                return 0
+        
+        checkpoint_files.sort(key=get_epoch_num)
+        latest_checkpoint = checkpoint_files[-1]
+        config['resume_from'] = str(latest_checkpoint)
+        print(f"🔄 Found existing checkpoint: {latest_checkpoint.name}")
+        print(f"   Will resume training from this point")
+    else:
+        config['resume_from'] = None
+        print(f"🆕 No existing checkpoints found")
+        print(f"   Starting fresh training from epoch 1")
     
     # Check GPU
     device_name = torch.cuda.get_device_name(0) if torch.cuda.is_available() else "CPU"

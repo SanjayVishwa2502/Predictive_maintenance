@@ -672,61 +672,99 @@ def generate_seed_from_profile(machine_profile, failure_mode, n_samples):
 
 ---
 
-# PHASE 5: Production Pipeline & Documentation
-**Duration:** 1 week  
-**Goal:** Production-ready system with full documentation
+# PHASE 5: MLOps & Production-Grade Robustness
+**Duration:** 3 weeks  
+**Goal:** Transform HC-GAN into production-grade automated system with MLOps best practices
 
-## Phase 5.1: Production Pipeline
+> **🎯 Vision**: Automated pipeline where new machine profile → auto-train → validated dataset → production ready
 
-### CLI Tool Enhancement
+## Phase 5 Overview
 
-```bash
-# Generate data for specific machine
-python scripts/generate_machine_specific_data.py \
-  --machine "SIEMENS_1LA7_113-4AA60" \
-  --samples 5000 \
-  --failure-modes "bearing_outer_race,unbalance" \
-  --normal-ratio 0.7 \
-  --load-distribution "25:20,50:40,75:30,100:10" \
-  --output data/siemens_motor_dataset.csv
+**Problem**: Current system requires manual intervention for each new machine profile
+**Solution**: Implement MLOps pipeline for automated training, validation, and deployment
 
-# Generate for all machines
-python scripts/generate_all_machines.py \
-  --samples-per-machine 2500 \
-  --output-dir data/full_plant_dataset/
-```
+### Phase 5.1: Profile Ingestion Pipeline (Week 9)
+**Goal**: Automate profile → training → dataset workflow
 
-### Features
+**Deliverables**:
+- ✅ `src/mlops/profile_manager.py` - Profile lifecycle management
+- ✅ `src/mlops/training_pipeline.py` - Orchestration automation
+- ✅ `src/mlops/dataset_pipeline.py` - Dataset generation automation
+- ✅ Profile registry database (SQLite)
+- ✅ Incremental training (transfer learning)
 
-1. **Batch Generation**
-   - Generate for multiple machines in one run
-   - Parallel processing support
+### Phase 5.2: MLOps Infrastructure (Week 10)
+**Goal**: Implement experiment tracking and model versioning
 
-2. **Operating Scenario Simulation**
-   - Mix of load conditions (realistic duty cycles)
-   - Startup/shutdown sequences
-   - Seasonal variations
+**Deliverables**:
+- ✅ MLflow server setup & integration
+- ✅ `src/mlops/model_registry.py` - Model versioning
+- ✅ `src/mlops/monitoring.py` - Data quality monitoring
+- ✅ `src/mlops/alerting.py` - Alert system
+- ✅ Quality dashboard
 
-3. **Quality Assurance**
-   - Automatic validation against profiles
-   - Anomaly detection in generated data
-   - Statistical reports
+### Phase 5.3: CI/CD Pipeline (Week 10)
+**Goal**: Automated testing and deployment
 
-### Deliverables for Phase 5.1
-✅ **Production Scripts** (`scripts/`)
-- `generate_machine_specific_data.py`
-- `generate_all_machines.py`
-- `validate_machine_data.py`
+**Deliverables**:
+- ✅ `.github/workflows/ci.yml` - Continuous integration
+- ✅ `.github/workflows/cd.yml` - Continuous deployment
+- ✅ Quality gates enforcement
+- ✅ Automated retraining triggers
+- ✅ Rollback capability
+
+### Phase 5.4: Production API & Services (Week 11)
+**Goal**: Provide production-grade API access
+
+**Deliverables**:
+- ✅ `src/api/app.py` - FastAPI REST API
+- ✅ `dashboard/app.py` - Streamlit dashboard
+- ✅ Authentication & rate limiting
+- ✅ Docker containerization
+- ✅ API documentation
+
+### Phase 5.5: Documentation & Operations (Week 11)
+**Goal**: Comprehensive production documentation
+
+**Deliverables**:
+- ✅ `docs/MLOPS_ARCHITECTURE.md` - System architecture
+- ✅ `docs/PROFILE_CREATION_GUIDE.md` - Profile guide
+- ✅ `docs/API_REFERENCE.md` - API docs
+- ✅ `docs/OPERATIONS_MANUAL.md` - Ops manual
+- ✅ `docs/DEVELOPER_GUIDE.md` - Dev guide
 
 ---
 
-## Phase 5.2: Comprehensive Documentation
+## Success Criteria for Phase 5
 
-### Documentation Deliverables
+### Automation Metrics
+- ✅ Profile-to-dataset time < 2 hours (fully automated)
+- ✅ Zero manual intervention for standard profiles
+- ✅ 100% profile validation coverage
 
-✅ **Machine Profile Catalog** (`docs/MACHINE_CATALOG.md`)
-- Detailed description of all 20 machines
-- Specifications, photos, operating characteristics
+### Quality Metrics
+- ✅ 95%+ datasets pass validation automatically
+- ✅ Data quality drift < 5% month-over-month
+- ✅ Model performance maintained within 2%
+
+### Operational Metrics
+- ✅ 99.9% API uptime
+- ✅ <500ms API response time
+- ✅ <15 minute rollback capability
+
+---
+
+## Detailed Phase 5 Documentation
+
+**See `PHASE_5_MLOPS_PRODUCTION.md` for complete implementation details**
+
+This includes:
+- Full code examples
+- Architecture diagrams
+- Technology stack
+- Implementation timeline
+- Testing strategy
+- Deployment guide
 
 ✅ **User Guide** (`docs/MACHINE_SPECIFIC_USER_GUIDE.md`)
 - How to generate data for specific machines
@@ -793,20 +831,26 @@ Diagnosis: Likely outer race bearing defect in drive-end bearing."
 | **Phase 2.1** | Week 4 | Enhanced schema design | ✅ COMPLETE |
 | **Phase 2.2** | Week 4 | Profile integration utilities | ✅ COMPLETE |
 | **Phase 2.3** | Week 4 | Schema validation & testing | ✅ COMPLETE |
-| **Phase 3.1** | Session 1 | HC-GAN Architecture Design | ⏳ IN PROGRESS |
-| **Phase 3.2** | Session 2 | Embedding Layers & Conditioning | 🔲 Not started |
-| **Phase 3.3** | Session 3-4 | Generator Network | 🔲 Not started |
-| **Phase 3.4** | Session 5 | Discriminator Network | 🔲 Not started |
-| **Phase 3.5** | Session 6-7 | Loss Functions & Training | 🔲 Not started |
-| **Phase 3.6** | Session 8 | Validation & Testing | 🔲 Not started |
-| **Phase 4.1** | Week 7-8 | Trained GANs | 🔲 Not started |
-| **Phase 4.2** | Week 8 | Validation complete | 🔲 Not started |
-| **Phase 5.1** | Week 9 | Production pipeline | 🔲 Not started |
-| **Phase 5.2** | Week 9 | Documentation | 🔲 Not started |
-| **Phase 6.1** | Week 10-11 | VLM integration ready | 🔲 Not started |
-| **Phase 6.2** | Week 11-12 | Edge deployment ready | 🔲 Not started |
+| **Phase 3.1** | Week 5 | HC-GAN Architecture Design | ✅ COMPLETE |
+| **Phase 3.2** | Week 5 | Embedding Layers & Conditioning | ✅ COMPLETE |
+| **Phase 3.3** | Week 5 | Generator Network | ✅ COMPLETE |
+| **Phase 3.4** | Week 5 | Discriminator Network | ✅ COMPLETE |
+| **Phase 3.5** | Week 5-6 | Loss Functions & Training | ✅ COMPLETE |
+| **Phase 3.6** | Week 6 | Validation & Testing | ✅ COMPLETE |
+| **Phase 4.1** | Week 7-8 | Model Training (500 epochs) | ✅ COMPLETE |
+| **Phase 4.2** | Week 8 | Dataset Generation (100K samples) | ✅ COMPLETE |
+| **Phase 4.3** | Week 8 | Validation Suite (Grade B+) | ✅ COMPLETE |
+| **Phase 5.1** | Week 9 | Profile ingestion automation | 🔄 IN PROGRESS |
+| **Phase 5.2** | Week 10 | MLOps infrastructure (MLflow) | 🔲 Not started |
+| **Phase 5.3** | Week 10 | CI/CD pipeline setup | 🔲 Not started |
+| **Phase 5.4** | Week 11 | Production API & dashboard | 🔲 Not started |
+| **Phase 5.5** | Week 11 | Documentation & ops manual | 🔲 Not started |
+| **Phase 6.1** | Week 12+ | VLM integration (future) | 🔲 Not started |
+| **Phase 6.2** | Week 12+ | Edge deployment (future) | 🔲 Not started |
 
-**Total Duration:** 12 weeks (3 months)
+**Total Duration:** 11 weeks (complete) + 3 weeks (MLOps) = 14 weeks total
+
+**Current Status:** Phase 4 Complete (Core System) → Phase 5 Starting (Production Robustness)
 
 > **Phase 3 Update:** Split into 6 detailed sub-phases for HC-GAN implementation (8 sessions total)
 
@@ -817,23 +861,48 @@ Diagnosis: Likely outer race bearing defect in drive-end bearing."
 - **Phase 1.2:** NASA C-MAPSS (708 engines) and AI4I 2020 (10,000 samples) datasets downloaded
 - **Phase 1.3:** All 21 machine profiles created with real baselines from actual operational data
 
-### Phase 2: IN PROGRESS 🔄
-- **Phase 2.1:** Core schema structure ✅ COMPLETE
-  - ✅ `config/machine_specific_schema.py` created with:
-    - MachineMetadata class (machine identification and context)
-    - OperatingContext class (real-time conditions)
-    - MachineSpecificDataPoint class (57 total features: 47 sensors + 10 contextual)
-    - Backward compatible with Phase 1 schema
-    - Supports all 21 machine profiles
+### Phase 2: COMPLETE ✅
+- **Phase 2.1:** Core schema structure - 57 features (47 sensors + 10 contextual)
+- **Phase 2.2:** Profile integration utilities with validation
+- **Phase 2.3:** Schema validation & testing with 2,100+ samples
 
-- **Phase 2.2:** Profile Integration ✅ COMPLETE
-  - ✅ `utils/profile_loader.py` created with:
-    - ProfileLoader class (load profiles, get baselines, specifications)
-    - ProfileValidator class (validate data against profiles, physics checks)
-    - Support for nested JSON structure
-  - ✅ `config/machine_registry.py` created with:
-    - Complete registry of all 21 machines
-    - Power-based filtering, category organization
+### Phase 3: COMPLETE ✅
+- **Phase 3.1-3.6:** Full HC-GAN architecture implemented
+  - Generator: 7.83M parameters with hierarchical conditioning
+  - Discriminator: 1.53M parameters with projection discriminator
+  - Embedding system for category, machine, failure mode
+  - Context-aware generation with operating conditions
+  - Advanced loss functions (adversarial + gradient penalty + condition)
+  - Curriculum learning across 4 stages
+
+### Phase 4: COMPLETE ✅
+- **Phase 4.1:** Model training completed
+  - ✅ 500 epochs trained (10,000 samples/epoch)
+  - ✅ GPU-accelerated (RTX 4070)
+  - ✅ Auto-resume from checkpoints
+  - ✅ 50 checkpoint files saved
+
+- **Phase 4.2:** Dataset generation completed
+  - ✅ 100,000 samples generated (11:22 minutes)
+  - ✅ Train/val/test splits (70k/15k/15k)
+  - ✅ Stratified by failure mode
+  - ✅ Parquet format with metadata
+
+- **Phase 4.3:** Validation completed
+  - ✅ Statistical validation (21 machines analyzed)
+  - ✅ Profile consistency (70/30 normal/fault split)
+  - ✅ Physics constraints (0% violations)
+  - ✅ Conditioning effectiveness (14 failure modes balanced)
+  - ✅ **Overall Grade: B+ (85/100)** - ML-ready!
+
+### Phase 5: IN PROGRESS 🔄
+**Goal**: Transform to production-grade system with MLOps
+
+- **Phase 5.1:** Profile ingestion automation - 🔄 PLANNING
+- **Phase 5.2:** MLOps infrastructure - 🔲 Not started
+- **Phase 5.3:** CI/CD pipeline - 🔲 Not started
+- **Phase 5.4:** Production API - 🔲 Not started
+- **Phase 5.5:** Documentation - 🔲 Not started
     - All 21 profiles validated successfully
   - ✅ `examples/profile_integration_examples.py` created:
     - 5 working examples demonstrating all features

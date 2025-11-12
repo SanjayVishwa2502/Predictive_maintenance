@@ -2,7 +2,7 @@
 HC-GAN SYNTHETIC DATASET VALIDATION REPORT
 ================================================================================
 
-Generated: 2025-11-01 10:11:11
+Generated: 2025-11-12 09:20:54
 
 ================================================================================
 VALIDATION RESULTS
@@ -11,11 +11,11 @@ VALIDATION RESULTS
 
 STATISTICAL_VALIDATION
 ----------------------------------------
-  Total results: 21
+  error: zero-size array to reduction operation minimum which has no identity
 
 PROFILE_VALIDATION
 ----------------------------------------
-  Total results: 21
+  error: zero-size array to reduction operation minimum which has no identity
 
 PHYSICS_VALIDATION
 ----------------------------------------
@@ -30,15 +30,15 @@ CONDITIONING_VALIDATION
 
 DOWNSTREAM_VALIDATION
 ----------------------------------------
-  baseline_accuracy: 0.7047
+  baseline_accuracy: 0.69915
 
 ================================================================================
 SUCCESS CRITERIA EVALUATION
 ================================================================================
 
-✅ PASS if ALL criteria met:
+[OK] PASS if ALL criteria met:
 
-1. Physics constraints: 0.0% violation rate ✅ PASS (< 5%)
+1. Physics constraints: 0.0% violation rate [OK] PASS (< 5%)
 2. Statistical validation: See detailed results above
 3. Profile consistency: See detailed results above
 4. Conditioning effectiveness: See detailed results above

@@ -35,9 +35,9 @@ class DatasetGenerator:
         self.profile_loader = ProfileLoader(profiles_dir)
         self.machines = self.profile_loader.list_available_profiles()
         
-        print(f"🔧 Loading trained model from {checkpoint_path}")
-        print(f"📋 Found {len(self.machines)} machine profiles")
-        print(f"💻 Using device: {self.device}")
+        print(f"[*] Loading trained model from {checkpoint_path}")
+        print(f"[*] Found {len(self.machines)} machine profiles")
+        print(f"[*] Using device: {self.device}")
         
         # Initialize model components
         self._init_model()
@@ -82,7 +82,7 @@ class DatasetGenerator:
         self.generator.load_state_dict(checkpoint['generator_state_dict'])
         
         epoch = checkpoint.get('epoch', 'unknown')
-        print(f"✅ Loaded checkpoint from epoch {epoch}")
+        print(f"[OK] Loaded checkpoint from epoch {epoch}")
         
     def generate_samples(self, num_samples, normal_ratio=0.7, output_path=None, checkpoint_path=None):
         """
@@ -97,8 +97,8 @@ class DatasetGenerator:
         Returns:
             DataFrame with generated samples
         """
-        print(f"\n🎲 Generating {num_samples:,} synthetic samples...")
-        print(f"   Normal ratio: {normal_ratio:.1%}")
+        print(f"\n[*] Generating {num_samples:,} synthetic samples...")
+        print(f"    Normal ratio: {normal_ratio:.1%}")
         
         all_samples = []
         
@@ -183,8 +183,8 @@ class DatasetGenerator:
             output_path = Path(output_path)
             output_path.parent.mkdir(parents=True, exist_ok=True)
             df.to_csv(output_path, index=False)
-            print(f"✅ Saved dataset to {output_path}")
-            print(f"   Size: {len(df):,} samples, {len(df.columns)} features")
+            print(f"[OK] Saved dataset to {output_path}")
+            print(f"     Size: {len(df):,} samples, {len(df.columns)} features")
             
             # Save metadata
             metadata = {
@@ -201,7 +201,7 @@ class DatasetGenerator:
             metadata_path = output_path.parent / f"{output_path.stem}_metadata.json"
             with open(metadata_path, 'w') as f:
                 json.dump(metadata, f, indent=2)
-            print(f"✅ Saved metadata to {metadata_path}")
+            print(f"[OK] Saved metadata to {metadata_path}")
         
         return df
     
@@ -334,14 +334,50 @@ class DatasetGenerator:
         return generated[0, :47].cpu().numpy()
 
 
+def split_dataset(df, train_ratio=0.7, val_ratio=0.15, test_ratio=0.15, random_state=42):
+    """
+    Split dataset into train/val/test with stratification on failure_mode
+    
+    Args:
+        df: Full dataset
+        train_ratio: Training set ratio (default 0.7)
+        val_ratio: Validation set ratio (default 0.15)
+        test_ratio: Test set ratio (default 0.15)
+        random_state: Random seed for reproducibility
+        
+    Returns:
+        (train_df, val_df, test_df)
+    """
+    from sklearn.model_selection import train_test_split
+    
+    # First split: train vs (val+test)
+    train_df, temp_df = train_test_split(
+        df,
+        test_size=(val_ratio + test_ratio),
+        stratify=df['failure_mode'],
+        random_state=random_state
+    )
+    
+    # Second split: val vs test
+    val_ratio_adjusted = val_ratio / (val_ratio + test_ratio)
+    val_df, test_df = train_test_split(
+        temp_df,
+        test_size=(1 - val_ratio_adjusted),
+        stratify=temp_df['failure_mode'],
+        random_state=random_state
+    )
+    
+    return train_df, val_df, test_df
+
+
 def main():
-    """Generate synthetic dataset"""
+    """Generate synthetic dataset with train/val/test splits in Parquet format"""
     
     # Configuration - use project root
     project_root = Path(__file__).parent.parent.parent
     checkpoint_path = project_root / 'checkpoints/checkpoint_epoch_500.pth'
     profiles_dir = project_root / 'data/real_machines/profiles'
-    output_path = project_root / 'data/synthetic_dataset/hcgan_synthetic_named.csv'
+    output_dir = project_root / 'data/synthetic_dataset'
     
     # Check if checkpoint exists
     if not checkpoint_path.exists():
@@ -352,7 +388,7 @@ def main():
     # Initialize generator
     generator = DatasetGenerator(checkpoint_path, profiles_dir)
     
-    # Generate dataset
+    # Generate full dataset (no output path - we'll split first)
     print("\n" + "="*60)
     print("SYNTHETIC DATASET GENERATION")
     print("="*60)
@@ -360,28 +396,101 @@ def main():
     df = generator.generate_samples(
         num_samples=100000,
         normal_ratio=0.7,
-        output_path=output_path,
+        output_path=None,  # Don't save yet
         checkpoint_path=checkpoint_path
     )
+    
+    # Split into train/val/test
+    print("\n[*] Splitting dataset into train/val/test (70%/15%/15%)...")
+    train_df, val_df, test_df = split_dataset(df, train_ratio=0.7, val_ratio=0.15, test_ratio=0.15)
+    
+    # Create output directory
+    output_dir.mkdir(parents=True, exist_ok=True)
+    
+    # Save complete dataset first
+    full_path = output_dir / 'full_dataset.parquet'
+    
+    print(f"\n[*] Saving complete dataset as Parquet...")
+    try:
+        df.to_parquet(full_path, index=False, compression='snappy', engine='pyarrow')
+        print(f"    Successfully saved full dataset with snappy compression")
+    except Exception as e:
+        print(f"    Snappy compression failed: {e}")
+        print(f"    Trying without compression...")
+        df.to_parquet(full_path, index=False, compression=None, engine='pyarrow')
+        print(f"    Successfully saved full dataset without compression")
+    
+    # Save as split Parquet files
+    train_path = output_dir / 'train.parquet'
+    val_path = output_dir / 'val.parquet'
+    test_path = output_dir / 'test.parquet'
+    
+    print(f"\n[*] Saving train/val/test splits as Parquet...")
+    try:
+        # Try with snappy compression
+        train_df.to_parquet(train_path, index=False, compression='snappy', engine='pyarrow')
+        val_df.to_parquet(val_path, index=False, compression='snappy', engine='pyarrow')
+        test_df.to_parquet(test_path, index=False, compression='snappy', engine='pyarrow')
+        print(f"    Successfully saved with snappy compression")
+    except Exception as e:
+        print(f"    Snappy compression failed: {e}")
+        print(f"    Trying without compression...")
+        # Fallback: no compression
+        train_df.to_parquet(train_path, index=False, compression=None, engine='pyarrow')
+        val_df.to_parquet(val_path, index=False, compression=None, engine='pyarrow')
+        test_df.to_parquet(test_path, index=False, compression=None, engine='pyarrow')
+        print(f"    Successfully saved without compression")
     
     # Summary statistics
     print("\n" + "="*60)
     print("DATASET SUMMARY")
     print("="*60)
     print(f"Total samples: {len(df):,}")
-    print(f"\nCategory distribution:")
+    print(f"  • Train: {len(train_df):,} ({len(train_df)/len(df)*100:.1f}%)")
+    print(f"  • Val:   {len(val_df):,} ({len(val_df)/len(df)*100:.1f}%)")
+    print(f"  • Test:  {len(test_df):,} ({len(test_df)/len(df)*100:.1f}%)")
+    
+    print(f"\nCategory distribution (overall):")
     print(df['category'].value_counts())
-    print(f"\nFailure mode distribution:")
+    print(f"\nFailure mode distribution (overall):")
     print(df['failure_mode'].value_counts())
-    print(f"\nMachine distribution:")
+    print(f"\nMachine distribution (overall):")
     print(df['machine_id'].value_counts())
     
-    # Save distribution plots
-    print("\n✅ Dataset generation complete!")
-    print(f"📁 Dataset saved to: {output_path}")
-    print(f"📁 Metadata saved to: {output_path.parent / f'{output_path.stem}_metadata.json'}")
-    print("\n🔍 Next: Run validation suite with:")
-    print("   python src/validation/run_validation_suite.py")
+    # Save metadata
+    metadata = {
+        'generated_at': datetime.now().isoformat(),
+        'total_samples': len(df),
+        'train_samples': len(train_df),
+        'val_samples': len(val_df),
+        'test_samples': len(test_df),
+        'num_features': len(df.columns),
+        'normal_ratio': 0.7,
+        'machines': generator.machines,
+        'categories': generator.categories,
+        'failure_modes': generator.failure_modes,
+        'checkpoint': str(checkpoint_path),
+        'format': 'parquet',
+        'compression': 'snappy',
+        'split_ratios': {'train': 0.7, 'val': 0.15, 'test': 0.15},
+        'stratified_by': 'failure_mode'
+    }
+    
+    metadata_path = output_dir / 'dataset_metadata.json'
+    with open(metadata_path, 'w') as f:
+        json.dump(metadata, f, indent=2)
+    
+    # Print summary
+    print("\n[OK] Dataset generation complete!")
+    print(f"\n[*] Files saved:")
+    print(f"    - Full dataset: {full_path} ({len(df):,} samples)")
+    print(f"    - Train: {train_path} ({len(train_df):,} samples)")
+    print(f"    - Val:   {val_path} ({len(val_df):,} samples)")
+    print(f"    - Test:  {test_path} ({len(test_df):,} samples)")
+    print(f"    - Metadata: {metadata_path}")
+    
+    print("\n[*] Next: Run validation suite with:")
+    print("    python validate.py")
 
 
 if __name__ == '__main__':

@@ -1,6 +1,9 @@
 {
-  "generated_at": "2025-11-01T10:00:46.385860",
-  "num_samples": 100000,
+  "generated_at": "2025-11-12T09:07:05.733211",
+  "total_samples": 100000,
+  "train_samples": 70000,
+  "val_samples": 15000,
+  "test_samples": 15000,
   "num_features": 61,
   "normal_ratio": 0.7,
   "machines": [
@@ -55,5 +58,13 @@
     "blade_damage",
     "motor_fault"
   ],
-  "checkpoint": "c:\\Predictive_maintenance\\test_dataset\\checkpoints\\checkpoint_epoch_500.pth"
+  "checkpoint": "C:\\Projects\\Predictive_maintenance\\test_dataset\\checkpoints\\checkpoint_epoch_500.pth",
+  "format": "parquet",
+  "compression": "snappy",
+  "split_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "stratified_by": "failure_mode"
 }
