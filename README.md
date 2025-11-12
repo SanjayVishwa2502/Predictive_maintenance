@@ -1,14 +1,34 @@
-# Predictive Maintenance — End-to-End AI Ecosystem
+# Predictive Maintenance — Production-Grade AI Ecosystem
 
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.5.1-red.svg)](https://pytorch.org/)
 [![CUDA](https://img.shields.io/badge/CUDA-12.1-green.svg)](https://developer.nvidia.com/cuda-toolkit)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+[![Phase 1](https://img.shields.io/badge/Phase_1_(GAN)-✅_Complete-success)]()
+[![Phase 2](https://img.shields.io/badge/Phase_2_(ML/DL)-🔄_Next-blue)]()
+[![Phase 3](https://img.shields.io/badge/Phase_3_(LLM)-🔮_Planned-lightgrey)]()
+[![Phase 4](https://img.shields.io/badge/Phase_4_(VLM)-🔮_Planned-lightgrey)]()
+[![Phase 5](https://img.shields.io/badge/Phase_5_(MLOps)-🔮_Planned-lightgrey)]()
+
+> **6-Month Roadmap:** GAN → ML/DL → LLM → VLM → MLOps (Dashboard + Automation for ALL phases)
+
 Project summary
 ---------------
 
-This repository contains a production-oriented predictive maintenance platform. It begins with a Generative Adversarial Network (HC-GAN) for synthetic dataset creation (Phase 1, implemented in `test_dataset/`) and is designed to evolve into a complete AI stack: predictive ML/DL models, LLM-powered explanation, and vision-language diagnostics. The README below is the canonical reference for project scope, phase status, and the post-LLM product features you requested (dashboard, profile ingestion, selective training workflows).
+This repository contains a **production-grade, end-to-end predictive maintenance platform** with a complete 6-month roadmap. The system progresses through 5 sequential phases:
+
+1. **Phase 1 (GAN)** ✅ COMPLETE - Synthetic data generation with HC-GAN (`test_dataset/`)
+2. **Phase 2 (ML/DL)** 🔄 NEXT - Predictive modeling, RUL, anomaly detection (`ml_models/`)
+3. **Phase 3 (LLM)** 🔮 PLANNED - RAG-powered natural language explanations
+4. **Phase 4 (VLM)** 🔮 PLANNED - Visual diagnostics & multi-modal fusion
+5. **Phase 5 (MLOps)** 🔮 PLANNED - Production automation **applied to ALL phases 1-4**
+
+**Phase 5 includes:** Unified dashboard, automated profile ingestion & retraining (GAN/ML/LLM/VLM), CI/CD, monitoring, governance.
+
+**Why Phase 5 comes last?** LLM (Phase 3) enables intelligent automation, smart validation, and explainable dashboard reports - making it the optimal foundation for comprehensive MLOps.
+
+**Master Plan:** See `6_MONTH_WORKFLOW_MASTER_PLAN.md` for complete timeline and todos.
 
 Canonical architecture and infra details are recorded in:
 
@@ -211,55 +231,154 @@ Phase 4 — Vision-Language Model (VLM) — Future
 
 Add multi-modal visual diagnostics: combine inspection images, thermal maps and sensor patterns to confirm failures and detect issues not visible to sensors alone.
 
-Post-LLM product features (explicit list requested)
--------------------------------------------------
+---
 
-Below are the product-level features that implement the "robust approach" you described (dashboard + selective model training + pipeline automation). These are intended to be developed after Phase 3 because LLM explanations and RAG context provide the information and control logic necessary for safe automation.
+## 🚀 Phase 5: MLOps & Production Dashboard (Post-LLM)
 
-1) Dashboard & Upload Portal
-   - Drag-and-drop profile upload and ingestion status
-   - Profile preview: baselines, sensor distributions, confidence score
-   - Profile selection UI: visually select profiles/versions to include in GAN fine-tuning
-   - Approval workflow: engineers/admins approve profiles before training jobs
-   - Real-time monitoring widgets: running training jobs, GPU usage, prediction streams
+**Status:** 🔮 Planned for Month 5-6 (AFTER Phase 4 VLM)  
+**Duration:** 6-8 weeks  
+**Purpose:** Apply production-grade robustness and automation to ALL phases (1-4)
 
-2) Profile Extraction Service
-   - Robust parsers (CSV/Excel/JSON) with auto-detection of sensor columns
-   - Baseline extraction, schema validation and quality scoring
-   - Store original files + profile JSON + metadata in PostgreSQL and object storage
+### **Why After LLM?**
 
-3) Selective GAN Fine-tuning & Job Control
-   - UI-driven job creation: select profiles, set hyperparams, start fine-tune
-   - GPU cluster job queue and scheduler (Celery/Ray/Kubernetes + GPU autoscale)
-   - Tag fine-tuned models with profile IDs and version metadata
+Phase 5 is strategically placed AFTER Phase 4 because:
+1. ✅ **LLM enables intelligent automation** - Natural language validation of profiles and quality gates
+2. ✅ **LLM provides dashboard content** - Generates human-readable reports and recommendations
+3. ✅ **LLM enables safe automation** - Explainable decisions for auto-retraining triggers
+4. ✅ **Complete system integration** - All 4 phases ready for unified MLOps pipeline
 
-4) Continuous Training & Model Promotion
-   - Policy engine for scheduled retraining (e.g., weekly, on-drift)
-   - Validation gates, canary tests, A/B promotion and human approval
-   - Data lineage and dataset versioning (which profile versions generated which model)
+### **🎯 Phase 5 Core Features**
 
-5) Dataset Catalog & Access Controls
-   - Catalog generated datasets with metadata: sample counts, failure distribution, profile IDs, quality score
-   - Presigned object storage links for authorized download or direct ingestion
+#### **5.1 Unified Production Dashboard** (Week 5-6 of Phase 5)
 
-6) Explainability & Governance
-   - SHAP/explainers surfaced in dashboard
-   - LLM-based human-readable reports combined with model-level feature attributions
-   - Governance policy enforcement (who can trigger model promotion / automatic dataset generation)
+**YES, Dashboard is included!** Comprehensive web interface for ALL phases:
 
-7) CI/CD for models + services
-   - Model test-suite and performance gates before deployment
-   - Containerized inference images and Kubernetes manifests
+**Profile Management Tab:**
+- ✅ Drag-and-drop profile upload (JSON/Excel/CSV)
+- ✅ Profile validation status & quality score
+- ✅ Visual profile editor (baseline ranges, sensor configs)
+- ✅ Approval workflow (engineer review before training)
+- ✅ Profile versioning & history
+- ✅ Trigger GAN retraining for selected profiles
 
-8) Monitoring & Alerts
-   - Prediction drift detectors, training-job alerts, GPU OOM alerts
-   - Grafana dashboards and Prometheus metrics (refer `test_dataset/docs/SYSTEM_ARCHITECTURE.md`)
+**Model Management Tab:**
+- ✅ View all model versions (GAN, ML/DL, LLM, VLM)
+- ✅ Compare experiments (metrics, hyperparameters, training curves)
+- ✅ Promote models (dev → staging → production)
+- ✅ A/B testing dashboard
+- ✅ Model lineage (which data trained which model)
+- ✅ Rollback capability with one click
 
-9) VLM integration (Phase 4)
-   - Annotated images in evidence store, image-based confirmation before repairs
+**Dataset Catalog Tab:**
+- ✅ Browse all generated datasets
+- ✅ View metadata (samples, features, failure distribution)
+- ✅ Quality scores & validation results
+- ✅ Download datasets (Parquet/CSV/JSON)
+- ✅ Trigger new dataset generation
+- ✅ Dataset versioning & lineage
 
-10) Multi-tenant & scale
-    - Tenant quotas, isolation and per-organization limits
+**Real-time Monitoring Tab:**
+- ✅ Live prediction streams
+- ✅ GPU usage & training job status
+- ✅ API latency & throughput metrics
+- ✅ System health (CPU, memory, disk)
+- ✅ Active alerts & warnings
+- ✅ Model performance drift
+
+**Explainability Tab:**
+- ✅ SHAP values visualization
+- ✅ LLM explanation reports
+- ✅ VLM visual analysis results
+- ✅ Maintenance recommendations
+- ✅ Feature importance rankings
+- ✅ Prediction confidence scores
+
+**Alerts & Audit Tab:**
+- ✅ Training failures & errors
+- ✅ Data quality degradation alerts
+- ✅ Model drift warnings
+- ✅ Audit logs (who did what, when)
+- ✅ Compliance reports
+- ✅ Performance anomalies
+
+#### **5.2 Automated Profile Ingestion** (Week 1-2 of Phase 5)
+
+- ✅ **Profile Validation Service** - Schema validation, range checks, completeness scoring
+- ✅ **Profile Registry** - Central database (SQLite/PostgreSQL) tracking all profiles
+- ✅ **Auto-trigger GAN Retraining** - New profile → validate → retrain → generate samples
+- ✅ **Conflict Detection** - Duplicate machines, overlapping ranges
+- ✅ **Versioning** - Track all profile changes over time
+
+#### **5.3 MLOps Infrastructure** (Week 2-3 of Phase 5)
+
+- ✅ **MLflow Integration** - Experiment tracking for ALL phases (GAN, ML, LLM, VLM)
+- ✅ **Model Registry** - Centralized versioning, tagging, promotion
+- ✅ **Data Quality Monitoring** - Statistical drift detection, distribution checks
+- ✅ **Alerting System** - Slack/email/webhook alerts on failures or drift
+- ✅ **Monitoring Stack** - Prometheus + Grafana dashboards
+
+#### **5.4 CI/CD Pipeline** (Week 3-4 of Phase 5)
+
+- ✅ **Automated Testing** - Unit, integration, E2E tests on every commit
+- ✅ **Quality Gates** - Validation must pass before deployment
+- ✅ **Automated Deployment** - Staging → canary → production
+- ✅ **Rollback Capability** - Auto-rollback on performance degradation
+- ✅ **GitHub Actions / GitLab CI** - Full pipeline automation
+
+#### **5.5 Automated Retraining** (Week 6-7 of Phase 5)
+
+**Applies to ALL phases:**
+
+- ✅ **GAN Retraining** - New profiles trigger incremental fine-tuning
+- ✅ **ML/DL Retraining** - Scheduled or drift-triggered retraining
+- ✅ **LLM Prompt Updates** - A/B testing and performance-based promotion
+- ✅ **VLM Fine-tuning** - New image data triggers model updates
+- ✅ **Incremental Training** - Transfer learning (not full retrain from scratch)
+
+#### **5.6 Governance & Access Control** (Week 7-8 of Phase 5)
+
+- ✅ **Authentication** - OAuth/SAML/LDAP integration
+- ✅ **Role-based Access Control** - Viewer, Engineer, Admin, Data Scientist
+- ✅ **Approval Workflows** - Human-in-the-loop for critical actions
+- ✅ **Audit Trails** - Complete logging of all actions
+- ✅ **Compliance** - GDPR, SOC2, ISO compliance features
+
+### **Technology Stack (Phase 5)**
+
+| Component | Technology | Purpose |
+|-----------|------------|---------|
+| **Dashboard** | Streamlit / React + FastAPI | Web UI for all operations |
+| **Experiment Tracking** | MLflow | Track all experiments (phases 1-4) |
+| **Model Registry** | MLflow Model Registry | Version & promote models |
+| **CI/CD** | GitHub Actions / GitLab CI | Automated testing & deployment |
+| **Monitoring** | Prometheus + Grafana | Metrics & dashboards |
+| **Alerting** | Alertmanager + Slack | Real-time alerts |
+| **Orchestration** | Apache Airflow / Prefect | Workflow automation |
+| **Data Versioning** | DVC (optional) | Dataset versioning |
+| **API** | FastAPI + gRPC | RESTful & streaming APIs |
+| **Containerization** | Docker + Kubernetes | Deployment & scaling |
+| **Database** | PostgreSQL | Metadata & audit logs |
+| **Object Storage** | MinIO / S3 | Models & datasets |
+
+### **Phase 5 Success Metrics**
+
+| Metric | Target | Description |
+|--------|--------|-------------|
+| **Automation** | Profile → Dataset < 2 hours | Fully automated pipeline |
+| **Zero Touch** | 95%+ cases | No manual intervention needed |
+| **Validation Pass Rate** | 95%+ | Datasets pass quality gates |
+| **API Uptime** | 99.9% | Production availability |
+| **Deployment Time** | < 15 minutes | From commit to production |
+| **Rollback Time** | < 5 minutes | Emergency rollback capability |
+| **Drift Detection** | < 5% month-over-month | Data quality stability |
+
+### **Documentation (Phase 5)**
+
+- **Architecture Guide** - `test_dataset/PHASE_5_MLOPS_PRODUCTION.md` (Complete 3-week plan)
+- **API Reference** - `docs/API_REFERENCE.md`
+- **Operations Manual** - `docs/OPERATIONS_MANUAL.md`
+- **Developer Guide** - `docs/DEVELOPER_GUIDE.md`
+- **Dashboard User Guide** - `docs/DASHBOARD_USER_GUIDE.md`
 
 Roadmap & timelines (high-level)
 --------------------------------
@@ -314,46 +433,251 @@ References and supporting docs
 [![CUDA](https://img.shields.io/badge/CUDA-12.1-green.svg)](https://developer.nvidia.com/cuda-toolkit)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-## 🎯 Vision
+## 🎯 Vision & 6-Month Roadmap
 
-**Build an advanced end-to-end predictive maintenance ecosystem for real-time industrial machines, combining synthetic data generation, predictive modeling, explainable AI, and visual analysis.**
+**Build a production-grade, end-to-end predictive maintenance ecosystem with MLOps automation for continuous learning, real-time prediction, explainable AI, and visual diagnostics.**
 
-This project creates a **self-evolving predictive maintenance pipeline** that:
-- 🔄 **Learns continuously** from real-time sensor data and GAN-augmented datasets
-- 🔮 **Predicts failures** before they occur with high accuracy
+### **The Complete Pipeline**
+
+This project creates a **self-evolving, production-ready predictive maintenance system** that:
+- 🔄 **Learns continuously** from real-time sensor data with automated retraining
+- 🔮 **Predicts failures** before they occur with 95%+ accuracy
 - 💬 **Explains predictions** in natural language with actionable recommendations
 - 👁️ **Validates visually** through multi-modal analysis (image + sensor + text)
+- 🚀 **Deploys automatically** with CI/CD, monitoring, and dashboards
 
 ---
 
-## 🏗️ System Architecture
+## 🏗️ System Architecture (6-Month Journey)
 
 ```
-┌───────────────────────────────────────────────────────────────────────────┐
-│              INDUSTRIAL PREDICTIVE MAINTENANCE ECOSYSTEM                  │
-│                    Real-Time | Explainable | Visual                       │
-└───────────────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────────────────────────┐
+│           INDUSTRIAL PREDICTIVE MAINTENANCE ECOSYSTEM                           │
+│          Production-Grade | Real-Time | Explainable | Visual | Automated        │
+└─────────────────────────────────────────────────────────────────────────────────┘
 
-    Phase 1          Phase 2           Phase 3           Phase 4
-  ┌─────────┐      ┌──────────┐      ┌──────────┐     ┌──────────┐
-  │   GAN   │      │  ML/DL   │      │   LLM    │     │   VLM    │
-  │ Synthetic│─────▶│Predictive│─────▶│Explainer │─────▶│  Visual  │
-  │   Data   │      │ Modeling │      │          │     │ Analysis │
-  └─────────┘      └──────────┘      └──────────┘     └──────────┘
-       │                 │                 │                │
-       ▼                 ▼                 ▼                ▼
-  100K Samples    Failure Predict.  Natural Language  Visual Validation
-  + Real Data     + RUL Estimates   Explanations      + Damage Detection
-  61 Features     + Anomaly Scores  + Recommendations + Multi-modal Fusion
+   Phase 1           Phase 2           Phase 3           Phase 4          Phase 5
+ ┌─────────┐       ┌──────────┐      ┌──────────┐     ┌──────────┐    ┌──────────┐
+ │  HC-GAN │       │  ML/DL   │      │   LLM    │     │   VLM    │    │  MLOps   │
+ │Synthetic│──────▶│Predictive│─────▶│Explainer │────▶│  Visual  │───▶│Production│
+ │  Data   │       │ Modeling │      │   RAG    │     │ Analysis │    │ Pipeline │
+ └─────────┘       └──────────┘      └──────────┘     └──────────┘    └──────────┘
+      │                  │                 │                │               │
+      ▼                  ▼                 ▼                ▼               ▼
+  8 weeks           6-8 weeks          4-6 weeks       4-6 weeks       6-8 weeks
+  100K samples      Predictions        NL Explain      Visual Val      Dashboard
+  61 features       + RUL + Anomaly    + Actions       + Multi-modal   + Auto-train
+  21 machines       + Real-time API    + RAG KB        + Thermal       + Monitoring
 ```
 
-**End Goal:** A system that continuously learns, predicts failures early, explains why in human language, and visually validates machine health.
+### **Critical Path Decision:**
+**Phase 5 (MLOps)** will be implemented **AFTER Phase 4 (LLM)** because:
+- ✅ LLM provides intelligent automation for profile validation and approval workflows
+- ✅ Enables safe, explainable auto-retraining decisions
+- ✅ Generates human-readable reports for dashboard
+- ✅ Powers automated quality gates with natural language reasoning
+
+**Phase 5 MLOps applies robustness to ALL phases (1-4):**
+- 🔄 Automated profile ingestion & GAN retraining
+- 🔄 Automated ML model retraining & deployment
+- 🔄 LLM prompt versioning & A/B testing
+- 🔄 VLM model updates & multi-modal pipeline
+- 🎯 **Unified dashboard** for all phases
+
+---
+
+---
+
+## � Complete 6-Month Workflow & Todo
+
+### **Workflow Phases (Sequential)**
+
+```
+Month 1-2: Phase 1 (HC-GAN) ✅ COMPLETE
+           └─▶ 100K synthetic samples, 21 machines, validated
+
+Month 2-3: Phase 2 (ML/DL) 🔄 READY TO START
+           └─▶ Predictive models, RUL, anomaly detection, API
+
+Month 4: Phase 3 (LLM) 🔮 PLANNED
+         └─▶ RAG explainer, natural language reports
+
+Month 4-5: Phase 4 (VLM) 🔮 PLANNED
+           └─▶ Visual diagnostics, multi-modal fusion
+
+Month 5-6: Phase 5 (MLOps) 🔮 PLANNED - APPLIES TO ALL PHASES
+           └─▶ Automation, dashboard, CI/CD, monitoring
+```
+
+---
+
+## ✅ Master Todo List (6 Months)
+
+### **Phase 1: HC-GAN Synthetic Data** ✅ COMPLETE
+- [x] Design HC-GAN architecture (9.35M parameters)
+- [x] Collect 21 machine profiles with manufacturer specs
+- [x] Implement hierarchical conditioning (category → machine → failure)
+- [x] Train model (500 epochs, RTX 4070, auto-resume)
+- [x] Generate 100K samples (train/val/test splits)
+- [x] Validation suite (Grade B+/85%)
+- [x] Production CLI tools (batch generation, filtering)
+- [x] Documentation (4,750+ lines)
+
+### **Phase 2: ML/DL Predictive Modeling** 🔄 NEXT (6-8 weeks)
+- [ ] **Week 1-2:** Data infrastructure & preprocessing
+  - [ ] Load 100K HC-GAN samples
+  - [ ] Feature engineering (200+ features: time, frequency, wavelet)
+  - [ ] Create time-series sequences (window_size=100)
+  - [ ] Comprehensive EDA (distributions, correlations, class balance)
+  
+- [ ] **Week 3-4:** Baseline models & benchmarking
+  - [ ] Train Random Forest, XGBoost, LightGBM, SVM
+  - [ ] Establish 85-90% accuracy baseline
+  - [ ] Feature importance analysis
+  
+- [ ] **Week 5-7:** Deep learning models
+  - [ ] LSTM/GRU for temporal patterns
+  - [ ] Temporal CNN for local features
+  - [ ] Transformer with attention mechanism
+  - [ ] Ensemble methods (voting, stacking)
+  - [ ] Achieve 95%+ accuracy target
+  
+- [ ] **Week 7:** Anomaly detection
+  - [ ] VAE (Variational Autoencoder)
+  - [ ] Isolation Forest
+  - [ ] One-Class SVM
+  
+- [ ] **Week 8:** Model explainability
+  - [ ] SHAP values (feature importance)
+  - [ ] Attention visualization (Transformer)
+  - [ ] Saliency maps (CNN)
+  
+- [ ] **Week 9-10:** API & deployment
+  - [ ] REST API (FastAPI) + gRPC
+  - [ ] Docker/Kubernetes deployment
+  - [ ] Basic MLOps (MLflow tracking)
+  - [ ] Load testing (1000 req/sec)
+  
+- [ ] **Week 10:** Integration & documentation
+  - [ ] Streaming integration (MQTT/Kafka)
+  - [ ] End-to-end testing
+  - [ ] Complete API documentation
+  - [ ] User guide
+
+### **Phase 3: LLM Explainer** 🔮 AFTER PHASE 2 (4-6 weeks)
+- [ ] **Week 1-2:** RAG infrastructure
+  - [ ] Vector database setup (FAISS/Pinecone)
+  - [ ] Knowledge base ingestion (manuals, standards, cases)
+  - [ ] Embedding pipeline (maintenance docs, sensor interpretations)
+  
+- [ ] **Week 3-4:** LLM integration
+  - [ ] Prompt engineering (failure explanation templates)
+  - [ ] RAG pipeline (retrieve context + generate explanation)
+  - [ ] Safety checks (hallucination detection, fact verification)
+  - [ ] Human-in-the-loop approval workflow
+  
+- [ ] **Week 5-6:** Production deployment
+  - [ ] LLM API endpoint
+  - [ ] Report generation (PDF/HTML with maintenance actions)
+  - [ ] A/B testing framework for prompts
+  - [ ] Documentation & examples
+
+### **Phase 4: VLM Visual Diagnostics** 🔮 AFTER PHASE 3 (4-6 weeks)
+- [ ] **Week 1-2:** Multi-modal data collection
+  - [ ] Thermal camera integration
+  - [ ] Visual inspection image preprocessing
+  - [ ] Sensor-image alignment pipeline
+  
+- [ ] **Week 3-4:** VLM model training
+  - [ ] Fine-tune vision-language model (CLIP/BLIP)
+  - [ ] Damage detection & classification
+  - [ ] Multi-modal fusion (sensor + image + text)
+  
+- [ ] **Week 5-6:** Integration & deployment
+  - [ ] VLM API endpoint
+  - [ ] Combined report (sensor + LLM + visual)
+  - [ ] Edge deployment optimization
+  - [ ] Documentation
+
+### **Phase 5: MLOps Production Pipeline** 🔮 AFTER PHASE 4 (6-8 weeks)
+
+**CRITICAL:** This phase applies robustness & automation to **ALL previous phases**
+
+#### **Phase 5.1: Automated Profile Ingestion** (Week 1-2)
+- [ ] Profile validation & registration system
+- [ ] Automated HC-GAN retraining trigger
+- [ ] Profile versioning & conflict detection
+- [ ] Profile registry database (SQLite/PostgreSQL)
+
+#### **Phase 5.2: MLOps Infrastructure** (Week 2-3)
+- [ ] MLflow server (experiment tracking for all phases)
+- [ ] Model registry (GAN, ML/DL, LLM, VLM versioning)
+- [ ] Data quality monitoring (drift detection)
+- [ ] Alerting system (Slack/email)
+
+#### **Phase 5.3: CI/CD Pipeline** (Week 3-4)
+- [ ] GitHub Actions / GitLab CI setup
+- [ ] Automated testing (unit, integration, E2E)
+- [ ] Quality gates (validation must pass before deploy)
+- [ ] Automated deployment (staging → production)
+- [ ] Rollback capability
+
+#### **Phase 5.4: Production Dashboard** (Week 5-6)
+**This is the unified interface for ALL phases!**
+
+- [ ] **Profile Management Tab**
+  - [ ] Upload new machine profiles (drag-drop)
+  - [ ] View/edit existing profiles
+  - [ ] Profile validation status
+  - [ ] Trigger GAN retraining
+  
+- [ ] **Model Management Tab**
+  - [ ] View all model versions (GAN, ML, LLM, VLM)
+  - [ ] Compare experiments (metrics, hyperparameters)
+  - [ ] Promote models (dev → staging → production)
+  - [ ] A/B testing dashboard
+  
+- [ ] **Dataset Catalog Tab**
+  - [ ] Browse generated datasets
+  - [ ] View metadata (samples, failure distribution, quality score)
+  - [ ] Download datasets (Parquet/CSV/JSON)
+  - [ ] Trigger new dataset generation
+  
+- [ ] **Real-time Monitoring Tab**
+  - [ ] Live prediction streams
+  - [ ] GPU usage & training jobs
+  - [ ] API latency & throughput
+  - [ ] System health metrics
+  
+- [ ] **Explainability Tab**
+  - [ ] SHAP values visualization
+  - [ ] LLM explanation reports
+  - [ ] VLM visual analysis
+  - [ ] Maintenance recommendations
+  
+- [ ] **Alerts & Logs Tab**
+  - [ ] Training failures
+  - [ ] Quality degradation alerts
+  - [ ] Prediction drift warnings
+  - [ ] Audit logs
+
+#### **Phase 5.5: Automated Retraining** (Week 6-7)
+- [ ] Scheduled retraining (weekly/monthly)
+- [ ] Drift-triggered retraining
+- [ ] Profile-change-triggered retraining
+- [ ] Incremental fine-tuning (not full retrain)
+
+#### **Phase 5.6: Governance & Access Control** (Week 7-8)
+- [ ] User authentication (OAuth/SAML)
+- [ ] Role-based access control (viewer, engineer, admin)
+- [ ] Approval workflows (human-in-the-loop)
+- [ ] Audit trails & compliance logs
 
 ---
 
 ## 🔄 Complete Workflow
 
-### **Phase 1: Synthetic Data Generation (GAN)** - ✅ **CURRENT PHASE**
+### **Phase 1: Synthetic Data Generation (GAN)** - ✅ **COMPLETE**
 
 **Location:** `test_dataset/` folder
 
@@ -1190,19 +1514,35 @@ Predictive_maintenance/
 
 ---
 
-## 🔧 Development Roadmap
+## 🔧 Development Roadmap (6-Month Plan)
 
-| Phase | Timeline | Status | Deliverables |
-|-------|----------|--------|--------------|
-| **Phase 1: GAN** | ✅ Complete | **DONE** | • HC-GAN trained (500 epochs)<br>• 100K samples generated<br>• CLI tools + documentation |
-| **Phase 2: ML/DL** | 🔮 6-8 weeks | Planned | • LSTM/GRU models<br>• Real-time prediction API<br>• 95%+ accuracy |
-| **Phase 3: LLM** | 🔮 4-6 weeks | Planned | • GPT-4 integration<br>• RAG pipeline<br>• Diagnostic report generation |
-| **Phase 4: VLM** | 🔮 6-8 weeks | Planned | • Vision-language model<br>• Thermal analysis<br>• Multi-modal fusion |
-| **Phase 5: Dashboard** | 🔮 8-10 weeks | Planned | • Web interface<br>• Real-time monitoring<br>• Profile management |
+| Phase | Duration | Status | Key Deliverables | MLOps Robustness (Phase 5) |
+|-------|----------|--------|------------------|---------------------------|
+| **Phase 1:<br>HC-GAN** | 8 weeks | ✅ **COMPLETE** | • HC-GAN trained (500 epochs)<br>• 100K samples validated<br>• 21 machine profiles<br>• Production CLI | **→ Auto-profile ingestion**<br>**→ Auto-retraining triggers**<br>**→ GAN model versioning** |
+| **Phase 2:<br>ML/DL** | 6-8 weeks | 🔄 **NEXT** | • LSTM/GRU/Transformer<br>• RUL prediction<br>• Anomaly detection<br>• REST/gRPC API | **→ Auto-model retraining**<br>**→ A/B testing**<br>**→ Model registry** |
+| **Phase 3:<br>LLM** | 4-6 weeks | 🔮 Planned | • RAG pipeline<br>• NL explanations<br>• Maintenance recommendations<br>• Knowledge base | **→ Prompt versioning**<br>**→ LLM monitoring**<br>**→ Explainability logs** |
+| **Phase 4:<br>VLM** | 4-6 weeks | 🔮 Planned | • Visual diagnostics<br>• Thermal analysis<br>• Multi-modal fusion<br>• Image API | **→ VLM model updates**<br>**→ Image pipeline automation**<br>**→ Multi-modal monitoring** |
+| **Phase 5:<br>MLOps** | 6-8 weeks | 🔮 **AFTER PHASE 4** | • **Unified Dashboard** (all phases)<br>• CI/CD pipeline<br>• Automated retraining<br>• Monitoring & alerts<br>• Access control | **Applies to ALL phases 1-4!**<br>**End-to-end automation**<br>**Production-grade system** |
 
-**Total Estimated Timeline:** Phase 2-5 = 24-32 weeks
+### **Critical Path Decision:**
 
-**Detailed Roadmap:** See `test_dataset/docs/PHASE_6_ROADMAP.md`
+```
+Phase 1 (GAN) → Phase 2 (ML/DL) → Phase 3 (LLM) → Phase 4 (VLM) → Phase 5 (MLOps)
+   ✅ DONE         NEXT (6-8w)       THEN (4-6w)      THEN (4-6w)     THEN (6-8w)
+```
+
+**Why Phase 5 comes AFTER Phase 4 (LLM)?**
+1. ✅ LLM enables intelligent automation (profile validation, quality gates)
+2. ✅ LLM provides natural language reports for dashboard
+3. ✅ LLM powers safe, explainable auto-retraining decisions
+4. ✅ Complete system (1-4) allows comprehensive MLOps integration
+
+**Total Timeline:** 28-36 weeks (~6-8 months)
+
+**Detailed Documentation:**
+- Phase 1: `test_dataset/README.md` + `test_dataset/PHASED_APPROACH.md`
+- Phase 2: `ml_models/docs/PHASE_2_ML_PHASED_APPROACH.md`
+- Phase 5: `test_dataset/PHASE_5_MLOPS_PRODUCTION.md`
 
 ---
 

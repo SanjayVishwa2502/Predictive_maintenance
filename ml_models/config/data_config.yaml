@@ -1,0 +1,132 @@
+# Phase 2.1.1: Data Loading Configuration
+# Last Updated: November 12, 2025
+
+data:
+  # Source data from Phase 1 HC-GAN (organized structure)
+  synthetic_dir: "./data/synthetic"
+  raw_dir: "./data/raw"
+  
+  # Split-specific paths (70% train, 15% val, 15% test)
+  train_file: "./data/synthetic/training/train.parquet"
+  val_file: "./data/synthetic/validation/val.parquet"
+  test_file: "./data/synthetic/testing/test.parquet"
+  
+  # Metadata
+  metadata_file: "./data/raw/dataset_metadata.json"
+  
+  # Processed data directories
+  processed_dir: "./data/processed"
+  features_dir: "./data/processed/features"
+  sequences_dir: "./data/processed/sequences"
+  
+  # Data specifications from Phase 1
+  num_samples: 100000
+  num_sensors: 47
+  num_classes: 15  # 14 failure modes + normal
+  
+  # Sensor categories
+  sensor_groups:
+    vibration: 
+      - "vibration_rms"
+      - "vibration_peak"
+      - "vibration_kurtosis"
+      - "vibration_crest_factor"
+      - "vibration_x_axis"
+      - "vibration_y_axis"
+      - "vibration_z_axis"
+      - "vibration_axial"
+      - "vibration_radial"
+      - "vibration_tangential"
+    
+    temperature:
+      - "temperature_bearing_de"
+      - "temperature_bearing_nde"
+      - "temperature_motor_winding"
+      - "temperature_stator"
+      - "temperature_rotor"
+      - "temperature_ambient"
+      - "temperature_oil"
+      - "temperature_coolant"
+    
+    electrical:
+      - "current_phase_a"
+      - "current_phase_b"
+      - "current_phase_c"
+      - "voltage_phase_a"
+      - "voltage_phase_b"
+      - "voltage_phase_c"
+      - "power_factor"
+      - "active_power"
+      - "reactive_power"
+      - "apparent_power"
+      - "total_harmonic_distortion"
+      - "current_imbalance"
+      - "voltage_imbalance"
+    
+    acoustic:
+      - "acoustic_db_level"
+      - "acoustic_peak_frequency"
+      - "acoustic_rms"
+    
+    operational:
+      - "rpm_actual"
+      - "load_percentage"
+      - "torque"
+      - "operating_hours"
+      - "duty_cycle"
+      - "maintenance_status"
+    
+    environmental:
+      - "humidity"
+      - "pressure"
+      - "airflow_rate"
+      - "cooling_efficiency"
+
+# Time-series configuration
+time_series:
+  window_size: 100  # Number of timesteps per sequence
+  stride: 50        # Sliding window stride
+  normalize: true   # Apply normalization
+  
+# Data loading
+loading:
+  batch_size: 256
+  num_workers: 4
+  shuffle_train: true
+  shuffle_val: false
+  shuffle_test: false
+  pin_memory: true  # For GPU training
+  
+# Data splits (already done by Phase 1, just document)
+splits:
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  stratified: true  # Balanced classes
+
+# Class labels
+classes:
+  0: "normal"
+  1: "bearing_inner_race"
+  2: "bearing_outer_race"
+  3: "bearing_ball"
+  4: "bearing_cage"
+  5: "unbalance"
+  6: "misalignment"
+  7: "looseness"
+  8: "shaft_crack"
+  9: "rotor_bar_breakage"
+  10: "stator_winding_short"
+  11: "lubrication_failure"
+  12: "overheating"
+  13: "overcurrent"
+  14: "phase_imbalance"
+
+# Validation from Phase 1
+validation_grade: "B+"
+validation_score: 85
+data_quality:
+  null_values: 0
+  infinite_values: 0
+  duplicate_rows: 0
+  class_balance: "Good"

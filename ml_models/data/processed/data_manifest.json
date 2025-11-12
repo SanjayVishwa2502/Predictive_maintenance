@@ -1,0 +1,204 @@
+{
+  "phase": "2.1.1",
+  "created_at": "2025-11-12T12:43:31.165769",
+  "synthetic_directory": "C:\\Projects\\Predictive_maintenance\\ml_models\\data\\synthetic",
+  "raw_directory": "C:\\Projects\\Predictive_maintenance\\ml_models\\data\\raw",
+  "processed_directory": "C:\\Projects\\Predictive_maintenance\\ml_models\\data\\processed",
+  "statistics": {
+    "splits": {
+      "train": 70000,
+      "val": 15000,
+      "test": 15000,
+      "total": 100000
+    },
+    "features": {
+      "total": 61,
+      "sensors": 47,
+      "classes": 15
+    },
+    "class_distribution": {
+      "train": {
+        "normal": 49026,
+        "blade_damage": 1676,
+        "unbalance": 1661,
+        "bearing_outer_race": 1655,
+        "overheating": 1633,
+        "looseness": 1620,
+        "bearing_inner_race": 1607,
+        "motor_fault": 1604,
+        "lubrication_failure": 1602,
+        "misalignment": 1601,
+        "bearing_ball": 1586,
+        "cavitation": 1585,
+        "electrical_fault": 1577,
+        "seal_failure": 1567
+      },
+      "val": {
+        "normal": 10506,
+        "blade_damage": 359,
+        "unbalance": 356,
+        "bearing_outer_race": 355,
+        "overheating": 350,
+        "looseness": 347,
+        "bearing_inner_race": 344,
+        "motor_fault": 344,
+        "misalignment": 343,
+        "lubrication_failure": 343,
+        "bearing_ball": 340,
+        "cavitation": 339,
+        "electrical_fault": 338,
+        "seal_failure": 336
+      },
+      "test": {
+        "normal": 10505,
+        "blade_damage": 359,
+        "unbalance": 356,
+        "bearing_outer_race": 354,
+        "overheating": 350,
+        "looseness": 347,
+        "bearing_inner_race": 345,
+        "motor_fault": 344,
+        "lubrication_failure": 343,
+        "misalignment": 343,
+        "bearing_ball": 340,
+        "cavitation": 340,
+        "electrical_fault": 338,
+        "seal_failure": 336
+      }
+    },
+    "memory_usage": {
+      "train": "30.90 MB",
+      "val": "6.62 MB",
+      "test": "6.62 MB"
+    },
+    "data_quality": {
+      "validation_grade": "B+",
+      "validation_score": 85
+    }
+  },
+  "quality_validation": {
+    "no_nulls": true,
+    "no_infinities": true,
+    "no_duplicates": true,
+    "valid_ranges": true,
+    "all_checks_passed": true
+  },
+  "config": {
+    "data": {
+      "synthetic_dir": "./data/synthetic",
+      "raw_dir": "./data/raw",
+      "train_file": "./data/synthetic/training/train.parquet",
+      "val_file": "./data/synthetic/validation/val.parquet",
+      "test_file": "./data/synthetic/testing/test.parquet",
+      "metadata_file": "./data/raw/dataset_metadata.json",
+      "processed_dir": "./data/processed",
+      "features_dir": "./data/processed/features",
+      "sequences_dir": "./data/processed/sequences",
+      "num_samples": 100000,
+      "num_sensors": 47,
+      "num_classes": 15,
+      "sensor_groups": {
+        "vibration": [
+          "vibration_rms",
+          "vibration_peak",
+          "vibration_kurtosis",
+          "vibration_crest_factor",
+          "vibration_x_axis",
+          "vibration_y_axis",
+          "vibration_z_axis",
+          "vibration_axial",
+          "vibration_radial",
+          "vibration_tangential"
+        ],
+        "temperature": [
+          "temperature_bearing_de",
+          "temperature_bearing_nde",
+          "temperature_motor_winding",
+          "temperature_stator",
+          "temperature_rotor",
+          "temperature_ambient",
+          "temperature_oil",
+          "temperature_coolant"
+        ],
+        "electrical": [
+          "current_phase_a",
+          "current_phase_b",
+          "current_phase_c",
+          "voltage_phase_a",
+          "voltage_phase_b",
+          "voltage_phase_c",
+          "power_factor",
+          "active_power",
+          "reactive_power",
+          "apparent_power",
+          "total_harmonic_distortion",
+          "current_imbalance",
+          "voltage_imbalance"
+        ],
+        "acoustic": [
+          "acoustic_db_level",
+          "acoustic_peak_frequency",
+          "acoustic_rms"
+        ],
+        "operational": [
+          "rpm_actual",
+          "load_percentage",
+          "torque",
+          "operating_hours",
+          "duty_cycle",
+          "maintenance_status"
+        ],
+        "environmental": [
+          "humidity",
+          "pressure",
+          "airflow_rate",
+          "cooling_efficiency"
+        ]
+      }
+    },
+    "time_series": {
+      "window_size": 100,
+      "stride": 50,
+      "normalize": true
+    },
+    "loading": {
+      "batch_size": 256,
+      "num_workers": 4,
+      "shuffle_train": true,
+      "shuffle_val": false,
+      "shuffle_test": false,
+      "pin_memory": true
+    },
+    "splits": {
+      "train_ratio": 0.7,
+      "val_ratio": 0.15,
+      "test_ratio": 0.15,
+      "stratified": true
+    },
+    "classes": {
+      "0": "normal",
+      "1": "bearing_inner_race",
+      "2": "bearing_outer_race",
+      "3": "bearing_ball",
+      "4": "bearing_cage",
+      "5": "unbalance",
+      "6": "misalignment",
+      "7": "looseness",
+      "8": "shaft_crack",
+      "9": "rotor_bar_breakage",
+      "10": "stator_winding_short",
+      "11": "lubrication_failure",
+      "12": "overheating",
+      "13": "overcurrent",
+      "14": "phase_imbalance"
+    },
+    "validation_grade": "B+",
+    "validation_score": 85,
+    "data_quality": {
+      "null_values": 0,
+      "infinite_values": 0,
+      "duplicate_rows": 0,
+      "class_balance": "Good"
+    }
+  }
+}
