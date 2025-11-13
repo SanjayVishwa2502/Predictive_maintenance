@@ -1,0 +1,6 @@
+{
+  "n_features": 56,
+  "normalization_method": "standard",
+  "engineered_features_added": false,
+  "scaler_path": "C:\\Projects\\Predictive_maintenance\\ml_models\\data\\processed\\features\\scaler.pkl"
+}

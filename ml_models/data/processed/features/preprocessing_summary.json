@@ -1,0 +1,67 @@
+{
+  "timestamp": "2025-11-12T15:31:50.205278",
+  "configuration": {
+    "normalization_method": "standard",
+    "engineered_features_added": false
+  },
+  "splits": [
+    {
+      "split": "train",
+      "n_samples": 70000,
+      "n_features": 56,
+      "n_metadata_cols": 5,
+      "quality_report": {
+        "null_counts": {},
+        "total_nulls": 0,
+        "inf_counts": {},
+        "total_infs": 0,
+        "duplicate_rows": 0,
+        "n_samples": 70000,
+        "n_features": 56
+      },
+      "output_path": "C:\\Projects\\Predictive_maintenance\\ml_models\\data\\processed\\features\\train_preprocessed.parquet",
+      "file_size_mb": 20.544997215270996,
+      "normalization_method": "standard",
+      "engineered_features_added": false
+    },
+    {
+      "split": "val",
+      "n_samples": 15000,
+      "n_features": 56,
+      "n_metadata_cols": 5,
+      "quality_report": {
+        "null_counts": {},
+        "total_nulls": 0,
+        "inf_counts": {},
+        "total_infs": 0,
+        "duplicate_rows": 0,
+        "n_samples": 15000,
+        "n_features": 56
+      },
+      "output_path": "C:\\Projects\\Predictive_maintenance\\ml_models\\data\\processed\\features\\val_preprocessed.parquet",
+      "file_size_mb": 4.204215049743652,
+      "normalization_method": "standard",
+      "engineered_features_added": false
+    },
+    {
+      "split": "test",
+      "n_samples": 15000,
+      "n_features": 56,
+      "n_metadata_cols": 5,
+      "quality_report": {
+        "null_counts": {},
+        "total_nulls": 0,
+        "inf_counts": {},
+        "total_infs": 0,
+        "duplicate_rows": 0,
+        "n_samples": 15000,
+        "n_features": 56
+      },
+      "output_path": "C:\\Projects\\Predictive_maintenance\\ml_models\\data\\processed\\features\\test_preprocessed.parquet",
+      "file_size_mb": 4.203621864318848,
+      "normalization_method": "standard",
+      "engineered_features_added": false
+    }
+  ],
+  "total_time_seconds": 1.3271045684814453
+}

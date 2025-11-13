@@ -1,0 +1,126 @@
+{
+  "dataset_info": {
+    "Total samples": "100,000",
+    "Training samples": "70,000",
+    "Validation samples": "15,000",
+    "Test samples": "15,000",
+    "Number of features": 58,
+    "Number of classes": 14,
+    "Data quality": "100% (0 nulls, 0 infinites, 0 duplicates)"
+  },
+  "class_balance": {
+    "Majority class": "normal (49,026 samples, 70.0%)",
+    "Minority class": "seal_failure (1,567 samples, 2.2%)",
+    "Imbalance ratio": "31.29:1",
+    "Severity": "Mild (class weights applied)",
+    "Recommendation": "Use computed class weights in loss function"
+  },
+  "correlations": {
+    "High correlations (>0.95)": 68,
+    "Mean absolute correlation": "0.326",
+    "Recommendation": "Consider removing highly correlated features"
+  },
+  "top_features": [
+    {
+      "rank": 1,
+      "feature": "performance_index",
+      "importance": 0.10000752772370651
+    },
+    {
+      "rank": 2,
+      "feature": "severity",
+      "importance": 0.07670660650958715
+    },
+    {
+      "rank": 3,
+      "feature": "displacement_rotor_position",
+      "importance": 0.05701336410570465
+    },
+    {
+      "rank": 4,
+      "feature": "oil_contamination",
+      "importance": 0.05128761385037163
+    },
+    {
+      "rank": 5,
+      "feature": "environment_pressure",
+      "importance": 0.04780092756380263
+    },
+    {
+      "rank": 6,
+      "feature": "vibration_z_axis",
+      "importance": 0.03840792550925697
+    },
+    {
+      "rank": 7,
+      "feature": "temperature_bearing_nde",
+      "importance": 0.038300810623577694
+    },
+    {
+      "rank": 8,
+      "feature": "vibration_y_axis",
+      "importance": 0.03480282379888146
+    },
+    {
+      "rank": 9,
+      "feature": "torque",
+      "importance": 0.028194144343490865
+    },
+    {
+      "rank": 10,
+      "feature": "acoustic_ultrasound",
+      "importance": 0.02745714708935165
+    },
+    {
+      "rank": 11,
+      "feature": "pressure_differential",
+      "importance": 0.025858464974955836
+    },
+    {
+      "rank": 12,
+      "feature": "displacement_shaft",
+      "importance": 0.024011401069053532
+    },
+    {
+      "rank": 13,
+      "feature": "vibration_rms",
+      "importance": 0.02378791732271194
+    },
+    {
+      "rank": 14,
+      "feature": "vibration_x_axis",
+      "importance": 0.023616817103025642
+    },
+    {
+      "rank": 15,
+      "feature": "vibration_acceleration",
+      "importance": 0.022874150708807373
+    },
+    {
+      "rank": 16,
+      "feature": "temperature_casing",
+      "importance": 0.02107969253168841
+    },
+    {
+      "rank": 17,
+      "feature": "environment_temperature",
+      "importance": 0.021043619558468264
+    },
+    {
+      "rank": 18,
+      "feature": "flow_velocity",
+      "importance": 0.017994599005939086
+    },
+    {
+      "rank": 19,
+      "feature": "current_phase_a",
+      "importance": 0.017547917927391056
+    },
+    {
+      "rank": 20,
+      "feature": "current_phase_b",
+      "importance": 0.01722340849539748
+    }
+  ],
+  "feature_selection": {
+    "Features for 90% importance": 

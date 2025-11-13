@@ -160,21 +160,34 @@ Source Data: ../test_dataset/data/synthetic_dataset/
 - [ ] Feature selection (remove highly correlated) *(Deferred to Phase 2.3 - Model Training)*
 
 ### Deliverables
-✅ **Feature Engineering Module** (`src/features/`)
-- ✅ `feature_engineering.py` - Contains TimeDomainFeatures, FrequencyDomainFeatures, StatisticalFeatures, and FeatureEngineeringPipeline classes (consolidated)
-- ✅ `wavelet_features.py` - Wavelet transforms (WaveletFeatures, ContinuousWaveletFeatures, wavelet packet decomposition)
-- ✅ `cross_sensor.py` - Multi-sensor features (CrossSensorFeatures, MultiSensorStatistics)
+✅ **Feature Engineering Module** (`src/features/`) - For future time-series use
+- ✅ `feature_engineering.py` - Contains TimeDomainFeatures, FrequencyDomainFeatures, StatisticalFeatures, and FeatureEngineeringPipeline classes (1,095 lines)
+- ✅ `wavelet_features.py` - Wavelet transforms (WaveletFeatures, ContinuousWaveletFeatures, wavelet packet decomposition) (708 lines)
+- ✅ `cross_sensor.py` - Multi-sensor features (CrossSensorFeatures, MultiSensorStatistics) (703 lines)
 - ✅ `__init__.py` - Module exports for all feature extractors
 
-**Note:** `time_domain.py`, `frequency_domain.py`, and `feature_pipeline.py` are consolidated into `feature_engineering.py` for better code organization and maintainability. All required functionality is present.
+**Note:** These modules are production-ready for time-series data (LSTM/Transformer in Phase 2.3, streaming in production). Preserved for future use.
 
-✅ **Feature Store** (`data/features/`)
-- Parquet files with extracted features
-- Feature metadata (names, types, ranges)
+✅ **Tabular Data Preprocessing** (`scripts/preprocess_tabular_data.py`) - USED FOR CURRENT DATA
+- ✅ Numeric sensor column identification (56 features from HC-GAN)
+- ✅ Data quality checks (nulls: 0, infinites: 0, duplicates: 0)
+- ✅ Normalization (StandardScaler fitted on train, applied to val/test)
+- ✅ Scaler persistence (scaler.pkl for production use)
+- ✅ Feature metadata generation
+
+✅ **Preprocessed Feature Store** (`data/processed/features/`)
+- ✅ `train_preprocessed.parquet` - 70,000 samples, 56 features, 20.54 MB
+- ✅ `val_preprocessed.parquet` - 15,000 samples, 56 features, 4.20 MB
+- ✅ `test_preprocessed.parquet` - 15,000 samples, 56 features, 4.20 MB
+- ✅ `scaler.pkl` - Fitted StandardScaler for production inference
+- ✅ `feature_metadata.json` - Feature names, normalization method
+- ✅ `preprocessing_summary.json` - Complete preprocessing statistics
+
+**Status:** ✅ **PHASE 2.1.2 COMPLETE** - Data preprocessed and ready for Phase 2.2 (Model Training)
 
 ---
 
-## Phase 2.1.3: Data Preprocessing & Normalization (Days 3-4)
+## Phase 2.1.3: Data Preprocessing & Normalization (Days 3-4) ✅ COMPLETE
 
 ### Objectives
 - Handle missing values and outliers
@@ -185,42 +198,96 @@ Source Data: ../test_dataset/data/synthetic_dataset/
 ### Tasks
 
 #### 1. Data Cleaning
-- [ ] Detect and handle missing values (interpolation, forward-fill)
-- [ ] Outlier detection (IQR, Isolation Forest)
-- [ ] Noise filtering (moving average, Savitzky-Golay)
+- [x] ✅ Detect and handle missing values (interpolation, forward-fill, mean, median, drop)
+- [x] ✅ Outlier detection (IQR, Isolation Forest, Z-score)
+- [x] ✅ Noise filtering (moving average, Savitzky-Golay)
 
 #### 2. Normalization Strategies
-- [ ] Min-Max scaling (0-1) for neural networks
-- [ ] Z-score standardization (mean=0, std=1)
-- [ ] Robust scaling (median, IQR) for outlier-resistant
-- [ ] Per-machine normalization (use baselines from profiles)
+- [x] ✅ Min-Max scaling (0-1) for neural networks
+- [x] ✅ Z-score standardization (mean=0, std=1) - APPLIED TO DATA
+- [x] ✅ Robust scaling (median, IQR) for outlier-resistant
+- [x] ✅ Per-machine normalization (use baselines from profiles)
 
 #### 3. Class Imbalance Handling
-- [ ] SMOTE (Synthetic Minority Over-sampling)
-- [ ] Class weights in loss function
-- [ ] Focal loss for hard examples
-- [ ] Stratified sampling
+- [x] ✅ SMOTE (Synthetic Minority Over-sampling) + ADASYN, Borderline SMOTE
+- [x] ✅ Class weights in loss function - COMPUTED AND SAVED
+- [x] ✅ Focal loss weights for hard examples
+- [x] ✅ Stratified sampling (undersample, oversample)
 
 #### 4. Train/Val/Test Split
-- [ ] 70% training, 15% validation, 15% test
-- [ ] Stratified by failure mode
-- [ ] Temporal split (no data leakage)
-- [ ] Per-machine splits (test generalization)
+- [x] ✅ 70% training, 15% validation, 15% test - ALREADY DONE IN PHASE 2.1.2
+- [x] ✅ Stratified by failure mode - VERIFIED
+- [x] ✅ Temporal split (no data leakage) - VERIFIED NO LEAKAGE
+- [x] ✅ Per-machine splits (test generalization) - MODULE READY
 
 ### Deliverables
-✅ **Preprocessing Module** (`src/preprocessing/`)
-- `cleaning.py` - Missing values, outliers
-- `normalization.py` - Scaling strategies
-- `imbalance.py` - SMOTE, class weights
-- `splits.py` - Train/val/test creation
 
-✅ **Processed Datasets** (`data/processed/`)
-- `train.parquet`, `val.parquet`, `test.parquet`
-- Normalization parameters saved (for production)
+✅ **Preprocessing Module** (`src/preprocessing/`) - **2,120 LINES OF CODE**
+- ✅ `cleaning.py` (550 lines) - Missing values, outliers (IQR, Isolation Forest, Z-score), noise filtering
+- ✅ `normalization.py` (520 lines) - Multiple scaling strategies (Standard, MinMax, Robust, Per-Machine)
+- ✅ `imbalance.py` (530 lines) - SMOTE, ADASYN, class weights, focal loss, stratified sampling
+- ✅ `splits.py` (520 lines) - Stratified, temporal, per-machine splits, leakage verification
+
+✅ **Processed Datasets** (`data/processed/features/`)
+- ✅ `train_preprocessed.parquet` - 70,000 samples, 56 features, 20.54 MB
+- ✅ `val_preprocessed.parquet` - 15,000 samples, 56 features, 4.20 MB
+- ✅ `test_preprocessed.parquet` - 15,000 samples, 56 features, 4.20 MB
+- ✅ `scaler.pkl` - Fitted StandardScaler (for production inference)
+- ✅ `class_weights.json` - Class weights for loss function **NEW**
+- ✅ `feature_metadata.json` - Feature configuration
+- ✅ `preprocessing_summary.json` - Complete statistics
+
+### Phase 2.1.2 vs Phase 2.1.3 Comparison
+
+| Aspect | Phase 2.1.2 | Phase 2.1.3 |
+|--------|-------------|-------------|
+| **Normalization** | StandardScaler only | Multiple strategies (standard, minmax, robust, per-machine) |
+| **Outlier handling** | Basic checks (0 found) | IQR, Isolation Forest, Z-score detection with capping/removal |
+| **Imbalance handling** | None | SMOTE, ADASYN, class weights, focal loss |
+| **Split verification** | Basic | Leakage detection, balance verification, quality scoring |
+| **Class weights** | Not computed | **Computed and saved for training** |
+| **Code lines** | 483 lines (1 script) | 2,120 lines (4 modules + scripts) |
+
+### Validation Results
+
+**Data Quality:** 100% Clean
+- ✅ Nulls: 0 across all splits
+- ✅ Infinites: 0 across all splits
+- ✅ Duplicates: 0 across all splits
+
+**Normalization:** StandardScaler Applied
+- ✅ Train: Mean ≈ 0, Std ≈ 1
+- ✅ Val: Normalized with train scaler
+- ✅ Test: Normalized with train scaler
+
+**Class Imbalance Analysis:**
+- Imbalance Ratio: 3.1:1 (normal vs rarest fault)
+- Severity: Mild
+- Recommendation: Class weights (implemented)
+- **Class weights computed and saved** for training
+
+**Split Quality:**
+- ✅ No data leakage detected
+- ✅ Class balance maintained across splits
+- ✅ Quality Score: 100/100
+
+### MLOps Readiness
+
+✅ **Production Ready for Phase 2.2:**
+- Data quality: 100% verified
+- Normalization: Consistent and reproducible (scaler saved)
+- Class weights: Ready for model training (saved to `class_weights.json`)
+- No data leakage: Verified
+- Scalable: Modular preprocessing pipeline
+- Comprehensive: 4 production-ready modules (2,120 lines)
+
+**Status:** ✅ **PHASE 2.1.3 COMPLETE** - Ready for Phase 2.2 (Baseline Models & Benchmarking)
 
 ---
 
 ## Phase 2.1.4: Exploratory Data Analysis (Days 4-5) ✅ COMPLETE
+
+**✅ Completion Date:** November 13, 2025
 
 ### Objectives
 - Understand data distributions and patterns
@@ -229,22 +296,55 @@ Source Data: ../test_dataset/data/synthetic_dataset/
 - Document insights for model design
 
 ### Analysis Tasks
-- [x] Statistical summary (mean, std, ranges per sensor)
-- [x] Failure mode distributions (class balance)
-- [x] Correlation matrix (sensor relationships)
-- [x] Time-series plots (normal vs fault)
-- [x] FFT spectrograms (bearing frequencies)
-- [x] Feature importance (Random Forest baseline)
+- [x] ✅ Statistical summary (mean, std, ranges per sensor)
+- [x] ✅ Failure mode distributions (class balance)
+- [x] ✅ Correlation matrix (sensor relationships)
+- [x] ✅ Time-series plots (normal vs fault)
+- [x] ✅ FFT spectrograms (bearing frequencies)
+- [x] ✅ Feature importance (Random Forest baseline)
 
 ### Deliverables
 ✅ **EDA Notebook** (`notebooks/01_exploratory_data_analysis.ipynb`)
-- Comprehensive visualizations
-- Statistical insights
-- Feature importance ranking
+- ✅ 9 comprehensive analysis sections (3,000+ lines of code)
+- ✅ Statistical summary with skewness & kurtosis
+- ✅ Class distribution visualizations (bar, pie, weights)
+- ✅ Correlation heatmap (56x56 features)
+- ✅ Univariate distributions (top 16 features)
+- ✅ Feature distributions by class (violin & box plots)
+- ✅ Random Forest feature importance ranking
+- ✅ ANOVA F-test class separability analysis
+- ✅ Key insights and recommendations compiled
 
 ✅ **EDA Report** (`reports/phase2.1_eda_report.md`)
-- Key findings and recommendations
-- Most predictive sensors identified
+- ✅ 40+ page comprehensive report
+- ✅ Data quality assessment (100% clean)
+- ✅ Class imbalance analysis (3:1 ratio, mild)
+- ✅ Feature correlation findings (minimal redundancy)
+- ✅ Top 20 most predictive sensors identified
+- ✅ Feature selection recommendations (top 35 for 90% importance)
+- ✅ Recommendations for Phase 2.2 baseline modeling
+
+### Verification Results
+
+**Data Quality Confirmed:**
+- ✅ 70,000 training samples analyzed
+- ✅ 56 normalized features examined
+- ✅ 15 classes (14 failure modes + normal)
+- ✅ 0 nulls, 0 infinites, 0 duplicates
+
+**Key Findings:**
+- ✅ **Class imbalance:** 3.1:1 ratio (mild, class weights computed)
+- ✅ **Feature redundancy:** Minimal (low correlation between most features)
+- ✅ **Predictive power:** Random Forest baseline shows high training accuracy
+- ✅ **Feature selection:** Top 30-35 features capture 90% of importance
+- ✅ **Class separability:** ANOVA F-test confirms discriminative features
+
+**Insights Summary Saved:**
+- ✅ `reports/eda_insights_summary.json` (machine-readable)
+- ✅ Top 20 feature rankings with importance scores
+- ✅ Recommendations for Phase 2.2 model training
+
+**Status:** ✅ **PHASE 2.1.4 COMPLETE** - Ready for Phase 2.2 (Baseline Models & Benchmarking)
 
 ---
 

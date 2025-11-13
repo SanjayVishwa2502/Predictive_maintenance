@@ -1,0 +1,16 @@
+{
+  "bearing_ball": 3.1525851197982346,
+  "bearing_inner_race": 3.1113876789047916,
+  "bearing_outer_race": 3.0211480362537766,
+  "blade_damage": 2.983293556085919,
+  "cavitation": 3.1545741324921135,
+  "electrical_fault": 3.170577045022194,
+  "looseness": 3.0864197530864197,
+  "lubrication_failure": 3.1210986267166043,
+  "misalignment": 3.1230480949406623,
+  "motor_fault": 3.117206982543641,
+  "normal": 0.10198670093419818,
+  "overheating": 3.061849357011635,
+  "seal_failure": 3.190810465858328,
+  "unbalance": 3.0102347983142685
+}
