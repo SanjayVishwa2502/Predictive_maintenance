@@ -1,0 +1,13 @@
+{
+  "model_type": "XGBoost",
+  "task": "Multi-Class Classification (15 classes)",
+  "n_estimators": 200,
+  "max_depth": 6,
+  "learning_rate": 0.1,
+  "use_gpu": true,
+  "train_time_seconds": 11.56801462173462,
+  "n_features": 56,
+  "n_classes": 15,
+  "best_params": null,
+  "class_names": null
+}

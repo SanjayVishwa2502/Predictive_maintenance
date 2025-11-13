@@ -1,5 +1,5 @@
 {
-  "timestamp": "2025-11-12T15:31:50.205278",
+  "timestamp": "2025-11-13T15:12:14.087235",
   "configuration": {
     "normalization_method": "standard",
     "engineered_features_added": false
@@ -9,7 +9,7 @@
       "split": "train",
       "n_samples": 70000,
       "n_features": 56,
-      "n_metadata_cols": 5,
+      "n_metadata_cols": 2,
       "quality_report": {
         "null_counts": {},
         "total_nulls": 0,
@@ -20,7 +20,7 @@
         "n_features": 56
       },
       "output_path": "C:\\Projects\\Predictive_maintenance\\ml_models\\data\\processed\\features\\train_preprocessed.parquet",
-      "file_size_mb": 20.544997215270996,
+      "file_size_mb": 19.85356330871582,
       "normalization_method": "standard",
       "engineered_features_added": false
     },
@@ -28,7 +28,7 @@
       "split": "val",
       "n_samples": 15000,
       "n_features": 56,
-      "n_metadata_cols": 5,
+      "n_metadata_cols": 2,
       "quality_report": {
         "null_counts": {},
         "total_nulls": 0,
@@ -39,7 +39,7 @@
         "n_features": 56
       },
       "output_path": "C:\\Projects\\Predictive_maintenance\\ml_models\\data\\processed\\features\\val_preprocessed.parquet",
-      "file_size_mb": 4.204215049743652,
+      "file_size_mb": 4.060866355895996,
       "normalization_method": "standard",
       "engineered_features_added": false
     },
@@ -47,7 +47,7 @@
       "split": "test",
       "n_samples": 15000,
       "n_features": 56,
-      "n_metadata_cols": 5,
+      "n_metadata_cols": 2,
       "quality_report": {
         "null_counts": {},
         "total_nulls": 0,
@@ -58,10 +58,10 @@
         "n_features": 56
       },
       "output_path": "C:\\Projects\\Predictive_maintenance\\ml_models\\data\\processed\\features\\test_preprocessed.parquet",
-      "file_size_mb": 4.203621864318848,
+      "file_size_mb": 4.060284614562988,
       "normalization_method": "standard",
       "engineered_features_added": false
     }
   ],
-  "total_time_seconds": 1.3271045684814453
+  "total_time_seconds": 1.022348165512085
 }

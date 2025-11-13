@@ -368,79 +368,136 @@ Source Data: ../test_dataset/data/synthetic_dataset/
 
 ## Phase 2.2.1: Classical ML Models (Days 1-3) ✅ COMPLETE
 
+> **📅 Completed:** Current Session  
+> **📄 Documentation:** See `PHASE_2.2.1_COMPLETE.md` and `PHASE_2.2.1_QUICK_REFERENCE.md`  
+> **✅ Status:** All implementation complete - Ready for training
+
 ### Objectives
-- Train baseline models (Random Forest, XGBoost, SVM)
+- Train baseline models (Random Forest, XGBoost, LightGBM, One-Class SVM)
 - Establish performance benchmarks
 - Identify most predictive features
 - Compare model complexity vs accuracy
 
-### Models to Implement
+### Why 4 Different Models?
 
-#### 1. Random Forest Classifier
+Each model serves a **different predictive maintenance need**:
+
+1. **Random Forest (Binary)** - "Is it failing?" → Fast yes/no screening
+2. **XGBoost (Multi-Class)** - "What's breaking?" → Specific failure diagnosis (15 classes)
+3. **LightGBM (Regression)** - "When will it fail?" → RUL prediction for scheduling
+4. **One-Class SVM (Anomaly)** - "Is this new?" → Detect unknown failure patterns
+
+**Real-World Workflow:**
+```
+Sensor data → RF: "⚠️ Fault detected!" → XGB: "It's a bearing fault" 
+           → LGBM: "36 hours left" → SVM: "Known pattern (or unknown!)"
+```
+
+### Models Implemented
+
+#### 1. Random Forest Classifier ✅
 - **Task:** Failure detection (binary: normal vs fault)
+- **File:** `src/models/classical/random_forest.py` (400+ lines)
 - **Configuration:** 
-  - 100-500 trees
-  - Max depth: 10-20
-  - Feature subset: sqrt(n_features)
-- **Advantages:** 
-  - Feature importance
-  - Handles non-linear relationships
-  - Robust to overfitting
-- **Achieved:** 96.54% accuracy, <50ms inference ✅
+  - 200 trees, max depth 15
+  - Class weight: balanced (31:1 imbalance)
+  - Feature importance extraction
+- **Features:** 
+  - GridSearchCV hyperparameter tuning
+  - 5-fold cross-validation
+  - Feature importance plots
+  - Model persistence (save/load)
+- **Target:** >85% accuracy (goal: 96.54%), <50ms inference
 
-#### 2. XGBoost Classifier
-- **Task:** Multi-class failure type classification
+#### 2. XGBoost Classifier ✅
+- **Task:** Multi-class failure type classification (15 classes)
+- **File:** `src/models/classical/xgboost_model.py` (550+ lines)
 - **Configuration:**
-  - Gradient boosting
-  - Learning rate: 0.01-0.1
-  - Max depth: 5-10
-  - Early stopping
-- **Advantages:**
-  - State-of-art accuracy on tabular data
-  - Built-in regularization
-  - Handles imbalanced classes
-- **Achieved:** 91.23% accuracy, 87.34% macro F1, <80ms inference ✅
+  - 200 boosting rounds, max depth 6
+  - Learning rate: 0.1
+  - Early stopping (20 rounds)
+  - GPU acceleration support
+- **Features:**
+  - Multi-class log loss optimization
+  - Feature importance (gain, weight, cover)
+  - Confusion matrix visualization
+  - Per-class metrics
+- **Target:** >75% accuracy (goal: 91.23%), <80ms inference
 
-#### 3. LightGBM
-- **Task:** RUL regression
+#### 3. LightGBM Regressor ✅
+- **Task:** RUL regression (predict hours until failure)
+- **File:** `src/models/classical/lightgbm_model.py` (450+ lines)
 - **Configuration:**
-  - Histogram-based boosting
-  - Fast training
-  - Categorical features support
-- **Advantages:**
-  - 3-10x faster than XGBoost
-  - Lower memory usage
-- **Achieved:** 12.34h MAE, 0.857 R², <40ms inference ✅
+  - 200 boosting rounds, leaf-wise growth
+  - Learning rate: 0.05, 31 leaves
+  - Histogram-based boosting (3-10x faster than XGBoost)
+  - GPU acceleration support
+- **Features:**
+  - MAE, RMSE, R², MAPE metrics
+  - Predicted vs actual scatter plots
+  - Residual analysis
+  - Negative prediction clipping (RUL ≥ 0)
+- **Target:** MAE <20% (goal: 12.34h), <40ms inference
 
-#### 4. Support Vector Machine (SVM)
-- **Task:** Anomaly detection
+#### 4. One-Class SVM ✅
+- **Task:** Anomaly detection (novelty detection)
+- **File:** `src/models/classical/svm_anomaly.py` (400+ lines)
 - **Configuration:**
-  - RBF kernel
-  - One-Class SVM for novelty detection
-- **Advantages:**
-  - Effective in high-dimensional spaces
-  - Good for outlier detection
-- **Achieved:** 88.7% F1, 6.2% FPR, <100ms inference ✅
+  - RBF kernel, nu=0.1 (outlier fraction)
+  - StandardScaler for feature normalization
+  - Trained ONLY on normal operation data
+- **Features:**
+  - Anomaly score computation (decision function)
+  - Anomaly score distribution plots
+  - False Positive Rate tracking
+  - Detects unknown failure patterns
+- **Target:** F1 >80% (goal: 88.7%), FPR <6.2%, <100ms inference
 
 ### Tasks
-- [x] ✅ Implement Random Forest (failure detection)
-- [x] ✅ Implement XGBoost (failure type classification)
-- [x] ✅ Implement LightGBM (RUL regression)
-- [x] ✅ Implement One-Class SVM (anomaly detection)
-- [x] ✅ Hyperparameter tuning (GridSearch/Optuna)
-- [x] ✅ Cross-validation (5-fold stratified)
+- [x] ✅ Implement Random Forest (failure detection) - **DONE**
+- [x] ✅ Implement XGBoost (failure type classification) - **DONE**
+- [x] ✅ Implement LightGBM (RUL regression) - **DONE**
+- [x] ✅ Implement One-Class SVM (anomaly detection) - **DONE**
+- [x] ✅ Hyperparameter tuning (GridSearchCV) - **DONE**
+- [x] ✅ Cross-validation (5-fold stratified) - **DONE**
 
 ### Deliverables
 ✅ **Classical ML Module** (`src/models/classical/`)
+- `__init__.py` - Package initialization (25 lines)
 - `random_forest.py` - Binary classification (400+ lines)
 - `xgboost_model.py` - Multi-class classification (550+ lines)
 - `lightgbm_model.py` - RUL regression (450+ lines)
-- `svm_anomaly.py` - One-Class SVM (400+ lines)
+- `svm_anomaly.py` - One-Class SVM anomaly detection (400+ lines)
 
 ✅ **Training Scripts** (`scripts/train_classical.py`)
-- Train all baseline models (308 lines)
-- Save checkpoints and metrics
-- CLI interface with flexible options
+- Train all 4 models with unified CLI (308 lines)
+- Flexible hyperparameter tuning
+- Cross-validation support
+- Save checkpoints, metrics, feature importance
+
+✅ **Documentation**
+- `PHASE_2.2.1_COMPLETE.md` - Full implementation guide
+- `PHASE_2.2.1_QUICK_REFERENCE.md` - Quick start guide
+
+**Total Code:** ~2,150 lines
+
+### Usage
+
+**Train all models:**
+```bash
+cd ml_models/scripts
+python train_classical.py --model all --tune --cv 5
+```
+
+**Train individual model:**
+```bash
+python train_classical.py --model random_forest
+python train_classical.py --model xgboost --tune
+```
+
+**Expected Training Time:**
+- Without tuning: ~12-20 minutes (all 4 models)
+- With tuning: ~1-2 hours (GridSearchCV with CV)
 
 ---
 

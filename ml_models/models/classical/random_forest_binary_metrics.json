@@ -1,0 +1,96 @@
+{
+  "validation": {
+    "accuracy": 0.9833333333333333,
+    "precision": 0.9985902255639098,
+    "recall": 0.9457053849577214,
+    "f1_score": 0.9714285714285714,
+    "roc_auc": 0.9983438586092876,
+    "confusion_matrix": [
+      [
+        10500,
+        6
+      ],
+      [
+        244,
+        4250
+      ]
+    ],
+    "inference_time_ms": 0.013900073369344075,
+    "classification_report": {
+      "Normal": {
+        "precision": 0.9772896500372301,
+        "recall": 0.9994288977727013,
+        "f1-score": 0.9882352941176471,
+        "support": 10506.0
+      },
+      "Fault": {
+        "precision": 0.9985902255639098,
+        "recall": 0.9457053849577214,
+        "f1-score": 0.9714285714285714,
+        "support": 4494.0
+      },
+      "accuracy": 0.9833333333333333,
+      "macro avg": {
+        "precision": 0.98793993780057,
+        "recall": 0.9725671413652113,
+        "f1-score": 0.9798319327731093,
+        "support": 15000.0
+      },
+      "weighted avg": {
+        "precision": 0.9836713024650234,
+        "recall": 0.9833333333333333,
+        "f1-score": 0.9832,
+        "support": 15000.0
+      }
+    },
+    "n_samples": 15000,
+    "dataset": "Validation"
+  },
+  "test": {
+    "accuracy": 0.9839333333333333,
+    "precision": 0.999061473486626,
+    "recall": 0.9472747497219133,
+    "f1_score": 0.9724791595295192,
+    "roc_auc": 0.9978959539898102,
+    "confusion_matrix": [
+      [
+        10501,
+        4
+      ],
+      [
+        237,
+        4258
+      ]
+    ],
+    "inference_time_ms": 0.013629992802937826,
+    "classification_report": {
+      "Normal": {
+        "precision": 0.9779288508102068,
+        "recall": 0.9996192289386007,
+        "f1-score": 0.9886550863813962,
+        "support": 10505.0
+      },
+      "Fault": {
+        "precision": 0.999061473486626,
+        "recall": 0.9472747497219133,
+        "f1-score": 0.9724791595295192,
+        "support": 4495.0
+      },
+      "accuracy": 0.9839333333333333,
+      "macro avg": {
+        "precision": 0.9884951621484164,
+        "recall": 0.973446989330257,
+        "f1-score": 0.9805671229554578,
+        "support": 15000.0
+      },
+      "weighted avg": {
+        "precision": 0.9842615934055737,
+        "recall": 0.9839333333333333,
+        "f1-score": 0.9838077003014505,
+        "support": 15000.0
+      }
+    },
+    "n_samples": 15000,
+    "dataset": "Test"
+  }
+}

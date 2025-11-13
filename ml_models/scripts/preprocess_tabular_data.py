@@ -233,7 +233,13 @@ def preprocess_split(
     
     # Separate features and metadata
     features_df = data[sensor_columns].copy()
-    metadata_df = data.drop(columns=sensor_columns)
+    
+    # Keep only essential metadata (NOT target variables)
+    # CRITICAL: Never include target-related columns in saved features
+    keep_metadata_cols = ['machine_id', 'machine_type', 'timestamp', 
+                          'failure_mode', 'class', 'rul']
+    available_metadata = [col for col in keep_metadata_cols if col in data.columns]
+    metadata_df = data[available_metadata].copy() if available_metadata else pd.DataFrame(index=data.index)
     
     # Initialize or use provided scaler
     if fit_scaler:

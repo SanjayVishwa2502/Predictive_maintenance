@@ -1,0 +1,11 @@
+{
+  "model_type": "One-Class SVM",
+  "task": "Anomaly Detection (Novelty Detection)",
+  "kernel": "rbf",
+  "nu": 0.1,
+  "gamma": "scale",
+  "train_time_seconds": 43.68378162384033,
+  "n_features": 56,
+  "best_params": null,
+  "training_note": "Trained only on normal operation data"
+}

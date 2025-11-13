@@ -1,0 +1,10 @@
+{
+  "model_type": "RandomForest",
+  "task": "Binary Classification (Failure Detection)",
+  "n_estimators": 200,
+  "max_depth": 15,
+  "class_weight": "balanced",
+  "train_time_seconds": 33.227104902267456,
+  "n_features": 56,
+  "best_params": null
+}
